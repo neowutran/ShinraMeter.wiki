@@ -5,7 +5,7 @@
 
 
 ## Functionnality
-* Copy dps to system clipboard
+* Copy/Paste dps to system clipboard
 * Paste system clipboard to the game
 * Reset dps
 * Display dps in a minimalistic UI
@@ -27,6 +27,7 @@
 
 ![First damage](http://puu.sh/l4bAF/2543c416f9.png)
 
+(the data are: total damage percentage, dps, damage dealt, crit rate)
 * Its working !!
 
 ## Display
@@ -36,11 +37,13 @@ Once you see something on the dps meter, you can click on it, resize it, move it
 To be able to reset, copy the dps & paste it to the game, you must configure the hotkeys. 
 The file you need to edit can be found here => resources/hotkeys.xml
 
-![hotkeys xml ](http://puu.sh/l4bIo/c08866b0da.png)
+![hotkeys xml ](http://puu.sh/lbFyl/5b1407c69a.png)
+
+(Available command: "{name}", "{damage_received}", "{percentage}" => percentage of the total damage dealt, "{damage_dealt}", "{dps}", "\"=> new line )
 
 This is the default file. You can see that if you want to paste your system clipboard to the game, you need to press the "Home" key on your keyboard. 
 
-You can also see that is you press "Alt" + "End", you will copy to the system clipboard the dps "DPS:|Character1 30% 20M 600k/s|Character2 20% 15M 400k/s" ... 
+You can also see that is you press "Shift" + "End", you will copy to the system clipboard & paste the dps "DPS:|Character1 30% 20M 600k/s|Character2 20% 15M 400k/s" ... 
 
 Be carefull, this file is not fool proof. 
 
