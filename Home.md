@@ -19,16 +19,19 @@
 ## Basic usage
 * Execute "Tera.DamageMeter.exe"
  
-![launch](http://puu.sh/l4bFy/0e300c7840.png)
+![launch](http://puu.sh/lmfg2/bc4efe564d.png)
 
 (it s a fully transparent window, nothing to show)
 * Launch the game (note: The dps meter is completly invisible until you hit something)
 * Go dps something
 
-![First damage](http://puu.sh/l4bAF/2543c416f9.png)
+![First damage](http://puu.sh/lmfhq/743576fccd.png)
 
-(the data are: total damage percentage, dps, damage dealt, crit rate)
+(the data are: total damage percentage, dps, damage dealt, crit rate, damage received)
 * Its working !!
+
+* Right click on a player and you will see is skills
+ ![Skills](http://puu.sh/lmfkz/c1a319ffee.png)
 
 ## Display
 Once you see something on the dps meter, you can click on it, resize it, move it
