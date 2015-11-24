@@ -8,7 +8,8 @@
 * Copy/Paste dps to system clipboard
 * Paste system clipboard to the game
 * Reset dps
-* Display dps in a minimalistic UI
+* Encounter filter
+* Skills 
 * Basic overlay
 * Hotkeys
 
@@ -17,39 +18,51 @@
 * Experimental, probably many bug to find. 
 
 ## Basic usage
-* Execute "Tera.DamageMeter.exe"
+* Execute "Tera.DamageMeter.UI.WPF.exe"
  
-![launch](http://puu.sh/lmfg2/bc4efe564d.png)
+![launch](http://puu.sh/lxnfd/3526c73586.png)
 
 (it s a fully transparent window, nothing to show)
 * Launch the game (note: The dps meter is completly invisible until you hit something)
 * Go dps something
 
-![First damage](http://puu.sh/lmfhq/743576fccd.png)
+![First damage](http://puu.sh/lxn5E/a1b4abc3f7.png)
 
 (the data are: total damage percentage, dps, damage dealt, crit rate, damage received)
 * Its working !!
 
 * Right click on a player and you will see is skills
- ![Skills](http://puu.sh/lmfkz/c1a319ffee.png)
+ ![Skills](http://puu.sh/lxn74/acc304385d.png)
+
+* Right click on a category (dps, crit rate ... to re-order the skills list)
+exemple: crit rate
+ ![SkillsR1](http://puu.sh/lxn8b/5c0303e90a.png)
+ ![SkillsR2](http://puu.sh/lxnaZ/a4d897a7ed.png)
 
 ## Display
-Once you see something on the dps meter, you can click on it, resize it, move it
+Once you see something on the dps meter, you can click on it, move it
+
+## Encounter filter
+You can filter your encounter. 
+Exemple: 
+no filter 
+ ![NoFilter](http://puu.sh/lxn5E/a1b4abc3f7.png)
+filter kuma
+ ![Filter](http://puu.sh/lxncE/1015e05433.png)
+![NoFilter1](http://puu.sh/lxnh6/122b16af98.png)
 
 ## Configuring HotKeys
 To be able to reset, copy the dps & paste it to the game, you must configure the hotkeys. 
 The file you need to edit can be found here => resources/hotkeys.xml
 
-![hotkeys xml ](http://puu.sh/lbFyl/5b1407c69a.png)
+![hotkeys xml ](http://puu.sh/lxnjL/2e5346c0f2.png)
 
 (Available command: "{name}", "{damage_received}", "{percentage}" => percentage of the total damage dealt, "{damage_dealt}", "{dps}", "\"=> new line )
 
-This is the default file. You can see that if you want to paste your system clipboard to the game, you need to press the "Home" key on your keyboard. 
-
-You can also see that is you press "Shift" + "End", you will copy to the system clipboard & paste the dps "DPS:|Character1 30% 20M 600k/s|Character2 20% 15M 400k/s" ... 
+You can also see that is you press "Shift" + "End", you will copy to the system clipboard & paste the dps
 
 Be carefull, this file is not fool proof. 
 
 Example of copy paste:
 
-![example copy/paste](http://puu.sh/l4bKp/202c9e15f3.png)
+![example copy/paste](http://puu.sh/lxnj2/d9363da7fd.png)
