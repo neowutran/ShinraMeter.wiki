@@ -68,9 +68,9 @@ Example of copy paste:
 ![example copy/paste](http://puu.sh/lxnj2/d9363da7fd.png)
 
 ## Calcul
-# DPS
+### DPS
 dps = player_total_damage / (player_last_hit - player_first_hit)
-# Crit rate
+### Crit rate
 global_crit_rate = if(player_is_healer){
 return player_heal_crit_rate
 }
