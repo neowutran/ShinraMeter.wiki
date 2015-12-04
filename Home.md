@@ -1,7 +1,7 @@
 # How to use
 ## Prerequisite
 * Winpcap installed https://www.winpcap.org/install/default.htm
-* Up to date .Net framework
+* 4.6 .Net framework
 
 ## Download
 https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
