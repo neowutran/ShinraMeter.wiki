@@ -36,7 +36,7 @@ https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 * Its working !!
 
 * Right click on a player and you will see is skills details (wokrs only max level skills)
- ![Skills](http://puu.sh/lxn74/acc304385d.png)
+ ![Skills](http://puu.sh/lJmAf/9440077a07.png)
 
 * Right click on a category (dps, crit rate ... to re-order the skills list)
 exemple: crit rate
