@@ -30,7 +30,7 @@ https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 * Launch the game (note: The dps meter is completly invisible until you hit something)
 * Go dps something
 
-![First damage](http://puu.sh/lxn5E/a1b4abc3f7.png)
+![First damage](http://puu.sh/lJmyo/375f433e2d.png)
 
 (the data are: total damage percentage, dps, damage dealt, crit rate, damage received)
 * Its working !!
