@@ -52,9 +52,11 @@ There is also an auto swich filter to the bosses from level 60+ dungeon.
 Exemple: 
 
 no filter 
+
  ![NoFilter](http://puu.sh/lJmEx/ab3727ff32.png)
 
 filter kuma
+
  ![Filter](http://puu.sh/lJmyo/375f433e2d.png)
 
 
