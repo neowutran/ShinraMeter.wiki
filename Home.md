@@ -19,7 +19,7 @@ https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 
 ## Know problem
 * The overlay work well in Windowed(fullscreen) & Windowed mode. Doesn't work in fullscreen mode.
-* Experimental, probably many bug to find. 
+* Won't work with VPN
 
 ## Basic usage
 * Execute "ShinraMeter.exe"
