@@ -55,7 +55,7 @@ no filter
 
  ![NoFilter](http://puu.sh/lJmEx/ab3727ff32.png)
 
-filter kuma
+filter
 
  ![Filter](http://puu.sh/lJmyo/375f433e2d.png)
 
