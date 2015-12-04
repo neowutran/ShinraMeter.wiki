@@ -40,8 +40,8 @@ https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 
 * Right click on a category (dps, crit rate ... to re-order the skills list)
 exemple: crit rate
- ![SkillsR1](http://puu.sh/lxn8b/5c0303e90a.png)
- ![SkillsR2](http://puu.sh/lxnaZ/a4d897a7ed.png)
+ ![SkillsR1](http://puu.sh/lJmCj/d9f873611f.png)
+ ![SkillsR2](http://puu.sh/lJmDZ/b4599a9e27.png)
 
 ## Display
 Once you see something on the dps meter, you can click on it, move it
