@@ -4,7 +4,7 @@
 * Up to date .Net framework
 
 ## Download
-https://github.com/neowutran/ShinraMeter/releases
+https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 
 ## Functionnality
 * Copy/Paste dps to system clipboard
@@ -22,7 +22,7 @@ https://github.com/neowutran/ShinraMeter/releases
 * Experimental, probably many bug to find. 
 
 ## Basic usage
-* Execute "Tera.DamageMeter.UI.WPF.exe"
+* Execute "ShinraMeter.exe"
  
 ![launch](http://puu.sh/lxnfd/3526c73586.png)
 
