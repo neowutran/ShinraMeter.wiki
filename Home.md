@@ -1,17 +1,21 @@
 # How to use
-## prerequisite
+## Prerequisite
 * Winpcap installed https://www.winpcap.org/install/default.htm
 * Up to date .Net framework
 
+## Download
+https://github.com/neowutran/ShinraMeter/releases
 
 ## Functionnality
 * Copy/Paste dps to system clipboard
 * Paste system clipboard to the game
 * Reset dps
 * Encounter filter
+* Auto swich filter from level 60+ bosses
 * Skills 
 * Basic overlay
 * Hotkeys
+* Auto update
 
 ## Know problem
 * The overlay work well in Windowed(fullscreen) & Windowed mode. Doesn't work in fullscreen mode.
@@ -31,7 +35,7 @@
 (the data are: total damage percentage, dps, damage dealt, crit rate, damage received)
 * Its working !!
 
-* Right click on a player and you will see is skills
+* Right click on a player and you will see is skills details (wokrs only max level skills)
  ![Skills](http://puu.sh/lxn74/acc304385d.png)
 
 * Right click on a category (dps, crit rate ... to re-order the skills list)
@@ -43,7 +47,8 @@ exemple: crit rate
 Once you see something on the dps meter, you can click on it, move it
 
 ## Encounter filter
-You can filter your encounter. 
+You can filter your encounter.
+There is also an auto swich filter to the bosses from level 60+ dungeon. 
 Exemple: 
 no filter 
  ![NoFilter](http://puu.sh/lxn5E/a1b4abc3f7.png)
