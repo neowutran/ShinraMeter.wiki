@@ -50,11 +50,13 @@ Once you see something on the dps meter, you can click on it, move it
 You can filter your encounter.
 There is also an auto swich filter to the bosses from level 60+ dungeon. 
 Exemple: 
+
 no filter 
- ![NoFilter](http://puu.sh/lxn5E/a1b4abc3f7.png)
+ ![NoFilter](http://puu.sh/lJmEx/ab3727ff32.png)
+
 filter kuma
- ![Filter](http://puu.sh/lxncE/1015e05433.png)
-![NoFilter1](http://puu.sh/lxnh6/122b16af98.png)
+ ![Filter](http://puu.sh/lJmyo/375f433e2d.png)
+
 
 ## Configuring HotKeys
 To be able to reset, copy the dps & paste it to the game, you must configure the hotkeys. 
