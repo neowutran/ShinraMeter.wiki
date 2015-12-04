@@ -74,7 +74,7 @@ Be carefull, this file is not fool proof.
 
 Example of copy paste:
 
-![example copy/paste](http://puu.sh/lxnj2/d9363da7fd.png)
+![example copy/paste](http://puu.sh/lJmCF/373062d6a2.png)
 
 ## Calcul
 ### DPS
