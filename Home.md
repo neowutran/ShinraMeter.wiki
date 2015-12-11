@@ -30,9 +30,9 @@ https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 * Launch the game (note: The dps meter is completly invisible until you hit something)
 * Go dps something
 
-![First damage](http://puu.sh/lJmyo/375f433e2d.png)
+![First damage](http://puu.sh/lRlZn/5d75e33cee.png)
 
-(the data are: total damage percentage, dps, damage dealt, crit rate, damage received)
+(the data are: total damage percentage, dps, crit rate, number of hit received, damage received)
 * Its working !!
 
 * Right click on a player and you will see is skills details (wokrs only max level skills)
