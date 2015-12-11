@@ -24,7 +24,7 @@ https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 ## Basic usage
 * Execute "ShinraMeter.exe"
  
-![launch](http://puu.sh/lxnfd/3526c73586.png)
+![launch](http://puu.sh/lRlOy/f6f38a4018.png)
 
 (it s a fully transparent window, nothing to show)
 * Launch the game (note: The dps meter is completly invisible until you hit something)
