@@ -72,6 +72,16 @@ You can also see that is you press "Shift" + "End", you will copy to the system 
 
 Be carefull, this file is not fool proof. 
 
+The default hotkey are: 
+
+reset => Suppr
+
+paste dps => shift + end
+
+paste damage received => ctrl + end
+
+paste system clipboard => home
+
 Example of copy paste:
 
 ![example copy/paste](http://puu.sh/lJmCF/373062d6a2.png)
