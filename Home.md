@@ -75,8 +75,11 @@ Be carefull, this file is not fool proof.
 The default hotkey are: 
 
 reset => Suppr
+
 paste dps => shift + end
+
 paste damage received => ctrl + end
+
 paste system clipboard => home
 
 Example of copy paste:
