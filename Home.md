@@ -86,6 +86,16 @@ Example of copy paste:
 
 ![example copy/paste](http://puu.sh/lJmCF/373062d6a2.png)
 
+### Configuring language
+You can change the language (for the monsters names only) by editing the file "window.xml".
+![language](http://puu.sh/m3Vcb/23e467d2f0.png)
+The supported value are:
+- "NA"
+- "EU-EN"
+- "EU-FR"
+- "EU-GER"
+- "RU"
+
 ## Calcul
 ### DPS
 dps = player_total_damage / (player_last_hit - player_first_hit)
