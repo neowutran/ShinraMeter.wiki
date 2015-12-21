@@ -89,6 +89,7 @@ Example of copy paste:
 ### Configuring language
 You can change the language (for the monsters names only) by editing the file "window.xml".
 ![language](http://puu.sh/m3Vcb/23e467d2f0.png)
+
 The supported value are:
 - "NA"
 - "EU-EN"
