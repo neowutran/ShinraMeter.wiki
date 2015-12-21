@@ -91,11 +91,11 @@ You can change the language (for the monsters names only) by editing the file "w
 ![language](http://puu.sh/m3Vcb/23e467d2f0.png)
 
 The supported value are:
-- "NA"
-- "EU-EN"
-- "EU-FR"
-- "EU-GER"
-- "RU"
+- NA
+- EU-EN
+- EU-FR
+- EU-GER
+- RU
 
 ## Calcul
 ### DPS
