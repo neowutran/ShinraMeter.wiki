@@ -62,7 +62,7 @@ filter
 
 ## Configuring HotKeys
 To be able to reset, copy the dps & paste it to the game, you must configure the hotkeys. 
-The file you need to edit can be found here => resources/hotkeys.xml
+The file you need to edit can be found here => resources/config/hotkeys.xml
 
 ![hotkeys xml ](http://puu.sh/lxnjL/2e5346c0f2.png)
 
@@ -87,7 +87,7 @@ Example of copy paste:
 ![example copy/paste](http://puu.sh/lJmCF/373062d6a2.png)
 
 ### Configuring language
-You can change the language (for the monsters names only) by editing the file "window.xml".
+You can change the language (for the monsters names only) by editing the file "resources/config/window.xml".
 ![language](http://puu.sh/m3Vcb/23e467d2f0.png)
 
 The supported value are:
@@ -96,6 +96,9 @@ The supported value are:
 - EU-FR
 - EU-GER
 - RU
+
+### Configuring Opacity
+You can change the opacity by editing the file "resources/config/window.xml"
 
 ## Calcul
 ### DPS
