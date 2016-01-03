@@ -63,6 +63,7 @@ filter
 ## Configuring HotKeys
 To be able to reset, copy the dps & paste it to the game, you must configure the hotkeys. 
 The file you need to edit can be found here => resources/config/hotkeys.xml
+
 List of key name available: 
 https://msdn.microsoft.com/en-us/library/system.windows.forms.keys%28v=vs.110%29.aspx
 
