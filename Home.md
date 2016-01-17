@@ -16,6 +16,7 @@ https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 * Basic overlay
 * Hotkeys
 * Auto update
+* DOT/HOT count (experimental)
 
 ## Know problem
 * The overlay work well in Windowed(fullscreen) & Windowed mode. Doesn't work in fullscreen mode.
@@ -78,6 +79,8 @@ Be carefull, this file is not fool proof.
 The default hotkey are: 
 
 reset => Suppr
+
+reset current encounter => Ctrl + Suppr
 
 paste dps => shift + end
 
