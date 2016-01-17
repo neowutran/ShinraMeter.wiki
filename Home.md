@@ -93,7 +93,7 @@ Example of copy paste:
 ![example copy/paste](http://puu.sh/lJmCF/373062d6a2.png)
 
 ### Configuring language
-You can change the language (for the monsters names only) by editing the file "resources/config/window.xml".
+You can change the language by editing the file "resources/config/window.xml".
 ![language](http://puu.sh/m3Vcb/23e467d2f0.png)
 
 The supported value are:
