@@ -11,12 +11,12 @@ https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 * Paste system clipboard to the game
 * Reset dps
 * Encounter filter
-* Auto swich filter from level 60+ bosses
+* Auto swich filter for boss
 * Skills 
 * Basic overlay
 * Hotkeys
 * Auto update
-* DOT/HOT count (experimental)
+* DOT/HOT count
 
 ## Know problem
 * The overlay work well in Windowed(fullscreen) & Windowed mode. Doesn't work in fullscreen mode.
