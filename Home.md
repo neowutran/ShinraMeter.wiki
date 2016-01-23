@@ -16,7 +16,7 @@ https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 * Basic overlay
 * Hotkeys
 * Auto update
-* DOT/HOT count
+* DOT/HOT count (experimental)
 
 ## Know problem
 * The overlay work well in Windowed(fullscreen) & Windowed mode. Doesn't work in fullscreen mode.
