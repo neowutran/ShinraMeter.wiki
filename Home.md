@@ -32,10 +32,15 @@ Exemple 2: The priest of your group use a mana charge. Your DPS meter will be ab
 Exemple 3: Your are the priest of the group, you use a mana charge. Your DPS Meter will be able to see the amount of mana received by everyone. 
 
 ## Words used
+
 Hdmg / Hheal / Hmana: Number of hits (crit or not)
+
 Cdmg / CHeal: Number of crits
+
 Avg blk: Average amount of non crit
+
 Avg crit: Average amount of crit
+
 Avg: Average amount of crit and non crit
   
 
