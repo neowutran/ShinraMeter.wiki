@@ -150,3 +150,7 @@ global_crit_rate = if(player_is_healer){
 return player_heal_crit_rate
 }
 return player_dps_crit_rate
+
+## Comming soon
+- Constit debuf uptime count
+- Consummable & buff detection
