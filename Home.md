@@ -137,7 +137,7 @@ The supported value are:
 - EU-FR
 - EU-GER
 - RU
-- TW (soon)
+- TW
 
 ### Configuring Opacity
 You can change the opacity by editing the file "resources/config/window.xml"
