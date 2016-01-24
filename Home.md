@@ -21,7 +21,7 @@ https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 ## Informations about DOT/HOT
 The DPS Meter can only count few HOT/DOT:
 
-- Mob: The DPS meter is able to count every dot that affect a Mob.
+- Mob: The DPS meter is only able to count YOUR dot that affect the Mob.
 - Yourself: The DPS meter is able to count every DOT/HOT that affect you, and every DOT/HOT that you send to other thing  
 - Party member: The DPS meter is NOT ABLE to count DOT/HOT that doesn't concern yourself. 
 
