@@ -29,7 +29,15 @@ The DPS Meter can only count few HOT/DOT:
 Exemple 1: 
 Your teammate "TOTO" took a DOT from Darkan. Your DPS meter is NOT ABLE to count the damage TOTO took from the darkan's DOT
 Exemple 2: The priest of your group use a mana charge. Your DPS meter will be able to see the mana charge affecting you. It will NOT BE ABLE to see the amount received by your teammate. 
-Exemple 3: Your are the priest of the group, you use a mana charge. Your DPS Meter will be able to see the amount of mana received by everyone.   
+Exemple 3: Your are the priest of the group, you use a mana charge. Your DPS Meter will be able to see the amount of mana received by everyone. 
+
+## Words used
+Hdmg / Hheal / Hmana: Number of hits (crit or not)
+Cdmg / CHeal: Number of crits
+Avg blk: Average amount of non crit
+Avg crit: Average amount of crit
+Avg: Average amount of crit and non crit
+  
 
 ## Know problem
 * The overlay work well in Windowed(fullscreen) & Windowed mode. Doesn't work in fullscreen mode.
