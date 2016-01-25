@@ -155,6 +155,6 @@ return player_heal_crit_rate
 }
 return player_dps_crit_rate
 
-## Comming soon
+## Coming soon
 - Constit debuf uptime count
 - Consummable & buff detection
