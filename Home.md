@@ -75,7 +75,7 @@ That will write technical data about the crash in the file "error.log". Send me 
 (the data are: total damage percentage, dps, crit rate, number of hit received, damage received)
 * Its working !!
 
-* Right click on a player and you will see is skills details (wokrs only max level skills)
+* Right click on a player and you will see is skills details
  ![Skills](http://puu.sh/lJmAf/9440077a07.png)
 
 * Right click on a category (dps, crit rate ... to re-order the skills list)
