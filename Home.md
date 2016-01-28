@@ -16,19 +16,19 @@ https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 * Basic overlay
 * Hotkeys
 * Auto update
-* DOT/HOT count (experimental)
+* DOT/HOT count
 
 ## Informations about DOT/HOT
 The DPS Meter can only count few HOT/DOT:
 
-- Mob: The DPS meter is only able to count YOUR dot that affect the Mob. (need to be rechecked)
+- Mob: The DPS meter is only able to count YOUR dot that affect the Mob.
 - Yourself: The DPS meter is able to count every DOT/HOT that affect you, and every DOT/HOT that you send to other thing  
 - Party member: The DPS meter is NOT ABLE to count DOT/HOT that doesn't concern yourself. 
 
 ###Exemples
 
 Exemple 1: 
-Your teammate "TOTO" took a DOT from Darkan. Your DPS meter is NOT ABLE to count the damage TOTO took from the darkan's DOT (need to be rechecked)
+Your teammate "TOTO" took a DOT from Darkan. Your DPS meter is NOT ABLE to count the damage TOTO took from the darkan's DOT
 
 Exemple 2: The priest of your group use a mana charge. Your DPS meter will be able to see the mana charge affecting you. It will NOT BE ABLE to see the amount received by your teammate. 
 
