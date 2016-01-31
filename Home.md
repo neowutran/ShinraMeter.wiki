@@ -17,6 +17,7 @@ https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 * Hotkeys
 * Auto update
 * DOT/HOT count
+* Endurance debuff detection (experimental)
 
 ## Informations about DOT/HOT
 The DPS Meter can only count few HOT/DOT:
