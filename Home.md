@@ -100,6 +100,8 @@ filter
 
  ![Filter](http://puu.sh/lJmyo/375f433e2d.png)
 
+## Config file
+If your config folder is empty, just run the dps meter & close it, that will create the config file
 
 ## Configuring HotKeys
 To be able to reset, copy the dps & paste it to the game, you must configure the hotkeys. 
