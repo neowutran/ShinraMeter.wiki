@@ -5,6 +5,8 @@
 
 ## Download
 https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
+PS: if you are afraid of self signed certificate, you can download it from here: 
+https://mega.nz/#F!NQIkRT7A!JENfWjcDYM6rMf8k7LEYxA
 
 ## Functionnality
 * Copy/Paste dps to system clipboard
