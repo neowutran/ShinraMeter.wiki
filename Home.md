@@ -171,3 +171,6 @@ Problem => doing that will result in a huge increase of RAM needed. with V0.58, 
 - 5: Timed DPS graph, with consummable, buff and endurance debuf 
 - 6: Maybe a website with the result of each boss, to be able to share data globally.
 
+## Dev
+![threadArchi](http://puu.sh/mT5OA/ca604794b9.png)
+
