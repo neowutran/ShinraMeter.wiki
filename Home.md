@@ -163,7 +163,6 @@ return player_heal_crit_rate
 return player_dps_crit_rate
 
 ## Coming soon
-- 0: Endurance debuf uptime count => DONE, will be added with the next release
 - 1: Add timestamp for each skill. 
 Problem => doing that will result in a huge increase of RAM needed. with V0.58, the shinra meter use ~45Mo of RAM. With that new feature, I expect it will be something like between 100 and 150Mo of RAM after few run.
 - 2: Gl0 request (see teratoday). I need a timestamp on each skill to make it work
