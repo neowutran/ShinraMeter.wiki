@@ -168,6 +168,8 @@ The supported value are:
 ### Configuring Opacity
 You can change the opacity by editing the file "resources/config/window.xml"
 
+### Other config options can be found in window.xml
+
 ## Calcul
 ### DPS
 dps = player_total_damage / (player_last_hit - player_first_hit)
