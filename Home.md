@@ -91,6 +91,9 @@ exemple: crit rate
  ![SkillsR1](http://puu.sh/lJmCj/d9f873611f.png)
  ![SkillsR2](http://puu.sh/lJmDZ/b4599a9e27.png)
 
+* Click on the graph icon => endurance debuff uptime
+![endurance](http://puu.sh/mUbTy/079f4b4597.png)
+
 ## Display
 Once you see something on the dps meter, you can click on it, move it
 
@@ -105,7 +108,7 @@ no filter
 
 filter
 
- ![Filter](http://puu.sh/lJmyo/375f433e2d.png)
+ ![Filter](http://puu.sh/mUbTS/7c475aae2d.png)
 
 ## Config file
 If your config folder is empty, just run the dps meter & close it, that will create the config file
