@@ -5,6 +5,9 @@
 
 ## Download
 https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
+
+direct link:
+
 https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1/download?path=%2F&files=ShinraMeterV0.60.zip
 PS: if you are afraid of self signed certificate, you can download it from here: 
 
