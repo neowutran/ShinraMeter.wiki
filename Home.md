@@ -69,19 +69,22 @@ That will write technical data about the crash in the file "error.log". Send me 
 ## Basic usage
 * Execute "ShinraMeter.exe"
  
-![launch](http://puu.sh/lRlOy/f6f38a4018.png)
+![launch](http://puu.sh/mUc1N/cb7ca3c9c2.png)
 
 (it s a fully transparent window, nothing to show)
 * Launch the game (note: The dps meter is completly invisible until you hit something)
 * Go dps something
 
-![First damage](http://puu.sh/lRlZn/5d75e33cee.png)
+![First damage](http://puu.sh/mUbTS/7c475aae2d.png)
 
 (the data are: total damage percentage, dps, crit rate, number of hit received, damage received)
 * Its working !!
 
 * Right click on a player and you will see is skills details
- ![Skills](http://puu.sh/lJmAf/9440077a07.png)
+ ![Skills](http://puu.sh/mUbUs/fe77274cfb.png)
+ ![SkillsDetails](http://puu.sh/mUbUL/9d3f8c547c.png)
+ ![Heal](http://puu.sh/mUbVi/a557a8e116.png)
+ ![Mana](http://puu.sh/mUbVv/86663b15c0.png)
 
 * Right click on a category (dps, crit rate ... to re-order the skills list)
 exemple: crit rate
@@ -135,8 +138,17 @@ paste damage received => ctrl + end
 paste system clipboard => home
 
 Example of copy paste:
+DPS:
 
-![example copy/paste](http://puu.sh/lJmCF/373062d6a2.png)
+![example copy/paste](http://puu.sh/mUbWb/cad883992e.png)
+
+Damage taken:
+
+![example copy/paste2](http://puu.sh/mUbWs/0d925e7615.png)
+
+Raw clipboard: 
+
+![example copy/paste3](http://puu.sh/mUbWC/b24f1a707d.png)
 
 ### Configuring language
 You can change the language by editing the file "resources/config/window.xml".
