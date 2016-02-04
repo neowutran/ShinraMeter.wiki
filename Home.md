@@ -6,13 +6,13 @@
 ## Download
 https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 
-direct link:
-
-https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1/download?path=%2F&files=ShinraMeterV0.60.zip
-
 PS: if you are afraid of self signed certificate, you can download it from here: 
 
 https://mega.nz/#F!NQIkRT7A!JENfWjcDYM6rMf8k7LEYxA
+
+Forum:
+
+http://forum.teratoday.com/topic/1316-shinrameter-open-source-tera-dps-meter/
 
 ## Functionnality
 * Copy/Paste dps to system clipboard
