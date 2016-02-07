@@ -2,6 +2,7 @@
 ## Prerequisite
 * Winpcap installed https://www.winpcap.org/install/default.htm
 * 4.6 .Net framework
+* Windows 7, 8 or 10
 
 ## Download
 https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
