@@ -1,8 +1,9 @@
 # How to use
 ## Prerequisite
-* Winpcap installed https://www.winpcap.org/install/default.htm
+* Winpcap https://www.winpcap.org/install/default.htm
 * 4.6 .Net framework
 * Auto update work only for Windows 7, 8 or 10
+* Add firewall exception
 
 ## Download
 https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
@@ -26,7 +27,7 @@ http://forum.teratoday.com/topic/1316-shinrameter-open-source-tera-dps-meter/
 * Hotkeys
 * Auto update
 * DOT/HOT count
-* Endurance debuff detection (experimental)
+* Endurance debuff detection
 
 ## Informations about DOT/HOT
 The DPS Meter can only count few HOT/DOT:
@@ -74,8 +75,6 @@ That will write technical data about the crash in the file "error.log". Send me 
 ## Basic usage
 * Execute "ShinraMeter.exe"
  
-![launch](http://puu.sh/mUc1N/cb7ca3c9c2.png)
-
 (it s a fully transparent window, nothing to show)
 * Launch the game (note: The dps meter is completly invisible until you hit something)
 * Go dps something
@@ -185,13 +184,13 @@ return player_heal_crit_rate
 return player_dps_crit_rate
 
 ## Coming soon
-- 1: Add timestamp for each skill. 
+- DONE: Add timestamp for each skill. 
 Problem => doing that will result in a huge increase of RAM needed. with V0.58, the shinra meter use ~45Mo of RAM. With that new feature, I expect it will be something like between 100 and 150Mo of RAM after few run.
-- 2: Gl0 request (see teratoday). I need a timestamp on each skill to make it work
-- 3: Consummable & buff detection. I need a timestamp on each skill to make it work
-- 4: Export data to file
-- 5: Timed DPS graph, with consummable, buff and endurance debuf 
-- 6: Maybe a website with the result of each boss, to be able to share data globally.
+- 1: Gl0 request (see teratoday). I need a timestamp on each skill to make it work
+- 2: Consummable & buff detection. I need a timestamp on each skill to make it work
+- 3: Export data to file
+- 4: Timed DPS graph, with consummable, buff and endurance debuf 
+- 5: Maybe a website with the result of each boss, to be able to share data globally.
 
 ## Dev
 ![threadArchi](http://puu.sh/mT5OA/ca604794b9.png)
