@@ -27,9 +27,12 @@ If you want to close the dps meter, you can just click on the system tray icon
 ### Network
 Raw socket or winpcap
 
-You need to allow shinra meter in the windows firewall
-
+If you use raw socket (default in 0.63), you need to allow shinra meter in the windows firewall
 ( https://github.com/neowutran/ShinraMeter/wiki/Window-firewall )
+
+
+
+If that doesn't work, you can switch back to winpcap:
 
 window.xml to switch
 
