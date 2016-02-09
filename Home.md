@@ -37,7 +37,7 @@ If that doesn't work, you can switch back to winpcap:
 window.xml to switch
 
 `<winpcap>false</winpcap>`
-or
+=>
 `<winpcap>True</winpcap>`
 
 
