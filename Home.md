@@ -24,7 +24,13 @@ Go dps something, and the UI will show up
 
 ### Network
 Raw socket or winpcap
+
 windows.xml to switch
+
+`<winpcap>false</winpcap>`
+or
+`<winpcap>True</winpcap>`
+
 
 ## Functionnality
 * Copy/Paste dps to system clipboard
