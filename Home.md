@@ -30,7 +30,7 @@ Raw socket or winpcap
 You need to allow shinra meter in the windows firewall
 
 
-windows.xml to switch
+window.xml to switch
 
 `<winpcap>false</winpcap>`
 or
