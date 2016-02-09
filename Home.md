@@ -16,6 +16,11 @@ Forum:
 
 http://forum.teratoday.com/topic/1316-shinrameter-open-source-tera-dps-meter/
 
+## !!! 
+When you run the shinra meter => no UI, fully invisible. Just a system tray icon to check that the dps meter can connect to the server. 
+
+Go dps something, and the UI will show up
+
 ## Functionnality
 * Copy/Paste dps to system clipboard
 * Paste system clipboard to the game
