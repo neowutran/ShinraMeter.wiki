@@ -22,6 +22,8 @@ When you run the shinra meter => no UI, fully invisible. Just a system tray icon
 
 Go dps something, and the UI will show up
 
+If you want to close the dps meter, you can just click on the system tray icon
+
 ### Network
 Raw socket or winpcap
 
