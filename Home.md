@@ -91,7 +91,6 @@ Avg: Average amount of crit and non crit
 
 ## Know problem
 * The overlay work well in Windowed(fullscreen) & Windowed mode. Doesn't work in fullscreen mode.
-* Won't work with VPN
 
 ## My meter crashed, what should I do? 
 If the dps meter crash, you will see a small popup, who tell you something like "error found". 
