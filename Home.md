@@ -39,7 +39,6 @@ window.xml to switch
 `<winpcap>false</winpcap>`
 =>
 `<winpcap>true</winpcap>`
-( NO MAJ)
 
 ## Functionnality
 * Copy/Paste dps to system clipboard
