@@ -8,3 +8,7 @@ System:
 - Some fix
 - Add buff detection (experimental, need test / work / feedback )
 - Modify boss reset detection (SCHM | EKHM)
+
+Config: 
+- Default network parameter revert back to winpcap
+- Default UI display revert back to "Always visible"
