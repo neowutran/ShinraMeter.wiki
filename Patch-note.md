@@ -1,4 +1,8 @@
-V0.66: 
+V0.67:
+System: 
+- Fix TW name (#33)
+
+V0.66 (current): 
 
 UI: 
 - Right click on the system tray icon display a menu
