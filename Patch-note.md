@@ -2,7 +2,11 @@ V0.67(coming soon):
 
 System: 
 - Fix TW name (#33)
+- Fix encounter auto select
+- Fix damage taken
 
+UI:
+- Add click throu mode
 
 ***
 
