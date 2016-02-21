@@ -211,8 +211,8 @@ return player_dps_crit_rate
 ## Coming soon
 - DONE: Add timestamp for each skill. 
 Problem => doing that will result in a huge increase of RAM needed. with V0.58, the shinra meter use ~45Mo of RAM. With that new feature, I expect it will be something like between 100 and 150Mo of RAM after few run.
-- 1: Gl0 request (see teratoday). I need a timestamp on each skill to make it work
-- 2: Consummable & buff detection. I need a timestamp on each skill to make it work
+- WIP: Gl0 request (see teratoday). I need a timestamp on each skill to make it work
+- DONE: Consummable & buff detection. I need a timestamp on each skill to make it work
 - 3: Export data to file
 - 4: Timed DPS graph, with consummable, buff and endurance debuf 
 - 5: Maybe a website with the result of each boss, to be able to share data globally.
