@@ -167,9 +167,7 @@ paste damage received => ctrl + end
 
 paste system clipboard => home
 
-activate click throu => ctrl + page up
-
-desactivate click throu => ctrl + page down
+switch click throu => ctrl + page up
 
 Example of copy paste:
 DPS:
