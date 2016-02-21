@@ -1,4 +1,14 @@
-V0.67(coming soon):
+V0.68:
+
+System: 
+- Fix #44 #43 #25
+
+UI:
+- Modify click throu mode UI, see teratoday
+
+***
+
+V0.67:
 
 System: 
 - Fix TW name (#33)
@@ -11,7 +21,7 @@ UI:
 ***
 
 
-V0.66 (current): 
+V0.66: 
 
 UI: 
 - Right click on the system tray icon display a menu
