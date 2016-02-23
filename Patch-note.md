@@ -1,4 +1,5 @@
-V0.69:
+V0.69 (experimental):
+
 System:
 - Add JP and KR database / opcode. (If you play on KTera, you MUST change the language settings in windows.xml to KR)
 - Add option to select all encounter during a boss fight (the new icon)
@@ -8,7 +9,7 @@ UI:
 
 ***
 
-V0.68:
+V0.68 (stable):
 
 System: 
 - Fix #44 #43 #25
