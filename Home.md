@@ -157,9 +157,9 @@ Be carefull, this file is not fool proof.
 
 The default hotkey are: 
 
-reset => Suppr
+reset => Suppr / Del
 
-reset current encounter => Ctrl + Suppr
+reset current encounter => Ctrl + Suppr / Ctrl + Del
 
 paste dps => shift + end
 
