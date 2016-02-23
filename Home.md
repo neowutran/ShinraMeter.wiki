@@ -195,6 +195,7 @@ The supported value are:
 - TW
 - JP
 - KR
+- Auto (auto select a language based on the server)
 
 ### Configuring Opacity
 You can change the opacity by editing the file "resources/config/window.xml"
