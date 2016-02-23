@@ -1,4 +1,12 @@
-V0.69 (experimental):
+V0.70: 
+
+UI: 
+- OBS option 
+- Auto select language option
+
+***
+
+V0.69 (stable):
 
 System:
 - Add JP and KR database / opcode. (If you play on KTera, you MUST change the language settings in windows.xml to KR)
