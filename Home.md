@@ -193,6 +193,8 @@ The supported value are:
 - EU-GER
 - RU
 - TW
+- JP
+- KR
 
 ### Configuring Opacity
 You can change the opacity by editing the file "resources/config/window.xml"
