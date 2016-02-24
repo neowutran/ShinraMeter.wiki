@@ -137,6 +137,17 @@ filter
 
  ![Filter](http://puu.sh/mUbTS/7c475aae2d.png)
 
+## The "clock" button
+
+Clock button disabled (default): 
+The dps meter will count only skill against a specific boss entity. 
+Exemple: When you fight Darkan, the dps meter will only count Darkan itself and not the ghosts
+
+Clock button activated: 
+The dps meter will count every entity you fought during the boss fight. 
+Exemple: When you fight Darkan, the dps meter will count Darkan + the ghosts
+
+
 ## Config file
 If your config folder is empty, just run the dps meter & close it, that will create the config file
 
@@ -202,8 +213,8 @@ You can change the opacity by editing the file "resources/config/window.xml"
 
 ### Other config options can be found in window.xml
 
-### OBS
-If you want to use OBS => "resources/config/window.xml"
+### Streaming
+If you want to do streaming using that tool => "resources/config/window.xml"
 `<allow_transparency>false</allow_transparency>`
 
 
