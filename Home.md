@@ -218,11 +218,14 @@ If you want to do streaming using that tool => "resources/config/window.xml"
 `<allow_transparency>false</allow_transparency>`
 
 ### VPN
-If you use a VPN: 
-Add a line in resources/data/servers.txt
+If you use a VPN:
+- Use raw socket mode 
+- Add a line in resources/data/servers.txt
 
 Exemple: if you use a VPN to go to KTera:
-xxx.xxx.xxx.xxx KR [KR] Korea VPN
+
+`xxx.xxx.xxx.xxx KR [KR] Korea VPN`
+
 (ofcourse, remplace xxx.xxx.xxx.xxx by the IP of your VPN)
 
 ## Calcul
