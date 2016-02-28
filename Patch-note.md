@@ -1,3 +1,6 @@
+V0.71:
+- Update dot / skills name
+
 V0.70: 
 
 UI: 
