@@ -149,7 +149,9 @@ Exemple: When you fight Darkan, the dps meter will count Darkan + the ghosts
 
 
 ## Config file
-If your config folder is empty, just run the dps meter & close it, that will create the config file
+If your config folder is empty, just run the dps meter & close it, that will create the config file 
+
+!!! If you modify the configuration file while the meter is running, your modification will automatically be deleted !!!
 
 ## Configuring HotKeys
 To be able to reset, copy the dps & paste it to the game, you must configure the hotkeys. 
