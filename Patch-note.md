@@ -1,3 +1,8 @@
+V0.72:
+- NA update
+
+***
+
 V0.71:
 - Update dot / skills name
 
