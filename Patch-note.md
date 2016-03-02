@@ -1,3 +1,8 @@
+V0.73:
+- RU update
+
+***
+
 V0.72:
 - NA update
 
