@@ -1,3 +1,8 @@
+V0.74:
+- EU update
+
+***
+
 V0.73:
 - RU update
 
