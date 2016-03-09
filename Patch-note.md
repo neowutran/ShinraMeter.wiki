@@ -2,6 +2,8 @@ V0.75:
 - JP update
 - Some fix
 
+***
+
 V0.74:
 - EU update
 
