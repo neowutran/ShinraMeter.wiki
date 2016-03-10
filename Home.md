@@ -1,6 +1,6 @@
 # How to use
 ## Prerequisite
-* Winpcap https://www.winpcap.org/install/default.htm
+* Winpcap http://www.win10pcap.org/download/ (winpcap is deprecated, use raw sockets instead)
 * 4.6 .Net framework
 * Auto update work only for Windows 7, 8 or 10
 * Add firewall exception
