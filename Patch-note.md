@@ -1,5 +1,5 @@
 V0.77: 
-- PPPOE connexion support (thanks to GlO)
+- PPP connexion support (thanks to GlO)
 
 ***
 
