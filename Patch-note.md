@@ -1,7 +1,12 @@
+V0.77: 
+- PPPOE connexion support (thanks to GlO)
+
+***
+
 V0.76:
 - FR language file fix
 - KR region fix
-- PPPOE connexion support (thanks to GlO)
+
 
 ***
 
