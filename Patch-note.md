@@ -1,3 +1,10 @@
+V0.76:
+- FR language file fix
+- KR region fix
+- PPPOE connexion support (thanks to GlO)
+
+***
+
 V0.75: 
 - JP update
 - Some fix
