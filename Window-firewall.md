@@ -1,3 +1,11 @@
+=======
+Easy way:
+(starting from V0.78)
+Just run "add_firewall_exception.bat" in administrator mode
+
+==========:
+Manual way
+
 Add a firewall exception: 
 
 Settings -> window firawall 
