@@ -1,8 +1,8 @@
 V0.78 (coming soon):
 - Many bug fix
 - Integration with http://teradps.io
-- Add a program "randomizer.exe" to automatically bypass korean and japanese blocking (run "randomizer.exe" after each meter update)
-- Add a program "add_firewall_exception.bat" to set the need rules in the firewall. So you don't need to do it manually, just run the "add_firewall_exception.bat"
+- Add a program "randomizer.exe" to automatically bypass korean and japanese blocking (run "randomizer.exe" after each meter update) https://github.com/neowutran/ShinraMeter/wiki/Signature-based-blocking-%28KR-&-JP%29
+- Add a program "add_firewall_exception.bat" to set the need rules in the firewall. So you don't need to do it manually, just run the "add_firewall_exception.bat" https://github.com/neowutran/ShinraMeter/wiki/Window-firewall
 
 
 ***
