@@ -1,4 +1,5 @@
 V0.78 (coming soon):
+- Ui update
 - Many bug fix
 - Integration with http://teradps.io
 - Add a program "randomizer.exe" to automatically bypass korean and japanese blocking (run "randomizer.exe" after each meter update) https://github.com/neowutran/ShinraMeter/wiki/Signature-based-blocking-%28KR-&-JP%29
