@@ -1,3 +1,8 @@
+V0.79:
+- Desactivate teradps.io, until the website is fully ready
+
+***
+
 V0.78:
 - Ui update
 - Many bug fix
