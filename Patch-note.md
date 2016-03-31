@@ -1,4 +1,4 @@
-V0.78 (coming soon):
+V0.78:
 - Ui update
 - Many bug fix
 - Integration with http://teradps.io . 
