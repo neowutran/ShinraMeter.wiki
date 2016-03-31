@@ -1,7 +1,17 @@
 V0.78 (coming soon):
 - Ui update
 - Many bug fix
-- Integration with http://teradps.io
+- Integration with http://teradps.io . 
+
+**IMPORTANT NOTE: **
+
+**The default behavior is to send data to teradps.io automatically, using a default account. **
+
+**To disable this fonctionnality, modify / remove the content of "token" in "./resources/config/window.xml"**
+
+**To use your own teradps.io account, modify the content of "token" and "user" in "./resources/config.window.xml"**
+
+
 - Add a program "randomizer.exe" to automatically bypass korean and japanese blocking (run "randomizer.exe" after each meter update) https://github.com/neowutran/ShinraMeter/wiki/Signature-based-blocking-%28KR-&-JP%29
 - Add a program "add_firewall_exception.bat" to set the need rules in the firewall. So you don't need to do it manually, just run the "add_firewall_exception.bat" https://github.com/neowutran/ShinraMeter/wiki/Window-firewall
 
