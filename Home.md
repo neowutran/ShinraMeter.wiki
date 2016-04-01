@@ -21,21 +21,11 @@ Forum:
 
 http://forum.teratoday.com/topic/1316-shinrameter-open-source-tera-dps-meter/
 
-## !!! 
-### UI
-When you run the shinra meter => no UI, fully invisible. Just a system tray icon to check that the dps meter can connect to the server. 
-
-Go dps something, and the UI will show up
-
-If you want to close the dps meter, you can just click on the system tray icon
-
 ### Network
 Raw socket or winpcap
 
 If you use raw socket, you need to allow shinra meter in the windows firewall
 ( https://github.com/neowutran/ShinraMeter/wiki/Window-firewall )
-
-
 
 If that doesn't work, you can switch back to winpcap:
 
