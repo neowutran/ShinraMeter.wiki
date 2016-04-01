@@ -27,13 +27,10 @@ Raw socket or winpcap
 If you use raw socket, you need to allow shinra meter in the windows firewall
 ( https://github.com/neowutran/ShinraMeter/wiki/Window-firewall )
 
-If that doesn't work, you can switch back to winpcap:
-
-window.xml to switch
-
-`<winpcap>false</winpcap>`
-=>
-`<winpcap>true</winpcap>`
+Edit window.xml to switch
+`<winpcap>false</winpcap>` for raw sockets
+or 
+`<winpcap>true</winpcap>` for winpcap mode
 
 ## Functionnality
 * Copy/Paste dps to system clipboard
