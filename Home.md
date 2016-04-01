@@ -57,6 +57,7 @@ window.xml to switch
 * Auto update
 * DOT/HOT count
 * Endurance debuff detection
+* http://teradps.io integration
 
 ## Informations about DOT/HOT
 The DPS Meter can only count few HOT/DOT:
@@ -103,28 +104,26 @@ That will write technical data about the crash in the file "error.log". Send me 
 ## Basic usage
 * Execute "ShinraMeter.exe"
  
-(it s a fully transparent window, nothing to show)
-* Launch the game (note: The dps meter is completly invisible until you hit something)
+* Launch the game
 * Go dps something
 
-![First damage](http://puu.sh/mUbTS/7c475aae2d.png)
+![First damage](http://puu.sh/o2jQC/355ccd3450.png)
 
 (the data are: total damage percentage, dps, crit rate, number of hit received, damage received)
 * Its working !!
 
 * Right click on a player and you will see is skills details
- ![Skills](http://puu.sh/mUbUs/fe77274cfb.png)
- ![SkillsDetails](http://puu.sh/mUbUL/9d3f8c547c.png)
- ![Heal](http://puu.sh/mUbVi/a557a8e116.png)
- ![Mana](http://puu.sh/mUbVv/86663b15c0.png)
+ ![Skills](http://puu.sh/o2jSS/349b2c758d.png)
+ ![SkillsDetails](http://puu.sh/o2k0C/36b7679aac.png)
+ ![Heal](http://puu.sh/o2jUn/9283a8e5ba.png)
+ ![Mana](http://puu.sh/o2jVr/ac793a9252.png)
+ ![Buff](http://puu.sh/o2jYq/52ec15ba01.png)
 
 * Right click on a category (dps, crit rate ... to re-order the skills list)
-exemple: crit rate
- ![SkillsR1](http://puu.sh/lJmCj/d9f873611f.png)
- ![SkillsR2](http://puu.sh/lJmDZ/b4599a9e27.png)
 
 * Click on the graph icon => endurance debuff uptime
-![endurance](http://puu.sh/mUbTy/079f4b4597.png)
+
+![endurance](http://puu.sh/o2jRX/8d234f9c3a.png)
 
 ## Display
 Once you see something on the dps meter, you can click on it, move it
@@ -132,15 +131,6 @@ Once you see something on the dps meter, you can click on it, move it
 ## Encounter filter
 You can filter your encounter.
 There is also an auto swich filter to the bosses from level 60+ dungeon. 
-Exemple: 
-
-no filter 
-
- ![NoFilter](http://puu.sh/lJmEx/ab3727ff32.png)
-
-filter
-
- ![Filter](http://puu.sh/mUbTS/7c475aae2d.png)
 
 ## The "clock" button
 
@@ -148,10 +138,13 @@ Clock button disabled (default):
 The dps meter will count only skill against a specific boss entity. 
 Exemple: When you fight Darkan, the dps meter will only count Darkan itself and not the ghosts
 
+![ek1](http://puu.sh/o2jQC/355ccd3450.png)
+
 Clock button activated: 
 The dps meter will count every entity you fought during the boss fight. 
 Exemple: When you fight Darkan, the dps meter will count Darkan + the ghosts
 
+![ek2](http://puu.sh/o2k1Z/e7e5eb5e18.png)
 
 ## Config file
 If your config folder is empty, just run the dps meter & close it, that will create the config file 
@@ -219,6 +212,14 @@ The supported value are:
 You can change the opacity by editing the file "resources/config/window.xml"
 
 ### Other config options can be found in window.xml
+
+![config](http://puu.sh/o2k4A/24737d4085.png)
+
+### TeraDps.io integration
+https://github.com/neowutran/ShinraMeter/wiki/TeraDps.io-integration
+
+### Dps meter blocking
+https://github.com/neowutran/ShinraMeter/wiki/Signature-based-blocking-%28KR-&-JP%29
 
 ### Streaming
 If you want to do streaming using that tool => "resources/config/window.xml"
