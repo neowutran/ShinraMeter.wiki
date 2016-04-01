@@ -83,10 +83,6 @@ Avg crit: Average amount of crit
 
 Avg: Average amount of crit and non crit
   
-
-## Know problem
-* The overlay work well in Windowed(fullscreen) & Windowed mode. Doesn't work in fullscreen mode.
-
 ## My meter crashed, what should I do? 
 If the dps meter crash, you will see a small popup, who tell you something like "error found". 
 That will write technical data about the crash in the file "error.log". Send me the content of this file, and I will be able to fix the problem. (when you restart the meter, error.log is destroyed, be carefull)
