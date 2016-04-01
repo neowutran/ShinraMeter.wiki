@@ -85,7 +85,7 @@ Avg: Average amount of crit and non crit
   
 ## My meter crashed, what should I do? 
 If the dps meter crash, you will see a small popup, who tell you something like "error found". 
-That will write technical data about the crash in the file "error.log". Send me the content of this file, and I will be able to fix the problem. (when you restart the meter, error.log is destroyed, be carefull)
+That will write technical data about the crash in the file "error.log". Send me the content of this file, and I will be able to fix the problem.
 
 ## Basic usage
 * Execute "ShinraMeter.exe"
@@ -134,8 +134,6 @@ Exemple: When you fight Darkan, the dps meter will count Darkan + the ghosts
 
 ## Config file
 If your config folder is empty, just run the dps meter & close it, that will create the config file 
-
-!!! If you modify the configuration file while the meter is running, your modification will automatically be deleted !!!
 
 ## Configuring HotKeys
 To be able to reset, copy the dps & paste it to the game, you must configure the hotkeys. 
@@ -236,10 +234,10 @@ return player_dps_crit_rate
 Problem => doing that will result in a huge increase of RAM needed. with V0.58, the shinra meter use ~45Mo of RAM. With that new feature, I expect it will be something like between 100 and 150Mo of RAM after few run.
 - DONE: Gl0 request (see teratoday). I need a timestamp on each skill to make it work
 - DONE: Consummable & buff detection. I need a timestamp on each skill to make it work
-- 3: Export data to file
-- 4: Timed DPS graph, with consummable, buff and endurance debuf (that will be another project, web project)
-- 5: Maybe a website with the result of each boss, to be able to share data globally.
-- 6: Death detection & death / alive uptime
+- DONE: Maybe a website with the result of each boss, to be able to share data globally.
+- DONE: Death detection & death / alive uptime
+- Soon: Export data to file
+- Timed DPS graph, with consummable, buff and endurance debuf (that will be another project, web project)
 
 
 ## Dev
