@@ -1,3 +1,10 @@
+V0.81:
+- Bugs fixes 
+- UI modification
+- Re-enable teradps.io integration, for stress testing purpose
+
+***
+
 V0.80:
 - Bug fixe #79
 
