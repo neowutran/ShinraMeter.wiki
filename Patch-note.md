@@ -1,3 +1,8 @@
+V0.82: 
+- UI update
+- Add button to with encounter submitted to teradps.io
+- Remove the default account of teradps.io, you need to create your own account (https://github.com/neowutran/ShinraMeter/wiki/TeraDps.io-integration)
+
 V0.81:
 - Bugs fixes 
 - UI modification
