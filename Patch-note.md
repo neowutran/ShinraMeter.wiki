@@ -1,3 +1,8 @@
+V0.85:
+- Paste fix
+
+***
+
 V0.84:
 - Fix JP
 - Autoupdate system a bit modified. Need to manually download this version, autoupdate won't work
