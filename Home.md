@@ -145,7 +145,7 @@ https://msdn.microsoft.com/en-us/library/system.windows.forms.keys%28v=vs.110%29
 
 ![hotkeys xml ](http://puu.sh/lxnjL/2e5346c0f2.png)
 
-(Available command: "{name}", "{damage_received}", "{percentage}" => percentage of the total damage dealt, "{damage_dealt}", "{dps}", "\"=> new line )
+(Available command: "{name}", "{damage_received}", "{percentage}" => percentage of the total damage dealt, "{damage_dealt}", "{dps}", "{global_dps}", "{deaths}", "{death_duration}", "{biggest_crit}", "{fullname}", "{interval}",   "\"=> new line )
 
 You can also see that is you press "Shift" + "End", you will copy to the system clipboard & paste the dps
 
