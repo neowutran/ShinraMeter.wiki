@@ -1,3 +1,9 @@
+V0.86:
+- Bugs fixes
+- Default dps is now global dps instead of individual dps
+
+***
+
 V0.85:
 - Paste fix
 
