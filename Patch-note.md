@@ -1,3 +1,8 @@
+V0.88:
+- Should fix winpcap problem (offloading & checksum)
+
+***
+
 V0.86:
 - Bugs fixes
 - Default dps is now global dps instead of individual dps
