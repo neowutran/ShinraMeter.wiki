@@ -1,6 +1,8 @@
 V0.89:
 - Some fixes on autoupdate
 
+***
+
 V0.88:
 - Should fix winpcap problem (offloading & checksum)
 
