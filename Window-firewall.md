@@ -1,4 +1,4 @@
-# Easy way:
+# Easy way (not 100% success):
 (starting from V0.78)
 
 Just run "add_firewall_exception.bat" in administrator mode
