@@ -218,7 +218,8 @@ Exemple: if you use a VPN to go to KTera:
 
 ## Calcul
 ### DPS
-dps = player_total_damage / (player_last_hit - player_first_hit)
+dps = player_total_damage / (team_last_hit - team_first_hit)
+personal dps (when you put the mouse over the dps) = player_total_damage / (player_last_hit - player_first_hit)
 ### Crit rate
 global_crit_rate = if(player_is_healer){
 return player_heal_crit_rate
