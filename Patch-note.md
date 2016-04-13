@@ -1,3 +1,8 @@
+V0.90:
+- Bugs fixes
+
+***
+
 V0.89:
 - Some fixes on autoupdate
 
