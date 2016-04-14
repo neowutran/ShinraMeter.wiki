@@ -1,3 +1,9 @@
+V0.91:
+- Bugs fixes
+- KR update
+
+***
+
 V0.90:
 - Bugs fixes
 - Add options to disable some hotkeys (<key>None</key> in hotkeys.xml) 
