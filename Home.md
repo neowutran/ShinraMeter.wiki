@@ -190,6 +190,11 @@ The supported value are:
 ### Configuring Opacity
 You can change the opacity by editing the file "resources/config/window.xml"
 
+### Excel export
+In window.xml => `<excel>true</excel>`
+Once you have done this, when you kill a boss, a excel file will be stored in `./resources/logs/`
+
+
 ### Other config options can be found in window.xml
 
 ![config](http://puu.sh/o2k4A/24737d4085.png)
