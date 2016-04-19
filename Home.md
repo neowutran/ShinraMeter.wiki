@@ -32,6 +32,8 @@ or
 * Skills 
 * Basic overlay
 * Hotkeys
+* Excel export
+* Ingame chat copy
 * Auto update
 * DOT/HOT count
 * Endurance debuff detection
@@ -109,7 +111,8 @@ There is also an auto swich filter to the bosses from level 60+ dungeon.
 ## System tray icon 
 
 ![system tray](http://puu.sh/o2k3u/293c025eeb.png)
-
+If the dps meter goes in the background without any reason, click on the icon tray. 
+If you want to switch between "always visible" and "visible only when Tera is the active window", double click on the icon tray
 ## The "clock" button
 
 Clock button disabled (default): 
