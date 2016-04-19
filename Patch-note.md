@@ -1,3 +1,14 @@
+V0.92:
+- Ui fix
+- Add Excel export
+- Add Ingame chat copy functionality
+- Add slaying state support
+- Add charms support
+- If the dps meter goes in the background without any reason, click on the icon tray. 
+- If you want to switch between "always visible" and "visible only when Tera is the active window", double click on the icon tray
+
+***
+
 V0.91:
 - Bugs fixes
 - KR update
