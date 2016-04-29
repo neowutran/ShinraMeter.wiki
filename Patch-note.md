@@ -1,3 +1,8 @@
+V0.96:
+- Bug fixes
+- Add "Count only party members" option
+
+***
 V0.95: 
 - ~ refactor ~
 
