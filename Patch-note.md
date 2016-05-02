@@ -1,3 +1,8 @@
+V0.97:
+- Bug fixes
+- Add aggro uptime to teradps.io export
+
+***
 V0.96:
 - Bug fixes
 - Add "Count only party members" option
