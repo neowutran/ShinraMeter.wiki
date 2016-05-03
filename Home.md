@@ -214,11 +214,11 @@ If you use a VPN:
 - Use raw socket mode 
 - Add a line in resources/data/servers.txt
 
-Exemple: if you use a VPN to go to KTera:
+Example: if you use a VPN to go to KTera:
 
 `xxx.xxx.xxx.xxx KR  VPN`
 
-(ofcourse, remplace xxx.xxx.xxx.xxx by the IP of your VPN)
+(Of course, replace xxx.xxx.xxx.xxx by the IP of your VPN. You can find, which one Tera.exe is connecting in resource manger).
 Notice 2 spaces between region and server name
 
 ## Calcul
@@ -235,11 +235,11 @@ return player_dps_crit_rate
 - DONE: Add timestamp for each skill. 
 Problem => doing that will result in a huge increase of RAM needed. with V0.58, the shinra meter use ~45Mo of RAM. With that new feature, I expect it will be something like between 100 and 150Mo of RAM after few run.
 - DONE: Gl0 request (see teratoday). I need a timestamp on each skill to make it work
-- DONE: Consummable & buff detection. I need a timestamp on each skill to make it work
+- DONE: Consumable & buff detection. I need a timestamp on each skill to make it work
 - DONE: Maybe a website with the result of each boss, to be able to share data globally.
 - DONE: Death detection & death / alive uptime
 - Soon: Export data to file
-- Timed DPS graph, with consummable, buff and endurance debuf (that will be another project, web project)
+- Timed DPS graph, with consumable, buff and endurance debuff (that will be another project, web project)
 
 
 ## Dev
