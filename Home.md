@@ -216,9 +216,10 @@ If you use a VPN:
 
 Exemple: if you use a VPN to go to KTera:
 
-`xxx.xxx.xxx.xxx KR [KR] Korea VPN`
+`xxx.xxx.xxx.xxx KR  VPN`
 
 (ofcourse, remplace xxx.xxx.xxx.xxx by the IP of your VPN)
+Notice 2 spaces between region and server name
 
 ## Calcul
 ### DPS
