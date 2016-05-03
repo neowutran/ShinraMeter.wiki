@@ -1,3 +1,8 @@
+V0.98:
+- KR Update
+- Add context menu option to disable teradps.io export
+
+***
 V0.97:
 - Bug fixes
 - Add aggro uptime to teradps.io export
