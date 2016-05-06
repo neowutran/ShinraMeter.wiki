@@ -1,3 +1,10 @@
+V0.99:
+- Bug fixes 
+- Double click on healer crits to switch between damage crit and heal crit
+- Anonymous statistics sending
+
+***
+
 V0.98:
 - KR Update
 - Add context menu option to disable teradps.io export
