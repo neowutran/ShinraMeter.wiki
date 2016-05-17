@@ -1,3 +1,10 @@
+V1.01:
+- NA update
+- Bugs fixes
+- Add excel graph
+
+***
+
 V1.0:
 - Fix KR database and export errors.
 
