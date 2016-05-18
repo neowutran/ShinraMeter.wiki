@@ -1,3 +1,8 @@
+V1.02:
+- RU
+
+***
+
 V1.01:
 - NA update
 - Bugs fixes
