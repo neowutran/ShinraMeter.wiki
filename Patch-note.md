@@ -1,3 +1,8 @@
+V1.03:
+- Bug fix: Excel export can make the meter crash
+
+***
+
 V1.02:
 - RU
 
