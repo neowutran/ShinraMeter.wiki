@@ -14,7 +14,7 @@ new: https://discordapp.com/channels/169587841859452928/
 old: http://forum.teratoday.com/topic/1316-shinrameter-open-source-tera-dps-meter/
 
 ## IMPORTANT NOTE
-Do not put the config file in read-only mode, it will make the meter crash. The meter modify the files on close, so will crash on close if the files are in read-only
+Do not put the config files in read-only mode, this will prevent meter from loading them and make the meter crash on exit. The meter need access to modify these files to save actual settings.
 
 ## Network
 Raw socket or winpcap
