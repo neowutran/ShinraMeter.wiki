@@ -8,11 +8,15 @@
 ## Download
 https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
 
-Forum:
+## Forum:
+new: https://discordapp.com/channels/169587841859452928/
 
-http://forum.teratoday.com/topic/1316-shinrameter-open-source-tera-dps-meter/
+old: http://forum.teratoday.com/topic/1316-shinrameter-open-source-tera-dps-meter/
 
-### Network
+## IMPORTANT NOTE
+Do not put the config file in read-only mode, it will make the meter crash. The meter modify the files on close, so will crash on close if the files are in read-only
+
+## Network
 Raw socket or winpcap
 
 If you use raw socket, you need to allow shinra meter in the windows firewall
