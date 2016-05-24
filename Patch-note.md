@@ -1,3 +1,7 @@
+V1.04:
+- EU
+- Some fix
+
 V1.03:
 - Bug fix: Excel export can make the meter crash
 
