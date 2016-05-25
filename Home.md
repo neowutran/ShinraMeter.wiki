@@ -6,12 +6,10 @@
 * Add firewall exception
 
 ## Download
-https://cloud.neowutran.ovh/index.php/s/e7arRRxkHEIkzU1
+http://neowutran.ovh:8083/updates/
 
 ## Forum:
-new: https://discordapp.com/channels/169587841859452928/
-
-old: http://forum.teratoday.com/topic/1316-shinrameter-open-source-tera-dps-meter/
+https://discordapp.com/channels/169587841859452928/
 
 ## IMPORTANT NOTE
 Do not put the config files in read-only mode, this will prevent meter from loading them and make the meter crash on exit. The meter need access to modify these files to save actual settings.
