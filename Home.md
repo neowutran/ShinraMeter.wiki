@@ -241,8 +241,8 @@ Problem => doing that will result in a huge increase of RAM needed. with V0.58, 
 - DONE: Consumable & buff detection. I need a timestamp on each skill to make it work
 - DONE: Maybe a website with the result of each boss, to be able to share data globally.
 - DONE: Death detection & death / alive uptime
-- Soon: Export data to file
-- Timed DPS graph, with consumable, buff and endurance debuff (that will be another project, web project)
+- DONE: Export data to file
+- DONE: Timed DPS graph, with consumable, buff and endurance debuff (that will be another project, web project)
 
 
 ## Dev
