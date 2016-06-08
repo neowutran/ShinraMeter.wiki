@@ -243,12 +243,13 @@ Problem => doing that will result in a huge increase of RAM needed. with V0.58, 
 - DONE: Death detection & death / alive uptime
 - DONE: Export data to file
 - DONE: Timed DPS graph, with consumable, buff and endurance debuff (that will be another project, web project)
-- TODO: Switch internal datastorage to inmemory sqlite DB + datastorage refactoring (perf expected: http://stackoverflow.com/questions/1711631/improve-insert-per-second-performance-of-sqlite)
+- WIP gl0: detect back crit/ front crit / side crit etc. Position detection. 
+- WIP yuki: Switch internal datastorage to inmemory sqlite DB + datastorage refactoring (perf expected: http://stackoverflow.com/questions/1711631/improve-insert-per-second-performance-of-sqlite).
 - TODO: Remove the deep clone thing to send data to the the UI
 - TODO: Add option to keep only the last X encounter 
 - TODO: Add option to keep only the encounter done in the last X minutes
 - TODO: In case of CPU pb, remove all the previous encounter, except the current one
-- TO THINK: plugin system? (add event, listener, plugin system etc?)
+- TODO: plugin system(add event, listener etc). Basic example: https://code.msdn.microsoft.com/windowsdesktop/Creating-a-simple-plugin-b6174b62
                                                                             
 
 ## Dev
