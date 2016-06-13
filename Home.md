@@ -9,7 +9,7 @@
 http://neowutran.ovh:8083/updates/
 
 ## Forum:
-https://discordapp.com/channels/169587841859452928/
+https://discord.gg/0wjLnPs6HoNFxv6O
 
 ## IMPORTANT NOTE
 Do not put the config files in read-only mode, this will prevent meter from loading them and make the meter crash on exit. The meter need access to modify these files to save actual settings.
