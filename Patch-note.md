@@ -1,3 +1,7 @@
+V1.06:
+- Fix PartyOnly option
+- JP
+
 V1.05: 
 - TeraDps.io: remove dps requirement for SSHM
 - try a fix for death detection
