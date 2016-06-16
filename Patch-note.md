@@ -1,3 +1,10 @@
+V1.07:
+- JP fix
+- Many small bugs fixes
+- Updated MT server IP
+
+***
+
 V1.06:
 - Fix PartyOnly option
 - JP
