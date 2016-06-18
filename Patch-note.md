@@ -1,3 +1,8 @@
+V1.08:
+- JP encryption fix
+
+***
+
 V1.07:
 - JP fix
 - Many small bugs fixes
