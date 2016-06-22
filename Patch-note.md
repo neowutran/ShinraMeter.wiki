@@ -1,3 +1,8 @@
+V1.10:
+- Fix S_GET_USER_GUILD_LOGO error 
+
+***
+
 V1.09:
 - RU update
 - fix missing _ in user names
