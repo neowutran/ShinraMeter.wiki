@@ -1,3 +1,10 @@
+V1.09:
+- RU update
+- fix missing _ in user names
+- fix C_PLAYER_LOCATION null error when no MeterUser defined.
+
+***
+
 V1.08:
 - JP encryption fix
 
