@@ -1,3 +1,8 @@
+V1.11:
+- Enable Manglemire exports for teradps.io
+
+***
+
 V1.10:
 - Fix S_GET_USER_GUILD_LOGO error 
 
