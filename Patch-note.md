@@ -1,3 +1,11 @@
+V1.13:
+- New backend, should consume less CPU and memory
+- KR update
+- Now using user's guild logo as icon.
+
+Due to new backend there can be some bugs, but we will find them.=)
+
+***
 V1.11:
 - Enable Manglemire exports for teradps.io
 
