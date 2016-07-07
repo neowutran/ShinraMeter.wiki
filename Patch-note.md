@@ -1,8 +1,11 @@
 V1.15:
-- EU update
+- EU & NA update
 - bugs fixes
 - Added context menu and hotkey to export current encounter to excel. Can be used to save failed runs for future analyze.
 - Enabled DS3 export to teradps.io
+- Added "count only bosses" feature
+- Added "Detect bosses by HP bar (ignore DB)" feature
+Both features can be switched online via context menu, but last will be applied only for not-seen-before mobs.
 
 ***
 
