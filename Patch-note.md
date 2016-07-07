@@ -1,4 +1,5 @@
 V1.15:
+- EU update
 - bugs fixes
 - Added context menu and hotkey to export current encounter to excel. Can be used to save failed runs for future analyze.
 - Enabled DS3 export to teradps.io
