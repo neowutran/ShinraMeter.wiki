@@ -1,3 +1,8 @@
+V1.17:
+- TW update
+
+***
+
 V1.16:
 - Re add copy dps to clipboard
 - Add skills log functionnality
