@@ -1,3 +1,14 @@
+V1.16:
+- Re add copy dps to clipboard
+- Add skills log functionnality
+- Display side/front/back for each skill (experimental, need feedback and verification)
+- Perf improvement
+- Fix crit heal display (always was a 0%)
+- Fix pet skills display 
+- other small bugs fix
+
+***
+
 V1.15:
 - EU & NA update
 - bugs fixes
