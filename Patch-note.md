@@ -1,3 +1,15 @@
+V1.18:
+- KR update
+- TW server fix
+- Velik mark fix
+- Invert the "clock" icon logic & put tooltip information on it. 
+- Remove the old "eye" icon from the main windows & add it on the system tray menu
+- Submenu for the system tray, having everything on a single big list was a bit huge
+- Add "Performance Information" that display how many packet are waiting to be processed. If this number is egal or above 3000, PC not performant enough, make the meter crash. 
+- (TODO: add option for the excel file name)
+
+***
+
 V1.17:
 - TW update
 
