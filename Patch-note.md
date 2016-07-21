@@ -2,7 +2,7 @@ V1.18:
 - KR update
 - TW server fix
 - Velik mark fix
-- Fix window location parsing
+- Fix saved window location parsing
 - Invert the "clock" icon logic & put tooltip information on it. 
 - Remove the old "eye" icon from the main windows & add it on the system tray menu
 - Submenu for the system tray, having everything on a single big list was a bit huge
