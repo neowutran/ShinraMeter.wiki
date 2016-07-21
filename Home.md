@@ -211,6 +211,7 @@ https://github.com/neowutran/ShinraMeter/wiki/Signature-based-blocking-%28KR-&-J
 ### Streaming
 If you want to do streaming using that tool => "resources/config/window.xml"
 `<allow_transparency>false</allow_transparency>`
+Note: If you use OBS, use OBS Studio and not OBS classic. https://github.com/neowutran/ShinraMeter/issues/141#issuecomment-233786671
 
 ### VPN
 If you use a VPN:
@@ -243,15 +244,13 @@ Problem => doing that will result in a huge increase of RAM needed. with V0.58, 
 - DONE: Death detection & death / alive uptime
 - DONE: Export data to file
 - DONE: Timed DPS graph, with consumable, buff and endurance debuff (that will be another project, web project)
-- WIP gl0: detect back crit/ front crit / side crit etc. Position detection. 
-- WIP yuki: Switch internal datastorage to inmemory sqlite DB + datastorage refactoring (perf expected: http://stackoverflow.com/questions/1711631/improve-insert-per-second-performance-of-sqlite).
-- TODO: Remove the deep clone thing to send data to the the UI
+- DONE: Switch internal datastorage to inmemory sqlite DB + datastorage refactoring (perf expected: http://stackoverflow.com/questions/1711631/improve-insert-per-second-performance-of-sqlite). -- interesting thing to check: test the perf if we replace the sqlite inmemory DB by a just linq lists
+- DONE: In case of CPU pb, remove all the previous encounter, except the current one
+- WIP gl0 -- need many tests: detect back crit/ front crit / side crit etc. Position detection. 
 - TODO: Add option to keep only the last X encounter 
 - TODO: Add option to keep only the encounter done in the last X minutes
-- TODO: In case of CPU pb, remove all the previous encounter, except the current one
-- TODO: plugin system(add event, listener etc). Basic example: https://code.msdn.microsoft.com/windowsdesktop/Creating-a-simple-plugin-b6174b62
+- TODO: plugin system(add event, listener etc). Basic example: https://code.msdn.microsoft.com/windowsdesktop/Creating-a-simple-plugin-b6174b62  -- No idea on how to do this properly
                                                                             
-
 ## Dev
 ![threadArchi](http://puu.sh/mT5OA/ca604794b9.png)
 
