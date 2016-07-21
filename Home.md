@@ -249,6 +249,7 @@ Problem => doing that will result in a huge increase of RAM needed. with V0.58, 
 - WIP gl0 -- need many tests: detect back crit/ front crit / side crit etc. Position detection. 
 - TODO: Add option to keep only the last X encounter 
 - TODO: Add option to keep only the encounter done in the last X minutes
+- TODO: Add filter options for raw skills display 
 - TODO: plugin system(add event, listener etc). Basic example: https://code.msdn.microsoft.com/windowsdesktop/Creating-a-simple-plugin-b6174b62  -- No idea on how to do this properly
                                                                             
 ## Dev
