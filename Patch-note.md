@@ -1,5 +1,6 @@
 V1.19:
 - TODO: Discard incorrect packet instead of making the meter crash (can help with shitty network)
+- TODO: add hotkeys for the "Stay topmost" options (request from RU forums)
 
 **TeraDps.io need support to stay alive: http://teradps.io/premium**
 
