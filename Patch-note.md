@@ -1,3 +1,9 @@
+V1.19:
+- TODO: Discard incorrect packet instead of making the meter crash (can help with shitty network)
+**TeraDps.io need support to stay alive: http://teradps.io/premium**
+
+***
+
 V1.18:
 - KR update
 - TW server fix
