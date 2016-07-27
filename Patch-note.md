@@ -1,6 +1,7 @@
 V1.19:
 - TODO: Discard incorrect packet instead of making the meter crash (can help with shitty network)
-- TODO: add hotkeys for the "Stay topmost" options (request from RU forums)
+- TODO: Add hotkeys for the "Stay topmost" options (request from RU forums)
+- TODO: Save Player Skill Breakdown Window position
 - Fixed: bug with progressbar
 - Fixed: copy/paste make the meter crash in some case
 
