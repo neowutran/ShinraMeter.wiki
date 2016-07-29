@@ -1,6 +1,6 @@
 V1.19:
 - KR update, may be there are some other packet changes that I've missed, need feedback.
-- TODO: Discard incorrect packet instead of making the meter crash (can help with shitty network)
+- Discard incorrect packet instead of making the meter crash (can help with shitty network)
 - TODO: Add hotkeys for the "Stay topmost" options (request from RU forums)
 - TODO: Save Player Skill Breakdown Window position
 - Fixed: topmost was not saved
