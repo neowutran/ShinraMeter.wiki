@@ -2,9 +2,9 @@ V1.19:
 - KR update, may be there are some other packet changes that I've missed, need feedback.
 - Discard incorrect packet instead of making the meter crash (can help with shitty network)
 - Add hotkey for toggle "Stay topmost" option (request from RU forums)
-- TODO: Save Player Skill Breakdown Window position
+- Show skill window near the main window, if it doesn't fit current screen boundaries both on left and on right side - show it in the center of current screen.
 - Fixed: topmost was not saved
-- Fixed: bug with progressbar
+- Fixed: bug with progress bar
 - Fixed: copy/paste make the meter crash in some case
 
 **TeraDps.io need support to stay alive: http://teradps.io/premium**
