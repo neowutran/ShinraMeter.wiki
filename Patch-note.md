@@ -1,3 +1,15 @@
+V1.20:
+- Change connection detection logic.
+That gives us 2 things:
+    1. support of VPN/proxy out-of-box, need just firewall exception for raw sockets
+    2. meter can work without update if new game version is already known by other region (with exception of missing new skill names/abnormals/monster names) 
+
+    (Hope they wouldn't play with encryption more=).
+
+- Fixed: Traverse cut missing from debuffs.
+
+***
+
 V1.19:
 - KR update, may be there are some other packet changes that I've missed, need feedback.
 - Discard incorrect packet instead of making the meter crash (can help with shitty network)
