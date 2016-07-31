@@ -1,9 +1,9 @@
 # How to use
 ## Prerequisite
-* Npcap(https://github.com/nmap/npcap/releases)
+* [Npcap](https://github.com/nmap/npcap/releases) (needed only if raw sockets is not suitable)
 * 4.6 .Net framework
 * Auto update work only for Windows 7, 8 or 10
-* Add firewall exception
+* Add firewall exception (needed only in raw sockets mode)
 
 ## Download
 http://neowutran.ovh:8083/updates/
@@ -17,13 +17,15 @@ Do not put the config files in read-only mode, this will prevent meter from load
 ## Network
 Raw socket or winpcap
 
-If you use raw socket, you need to allow shinra meter in the windows firewall
+If you use raw sockets, you need to allow shinra meter in the windows firewall
 ( https://github.com/neowutran/ShinraMeter/wiki/Window-firewall )
 
 Edit window.xml to switch
 `<winpcap>false</winpcap>` for raw sockets
 or 
 `<winpcap>true</winpcap>` for winpcap mode
+
+If *pcap is not installed - meter fallbacks to raw sockets mode.
 
 ## Functionnality
 * Copy/Paste dps to system clipboard
@@ -213,9 +215,13 @@ If you want to do streaming using that tool => "resources/config/window.xml"
 `<allow_transparency>false</allow_transparency>`
 Note: If you use OBS, use OBS Studio and not OBS classic. https://github.com/neowutran/ShinraMeter/issues/141#issuecomment-233786671
 
-### VPN
-If you use a VPN:
-- Use raw socket mode 
+### VPN/Proxy
+If you are using a VPN/Proxy solution:
+- **Use raw socket mode**
+
+**Most VPN/Proxy solutions should work without further configuration after v 1.20**
+
+If your VPN/Proxy is not working - 
 - Add a line in resources/data/servers.txt
 
 Example: if you use a VPN to go to KTera:
