@@ -1,7 +1,7 @@
 V1.20:
 - Change connection detection logic.
 That gives us 2 things:
-    1. support of VPN/proxy out-of-box, need just firewall exception for raw sockets
+    1. support most of VPN/proxy out-of-box, need just firewall exception for raw sockets
     2. meter can work without update if new game version is already known by other region (with exception of missing new skill names/abnormals/monster names) 
 
     (Hope they wouldn't play with encryption more=).
