@@ -7,6 +7,7 @@ That gives us 2 things:
     (Hope they wouldn't play with encryption more=).
 
 - Fixed: Traverse cut missing from debuffs.
+- Fix missing buffs if buff include hp/mp regen.
 
 ***
 
