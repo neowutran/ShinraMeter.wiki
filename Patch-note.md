@@ -3,6 +3,8 @@ V1.21:
 
     Everybody, who want to see it in their own language - you are welcome: get https://raw.githubusercontent.com/neowutran/ShinraMeter/master/DamageMeter.UI/Properties/Resources.resx , translate strings (all data values) and send to us.
 
+- EU patch
+
 ***
 
 V1.20:
