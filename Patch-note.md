@@ -1,3 +1,10 @@
+V1.21:
+- Added basic localization support. Only menu items, tooltips and messages for now. Rest will be available when we decide, how to deal with different field widths.
+
+    Everybody, who want to see it in their own language - you are welcome: get https://github.com/neowutran/ShinraMeter/blob/master/DamageMeter.UI/Properties/Resources.resx , translate strings (all data values) and send to us.
+
+***
+
 V1.20:
 - Change connection detection logic.
 That gives us 2 things:
