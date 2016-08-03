@@ -1,13 +1,14 @@
-V1.20:
+V1.22:
 - RU update
 - Changes to hit direction detection, but still have issues to fix.
+- Ignore invalid hotkeys.
 
 ***
 
 V1.21:
 - Added basic localization support. Only menu items, tooltips and messages for now. Rest will be available when we decide, how to deal with different field widths.
 
-    Everybody, who want to see it in their own language - you are welcome: get https://raw.githubusercontent.com/neowutran/ShinraMeter/master/DamageMeter.UI/Properties/Resources.resx , translate strings (all data values) and send to us.
+    Everybody, who want to see it in their own language - you are welcome: get https://raw.githubusercontent.com/neowutran/ShinraMeter/master/DamageMeter.Core/LangPack.resx , translate strings (all data values) and send to us.
 
 - EU patch
 
