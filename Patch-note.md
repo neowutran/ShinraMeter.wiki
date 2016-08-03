@@ -1,3 +1,9 @@
+V1.20:
+- RU update
+- Changes to hit direction detection, but still have issues to fix.
+
+***
+
 V1.21:
 - Added basic localization support. Only menu items, tooltips and messages for now. Rest will be available when we decide, how to deal with different field widths.
 
