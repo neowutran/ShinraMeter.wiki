@@ -2,6 +2,7 @@ V1.22:
 - RU update
 - Changes to hit direction detection, but still have issues to fix.
 - Ignore invalid hotkeys.
+- Add config option to override UI language, use [Language Culture Name](https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) or Auto.
 
 ***
 
