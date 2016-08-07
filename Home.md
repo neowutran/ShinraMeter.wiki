@@ -1,4 +1,8 @@
 # How to use
+
+## Download
+http://neowutran.ovh:8083/updates/
+
 ## Prerequisite
 
 1. 4.6 .Net framework (so, need Windows 7sp1 or newer)
@@ -8,11 +12,6 @@
     or
 
     * Install [Npcap](https://github.com/nmap/npcap/releases) (needed only if raw sockets is not suitable)
-
-
-
-## Download
-http://neowutran.ovh:8083/updates/
 
 ## Forum:
 https://discord.gg/0wjLnPs6HoNFxv6O
