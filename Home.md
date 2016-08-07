@@ -7,7 +7,7 @@
 
     or
 
-    * [Npcap](https://github.com/nmap/npcap/releases) (needed only if raw sockets is not suitable)
+    * Install [Npcap](https://github.com/nmap/npcap/releases) (needed only if raw sockets is not suitable)
 
 
 
