@@ -1,9 +1,15 @@
 # How to use
 ## Prerequisite
-* [Npcap](https://github.com/nmap/npcap/releases) (needed only if raw sockets is not suitable)
-* 4.6 .Net framework
-* Auto update work only for Windows 7, 8 or 10
-* Add firewall exception (needed only in raw sockets mode)
+
+1. 4.6 .Net framework (so, need Windows 7sp1 or newer)
+2. Network part: either
+    * Add firewall exception (needed only in raw sockets mode)
+
+    or
+
+    * [Npcap](https://github.com/nmap/npcap/releases) (needed only if raw sockets is not suitable)
+
+
 
 ## Download
 http://neowutran.ovh:8083/updates/
@@ -20,12 +26,15 @@ Raw socket or winpcap
 If you use raw sockets, you need to allow shinra meter in the windows firewall
 ( https://github.com/neowutran/ShinraMeter/wiki/Window-firewall )
 
-Edit window.xml to switch
-`<winpcap>false</winpcap>` for raw sockets
-or 
-`<winpcap>true</winpcap>` for winpcap mode
-
 If *pcap is not installed - meter fallbacks to raw sockets mode.
+If *pcap is installed - You can edit window.xml to switch
+
+- `<winpcap>false</winpcap>` for raw sockets
+
+   or 
+
+- `<winpcap>true</winpcap>` for winpcap mode
+
 
 ## Functionnality
 * Copy/Paste dps to system clipboard
