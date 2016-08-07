@@ -2,6 +2,8 @@ V1.22:
 - RU update
 - Changes to hit direction detection, but still have issues to fix.
 - Ignore invalid hotkeys.
+- Add ja langpack, thanks to [radasuka](https://github.com/radasuka)
+- Most string can be localized now.
 - Add config option to override UI language, use [Language Culture Name](https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) or Auto. If we have no translation for specified language - fallback to en_US.
 
 ***
@@ -9,7 +11,7 @@ V1.22:
 V1.21:
 - Added basic localization support. Only menu items, tooltips and messages for now. Rest will be available when we decide, how to deal with different field widths.
 
-    Everybody, who want to see it in their own language - you are welcome: get https://raw.githubusercontent.com/neowutran/ShinraMeter/master/DamageMeter.Core/LangPack.resx , translate strings (all data values) and send to us.
+    Everybody, who want to see it in their own language - you are welcome: get https://raw.githubusercontent.com/neowutran/ShinraMeter/master/Lang/LP.resx , translate strings (all data values) and send to us.
 
 - EU patch
 
