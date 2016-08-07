@@ -3,7 +3,7 @@
 
 1. 4.6 .Net framework (so, need Windows 7sp1 or newer)
 2. Network part: either
-    * Add firewall exception (needed only in raw sockets mode)
+    * [Add firewall exception](https://github.com/neowutran/ShinraMeter/wiki/Window-firewall) (needed only in raw sockets mode)
 
     or
 
