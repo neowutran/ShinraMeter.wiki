@@ -256,6 +256,9 @@ Problem => doing that will result in a huge increase of RAM needed. with V0.58, 
 - TODO: Add option to keep only the last X encounter 
 - TODO: Add option to keep only the encounter done in the last X minutes
 - TODO: Add filter options for raw skills display 
+- TODO: Add option to choose the number of players displayed
+- TODO: Add scrollbar to main windows if the number of played displayed is too big
+- TODO: Add UI to enter credential to teradps.io & add a button to check if the credential is valid  
 - TODO: plugin system(add event, listener etc). Basic example: https://code.msdn.microsoft.com/windowsdesktop/Creating-a-simple-plugin-b6174b62  -- No idea on how to do this properly
                                                                             
 ## Dev
