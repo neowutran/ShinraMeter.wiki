@@ -1,9 +1,10 @@
 V1.22:
-- RU update
+- RU NA update
 - Changes to hit direction detection, but still have issues to fix.
 - Ignore invalid hotkeys.
 - Fix NumPad keys in copy section.
 - Add ja langpack, thanks to [radasuka](https://github.com/radasuka)
+- Add TW langpack, thancks to [sb032835](https://github.com/sb032835)
 - Most string can be localized now.
 - Add config option to override UI language, use [Language Culture Name](https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) or Auto. If we have no translation for specified language - fallback to en_US.
 
