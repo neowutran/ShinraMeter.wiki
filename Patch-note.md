@@ -1,3 +1,11 @@
+V1.23:
+- JP update
+- Fix missing manacharge icon + some hotdot renames.
+- Disable all teradps.io stuff until someone creates alternative server.
+- Link to new discord channel
+
+***
+
 V1.22:
 - RU NA update
 - Changes to hit direction detection, but still have issues to fix.
