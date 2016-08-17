@@ -14,7 +14,7 @@ http://neowutran.ovh:8083/updates/
     * Install [Npcap](https://github.com/nmap/npcap/releases) (needed only if raw sockets is not suitable)
 
 ## Forum:
-NEW DISCORD: https://discord.gg/p2bYq
+NEW DISCORD: https://discord.gg/anUXQTp
 
 ## IMPORTANT NOTE
 Do not put the config files in read-only mode, this will prevent meter from loading them and make the meter crash on exit. The meter need access to modify these files to save actual settings.
