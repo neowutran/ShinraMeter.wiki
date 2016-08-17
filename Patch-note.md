@@ -2,7 +2,7 @@ V1.23:
 - JP update
 - Fix missing manacharge icon + some hotdot renames.
 - Disable all teradps.io stuff until someone creates alternative server.
-- Link to new discord channel
+- Link to [new discord channel](https://discord.gg/anUXQTp)
 
 ***
 
