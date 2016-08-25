@@ -1,6 +1,6 @@
 V1.24:
 - KR update
-- Added temporary test export to one of alternative servers. (Need to be enabled same way as it was on teradps.io)
+- Added temporary test export to development server. (Need to be enabled same way as it was on teradps.io)
 
 ***
 V1.23:
