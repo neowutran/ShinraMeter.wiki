@@ -1,3 +1,9 @@
+V1.25:
+- Some UI adjustement for raid 30
+- Connect to new teradps.io test server
+
+***
+
 V1.24:
 - KR update
 - Added temporary test export to development server. (Need to be enabled same way as it was on teradps.io)
