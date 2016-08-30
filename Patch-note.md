@@ -1,6 +1,7 @@
 V1.25:
 - Some UI adjustement for raid 30
 - Connect to new teradps.io test server
+- KR update
 
 ***
 
