@@ -260,12 +260,12 @@ Problem => doing that will result in a huge increase of RAM needed. with V0.58, 
 - DONE: Timed DPS graph, with consumable, buff and endurance debuff (that will be another project, web project)
 - DONE: Switch internal datastorage to inmemory sqlite DB + datastorage refactoring (perf expected: http://stackoverflow.com/questions/1711631/improve-insert-per-second-performance-of-sqlite). -- interesting thing to check: test the perf if we replace the sqlite inmemory DB by a just linq lists
 - DONE: In case of CPU pb, remove all the previous encounter, except the current one
+- DONE: Add option to choose the number of players displayed
+- DONE: Add scrollbar to main windows if the number of played displayed is too big
 - WIP gl0 -- need many tests: detect back crit/ front crit / side crit etc. Position detection. 
 - TODO: Add option to keep only the last X encounter 
 - TODO: Add option to keep only the encounter done in the last X minutes
 - TODO: Add filter options for raw skills display 
-- TODO: Add option to choose the number of players displayed
-- TODO: Add scrollbar to main windows if the number of played displayed is too big
 - TODO: Add UI to enter credential to teradps.io & add a button to check if the credential is valid  
 - TODO: plugin system(add event, listener etc). Basic example: https://code.msdn.microsoft.com/windowsdesktop/Creating-a-simple-plugin-b6174b62  -- No idea on how to do this properly
                                                                             
