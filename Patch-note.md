@@ -1,6 +1,6 @@
 V1.27:
 - JP server merge
-- finally fix #184 (no magic=)
+- finally fix https://github.com/neowutran/ShinraMeter/issues/184 (no magic=)
 - update hotdot tooltips - more precise values
 
 ***
