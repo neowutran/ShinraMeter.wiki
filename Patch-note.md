@@ -1,3 +1,8 @@
+V1.27:
+- JP server merge
+
+***
+
 V1.26:
 - Fix https://github.com/neowutran/ShinraMeter/issues/184 (Thanks to Gl0 for woodoo magic)
 
