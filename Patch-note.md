@@ -5,6 +5,8 @@ V1.28:
 
    http://moongourd.net is replacement for teradps.io, now accepting NA EU RU encounters from SSHM and DS3.
 
+   To enable export - just check it in tray context menu.
+
 ***
 
 V1.27:
