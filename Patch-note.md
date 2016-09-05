@@ -1,3 +1,12 @@
+V1.28:
+- bugfixes 	
+- add remote debug log for some issues.
+- moongourd.net export
+
+   http://moongourd.net is replacement for teradps.io, now accepting NA EU RU encounters from SSHM and DS3.
+
+***
+
 V1.27:
 - JP server merge
 - finally fix https://github.com/neowutran/ShinraMeter/issues/184 (no magic=)
