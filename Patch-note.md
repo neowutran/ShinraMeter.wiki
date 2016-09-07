@@ -1,3 +1,11 @@
+V1.29:
+- JP Update
+- RU server merge
+- NA server merge
+- fix error with pasting biggest crit if there was no crits at all. 
+
+***
+
 V1.28:
 - EU servers merge
 - bugfixes 	
@@ -5,7 +13,7 @@ V1.28:
 - add remote debug log for some issues.
 - moongourd.net export
 
-   http://moongourd.net is replacement for teradps.io, now accepting NA EU encounters from SSHM and DS3. RU will be supported after servers merge.
+   http://moongourd.net is replacement for teradps.io, now accepting NA EU encounters from SSHM and DS3. RU probably will be supported after servers merge.
 
    To enable export - just check it in tray context menu.
 
