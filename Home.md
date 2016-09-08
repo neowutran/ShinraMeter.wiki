@@ -14,7 +14,7 @@ https://neowutran.ovh/updates/
     * Install [Npcap](https://github.com/nmap/npcap/releases) (needed only if raw sockets is not suitable)
 
 ## Forum:
-NEW DISCORD: https://discord.gg/anUXQTp
+https://discord.gg/anUXQTp
 
 ## IMPORTANT NOTE
 Do not put the config files in read-only mode, this will prevent meter from loading them and make the meter crash on exit. The meter need access to modify these files to save actual settings.
@@ -45,11 +45,11 @@ If *pcap is installed - You can edit window.xml to switch
 * Basic overlay
 * Hotkeys
 * Excel export
-* Ingame chat copy
+* Ingame chat copy/paste
 * Auto update
 * DOT/HOT count
-* Endurance debuff detection
-* http://teradps.io integration
+* buff and debuff detection
+* http://moongourd.net/ integration
 
 ## Informations about DOT/HOT
 The DPS Meter can only count few HOT/DOT:
@@ -212,9 +212,6 @@ You can change the save path by edition "excel_save_path" in the 'resources/conf
 
 ![config](http://puu.sh/o2k4A/24737d4085.png)
 
-### TeraDps.io integration
-https://github.com/neowutran/ShinraMeter/wiki/TeraDps.io-integration
-
 ### Dps meter blocking
 https://github.com/neowutran/ShinraMeter/wiki/Signature-based-blocking-%28KR-&-JP%29
 
@@ -263,10 +260,10 @@ Problem => doing that will result in a huge increase of RAM needed. with V0.58, 
 - DONE: Add option to choose the number of players displayed
 - DONE: Add scrollbar to main windows if the number of played displayed is too big
 - WIP gl0 -- need many tests: detect back crit/ front crit / side crit etc. Position detection. 
+- TODO: Add filter options for raw skills display 
+- TODO: debug "stop counting" issue
 - TODO: Add option to keep only the last X encounter 
 - TODO: Add option to keep only the encounter done in the last X minutes
-- TODO: Add filter options for raw skills display 
-- TODO: Add UI to enter credential to teradps.io & add a button to check if the credential is valid  
 - TODO: plugin system(add event, listener etc). Basic example: https://code.msdn.microsoft.com/windowsdesktop/Creating-a-simple-plugin-b6174b62  -- No idea on how to do this properly
                                                                             
 ## Dev
