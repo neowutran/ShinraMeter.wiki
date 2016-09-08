@@ -1,3 +1,8 @@
+V1.30:
+- KR update
+
+***
+
 V1.29:
 - JP Update
 - RU server merge
