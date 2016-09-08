@@ -1,7 +1,7 @@
 # How to use
 
 ## Download
-http://neowutran.ovh:8083/updates/
+https://neowutran.ovh/updates/
 
 ## Prerequisite
 
