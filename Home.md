@@ -260,7 +260,7 @@ Problem => doing that will result in a huge increase of RAM needed. with V0.58, 
 - DONE: Add option to choose the number of players displayed
 - DONE: Add scrollbar to main windows if the number of played displayed is too big
 - DONE: Add filter options for raw skills display 
-- WIP waiting for tester -- need many tests: detect back crit/ front crit / side crit etc. Position detection. 
+- WIP waiting for testers -- need many tests: detect back crit/ front crit / side crit etc. Position detection. 
 - WIP gl0: debug "stop counting" issue
 - TODO: Add option to keep only the last X encounter 
 - TODO: Add option to keep only the encounter done in the last X minutes
