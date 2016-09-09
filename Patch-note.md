@@ -1,3 +1,9 @@
+V1.31:
+- Add FR language
+- some ui modifications
+
+***
+
 V1.30:
 - KR update
 
