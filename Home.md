@@ -259,9 +259,9 @@ Problem => doing that will result in a huge increase of RAM needed. with V0.58, 
 - DONE: In case of CPU pb, remove all the previous encounter, except the current one
 - DONE: Add option to choose the number of players displayed
 - DONE: Add scrollbar to main windows if the number of played displayed is too big
-- WIP gl0 -- need many tests: detect back crit/ front crit / side crit etc. Position detection. 
-- TODO: Add filter options for raw skills display 
-- TODO: debug "stop counting" issue
+- DONE: Add filter options for raw skills display 
+- WIP waiting for tester -- need many tests: detect back crit/ front crit / side crit etc. Position detection. 
+- WIP gl0: debug "stop counting" issue
 - TODO: Add option to keep only the last X encounter 
 - TODO: Add option to keep only the encounter done in the last X minutes
 - TODO: plugin system(add event, listener etc). Basic example: https://code.msdn.microsoft.com/windowsdesktop/Creating-a-simple-plugin-b6174b62  -- No idea on how to do this properly
