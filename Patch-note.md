@@ -4,6 +4,7 @@ V1.31:
 - Add some configurations options in the UI 
 - Notify system: Display a popup + play a sound when you receive PM or trading request or IM success or when you are mentionned in a chat with "@YourPseudo" exemple: "@Yukikoo" 
 The sound must be in the directory "./resources/sound/"
+- Add detection of "Blessing of Shakan"
 
 ***
 
