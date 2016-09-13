@@ -261,14 +261,14 @@ Problem => doing that will result in a huge increase of RAM needed. with V0.58, 
 - DONE: Add option to choose the number of players displayed
 - DONE: Add scrollbar to main windows if the number of played displayed is too big
 - DONE: Add filter options for raw skills display 
+- DONE: Add WPF notifi icon / Add full settings form 
+- DONE: Add notificaiton on whisper & when name mentionned
+- DONE: Add notification on trading request
+- DONE: Add notification when IM success
 - WIP waiting for testers -- need many tests: detect back crit/ front crit / side crit etc. Position detection. 
 - WIP gl0: debug "stop counting" issue
-- WIP yukikoo: Add WPF notifi icon / Add full settings form 
-- WIP yukikoo: Add notificaiton on whisper & when name mentionned
-- WIP yukikoo: Add notification on trading request
 - TODO: speedhack detection system 
 - TODO: Add gathering log to be able to detect bot
-- TODO: Add notification when IM success
 - TODO: Add option to keep only the last X encounter 
 - TODO: Add option to keep only the encounter done in the last X minutes
 - TODO: plugin system(add event, listener etc). Basic example: https://code.msdn.microsoft.com/windowsdesktop/Creating-a-simple-plugin-b6174b62  -- No idea on how to do this properly
