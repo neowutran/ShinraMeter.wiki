@@ -42,6 +42,7 @@ If *pcap is installed - You can edit window.xml to switch
 * Encounter filter
 * Auto swich filter for boss
 * Skills 
+* Notify systeme
 * Basic overlay
 * Hotkeys
 * Excel export
