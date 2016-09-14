@@ -221,6 +221,13 @@ If you want to do streaming using that tool => "resources/config/window.xml"
 `<allow_transparency>false</allow_transparency>`
 Note: If you use OBS, use OBS Studio and not OBS classic. https://github.com/neowutran/ShinraMeter/issues/141#issuecomment-233786671
 
+### Notify
+You can notify ppl (popup + sound) with "@Name". 
+Ex: @Yukikoo
+
+Starting with V1.32: You can notify everyone with "@@" (working only for party, guild, raid, and private channels)
+
+
 ### VPN/Proxy
 If you are using a VPN/Proxy solution:
 - **Use raw socket mode**
