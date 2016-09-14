@@ -1,3 +1,9 @@
+V1.32:
+- Fix: https://github.com/neowutran/ShinraMeter/issues/192
+- Add volume configuration
+
+***
+
 V1.31:
 - some ui modifications
 - Add FR language
