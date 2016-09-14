@@ -3,6 +3,7 @@ V1.32:
 - Add volume configuration
 - Add button to test sound 
 - Fix some bugs caused by player relog 
+- Notify system: https://github.com/neowutran/ShinraMeter/wiki#notify
 
 ***
 
