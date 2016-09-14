@@ -67,24 +67,6 @@ Your teammate "TOTO" took a DOT from Darkan. Your DPS meter is NOT ABLE to count
 Exemple 2: The priest of your group use a mana charge. Your DPS meter will be able to see the mana charge affecting you. It will NOT BE ABLE to see the amount received by your teammate. 
 
 Exemple 3: Your are the priest of the group, you use a mana charge. Your DPS Meter will be able to see the amount of mana received by everyone. 
-
-## Informations about healer stats
-
-hit count in healer stats = every heal hit that affect other thing (even himself)
-
-(sum of all heal hit count that affect party member) = (hit count in healer stats) - (hit count that affect the healer) - (hit count that affect other thing like pets)  
-
-## Words used
-
-Hdmg / Hheal / Hmana: Number of hits (crit or not)
-
-Cdmg / CHeal: Number of crits
-
-Avg blk: Average amount of non crit
-
-Avg crit: Average amount of crit
-
-Avg: Average amount of crit and non crit
   
 ## My meter crashed, what should I do? 
 If the dps meter crash, you will see a small popup, who tell you something like "error found". 
@@ -243,43 +225,7 @@ Example: if you use a VPN to go to KTera:
 
 (Of course, replace xxx.xxx.xxx.xxx by the IP of your VPN. You can find, which one Tera.exe is connecting in resource manger).
 Notice 2 spaces between region and server name
-
-## Calcul
-### DPS
-dps = player_total_damage / (team_last_hit - team_first_hit)
-personal dps (when you put the mouse over the dps) = player_total_damage / (player_last_hit - player_first_hit)
-### Crit rate
-global_crit_rate = if(player_is_healer){
-return player_heal_crit_rate
-}
-return player_dps_crit_rate
-
-## Coming soon
-- DONE: Add timestamp for each skill. 
-Problem => doing that will result in a huge increase of RAM needed. with V0.58, the shinra meter use ~45Mo of RAM. With that new feature, I expect it will be something like between 100 and 150Mo of RAM after few run.
-- DONE: Gl0 request (see teratoday). I need a timestamp on each skill to make it work
-- DONE: Consumable & buff detection. I need a timestamp on each skill to make it work
-- DONE: Maybe a website with the result of each boss, to be able to share data globally.
-- DONE: Death detection & death / alive uptime
-- DONE: Export data to file
-- DONE: Timed DPS graph, with consumable, buff and endurance debuff (that will be another project, web project)
-- DONE: Switch internal datastorage to inmemory sqlite DB + datastorage refactoring (perf expected: http://stackoverflow.com/questions/1711631/improve-insert-per-second-performance-of-sqlite). -- interesting thing to check: test the perf if we replace the sqlite inmemory DB by a just linq lists
-- DONE: In case of CPU pb, remove all the previous encounter, except the current one
-- DONE: Add option to choose the number of players displayed
-- DONE: Add scrollbar to main windows if the number of played displayed is too big
-- DONE: Add filter options for raw skills display 
-- DONE: Add WPF notifi icon / Add full settings form 
-- DONE: Add notificaiton on whisper & when name mentionned
-- DONE: Add notification on trading request
-- DONE: Add notification when IM success
-- WIP waiting for testers -- need many tests: detect back crit/ front crit / side crit etc. Position detection. 
-- WIP gl0: debug "stop counting" issue
-- TODO: speedhack detection system 
-- TODO: Add gathering log to be able to detect bot
-- TODO: Add option to keep only the last X encounter 
-- TODO: Add option to keep only the encounter done in the last X minutes
-- TODO: plugin system(add event, listener etc). Basic example: https://code.msdn.microsoft.com/windowsdesktop/Creating-a-simple-plugin-b6174b62  -- No idea on how to do this properly
-                                                                            
+                                         
 ## Dev
 ![threadArchi](http://puu.sh/mT5OA/ca604794b9.png)
 
