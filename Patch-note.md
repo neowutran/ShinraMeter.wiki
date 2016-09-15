@@ -1,6 +1,7 @@
 V1.33:
 - Add option to disable tera hotkeys Alt+Enter (switch between Windowed <-> fullscreen mode)
 - Fix: Issue when C_CHECK_VERSION & LoginServerMessage are not the first packets received
+- Fix missing packet logic 
 
 ***
 
