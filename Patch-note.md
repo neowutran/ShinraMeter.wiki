@@ -3,8 +3,11 @@ V1.32:
 - Add volume configuration
 - Add button to test sound 
 - Add configuration options for chat color
+- Add config file option to set meter priority (may help with "stop counting" issue).
+- Add more workarounds for missed packets.
 - Fix some bugs caused by player relog 
 - Notify system: https://github.com/neowutran/ShinraMeter/wiki#notify
+- Added multiple chat message copy to clipboard when selected by shift+click
 
 ***
 
