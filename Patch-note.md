@@ -2,6 +2,7 @@ V1.32:
 - Fix: https://github.com/neowutran/ShinraMeter/issues/192
 - Add volume configuration
 - Add button to test sound 
+- Add configuration options for chat color
 - Fix some bugs caused by player relog 
 - Notify system: https://github.com/neowutran/ShinraMeter/wiki#notify
 
