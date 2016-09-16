@@ -1,3 +1,8 @@
+V1.37:
+- Some bugs fixes
+
+***
+
 V1.36:
 - Add more debug
 
