@@ -1,3 +1,9 @@
+V1.41:
+- HOT/DOT description update
+- Add some debug infos
+
+***
+
 V1.40:
 - Update KR servers list
 - FR lang update
