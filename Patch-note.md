@@ -1,3 +1,9 @@
+V1.42:
+- Fix bug with the option "remove tera hotkeys alt+enter"
+- Fix bug: Notify popup not displaying
+
+***
+
 V1.41:
 - HOT/DOT description update
 - Add some debug infos
