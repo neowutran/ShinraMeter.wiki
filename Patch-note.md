@@ -1,3 +1,8 @@
+V1.35
+- Some bug fixes + add debugs
+
+***
+
 V1.34:
 - Some bug fixes
 - Double click on sound file text input to display select file dialog
