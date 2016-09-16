@@ -1,3 +1,14 @@
+V1.40:
+- Update KR servers list
+- FR lang update
+
+*** 
+
+V1.39:
+- Add debugs again
+
+***
+
 V1.38:
 - Add debugs
 
