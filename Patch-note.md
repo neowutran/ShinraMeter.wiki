@@ -1,4 +1,9 @@
-V1.35
+V1.36:
+- Add more debug
+
+***
+
+V1.35:
 - Some bug fixes + add debugs
 
 ***
