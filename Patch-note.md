@@ -1,3 +1,8 @@
+V1.43:
+- fix crashing on unknown source
+
+***
+
 V1.42:
 - Fix bug with the option "remove tera hotkeys alt+enter"
 - Fix bug: Notify popup not displaying
