@@ -1,3 +1,11 @@
+V1.45:
+- EU update
+- JP LP update
+- Add notification on local party invite + local trade request
+
+
+***
+
 V1.44:
 - TW update
 - Remove meter from taskbar when topmost active. Hope helps with AU bug (taskbar overlapping windowed fullscreen Tera), not tested, don't have AU.
