@@ -1,8 +1,9 @@
 V1.45:
-- EU update
+- EU RU NA update
 - JP LP update
 - Add notification on local party invite + local trade request
-
+- Add missing dragonblood abnormals
+- Add option to copy "/inspect <Name>" to clipboard when receive party apply request.
 
 ***
 
