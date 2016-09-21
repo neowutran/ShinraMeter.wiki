@@ -3,7 +3,7 @@ V1.45:
 - JP LP update
 - Add notification on local party invite + local trade request
 - Add missing dragonblood abnormals
-- Add option to copy "/inspect <Name>" to clipboard when receive party apply request.
+- Add option to copy `"/inspect <Name>"` to clipboard when receive party apply request.
 
 ***
 
