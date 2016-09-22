@@ -1,3 +1,8 @@
+V1.46:
+- Fix inspect https://github.com/neowutran/ShinraMeter/wiki#inspect
+
+***
+
 V1.45:
 - EU RU NA update
 - JP LP update
