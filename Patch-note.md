@@ -6,6 +6,7 @@ V1.45:
 - Add missing dragonblood abnormals
 - Add option to disable all chat processing and notifications.
 - Add option to copy `"/inspect <Name>"` to clipboard when receive party apply request.
+- Add SSNM DFNM DFHM to site export
 
 ***
 
