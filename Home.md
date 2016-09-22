@@ -208,7 +208,13 @@ Note: If you use OBS, use OBS Studio and not OBS classic. https://github.com/neo
 You can notify ppl (popup + sound) with "@Name". 
 Ex: @Yukikoo
 
-Starting with V1.32: You can notify everyone with "@@" (working only for party, guild, raid, and private channels)
+You can notify everyone with "@@" (working only for party, guild, raid, and private channels)
+
+### Inspect
+When someone apply to your party, the text "/inspect Name_of_the_player_Applying" is saved to your clipboard
+So you can directly paste & inspect the player. 
+
+You can activate or desactivate this option in the options window 
 
 
 ### VPN/Proxy
