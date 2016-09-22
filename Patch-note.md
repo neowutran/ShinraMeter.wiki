@@ -1,8 +1,10 @@
 V1.45:
 - EU RU NA update
 - JP LP update
+- Fix lowestcrit
 - Add notification on local party invite + local trade request
 - Add missing dragonblood abnormals
+- Add option to disable all chat processing and notifications.
 - Add option to copy `"/inspect <Name>"` to clipboard when receive party apply request.
 
 ***
