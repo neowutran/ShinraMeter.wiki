@@ -214,7 +214,7 @@ You can notify everyone with "@@" (working only for party, guild, raid, and priv
 When someone apply to your party, the text "/inspect Name_of_the_player_Applying" is saved to your clipboard
 So you can directly paste & inspect the player. 
 
-You can activate or desactivate this option in the options window 
+You can activate or deactivate this option in the options window 
 
 
 ### VPN/Proxy
