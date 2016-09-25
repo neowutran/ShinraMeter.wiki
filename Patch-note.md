@@ -3,6 +3,7 @@ V1.46:
 - Add TW and JP /inspect commands
 - Do not resize main window over right screen edge
 - Add glyph build upload to moongourd.net
+- Fixed notifications on craft
 
 Пользователи RU серверов, если вы хотите, чтобы ваша статистика продолжала показываться на сайте http://moongourd.net/ru - отключите, пожалуйста ваши блокировщики рекламы для этого сайта. А еще лучше не поленитесь иногда тыкать на баннеры (один клик по баннеру дает больше эффекта чем 1000 показов этого баннера).
 
