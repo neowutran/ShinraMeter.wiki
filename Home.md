@@ -105,9 +105,7 @@ There is also an auto swich filter to the bosses from level 60+ dungeon.
 
 ## System tray icon 
 
-![system tray](http://puu.sh/o2k3u/293c025eeb.png)
-OLD SCREEN
-
+![system tray](https://neowutran.ovh/img/tray.png)
 
 ## The "clock" button
 
