@@ -209,6 +209,46 @@ Ex: @Yukikoo
 
 You can notify everyone with "@@" (working only for party, guild, raid, and private channels)
 
+### Discord connector
+Send data about guild quest in a discord channel. 
+
+Example result: 
+
+![discordExemple1](http://s22.postimg.org/8x8jc9ikx/2016_09_28_23_18_32_guild_infos.png)
+![discordExemple2](http://s22.postimg.org/foyyf47kh/2016_09_28_23_19_22_guild_quests.png)
+
+How to configure: In the window.xml config file, add: 
+` <discord>`
+    `<login>Discord@email.address</login>`
+    `<password>DiscordPassword</password>`
+	`<guilds>`
+	        `<YourGuildServerName_YourGuildName>` 
+			`<guild_infos_channel>DiscordChannelId</guild_infos_channel>`
+			`<guild_quests_channel>DiscordChannelId</guild_quests_channel>`
+			`<server>DiscordServerId</server>`
+		`</YourGuildServerName_YourGuildName>`
+	`</guilds>`
+  `</discord>`
+
+example:
+
+`<discord>`
+    `<login>XYZ@XXXXX.com</login>`
+    `<password>1234567890</password>`
+	`<guilds>`
+		`<killian_redrum>`
+			`<guild_infos_channel>228900710643793920</guild_infos_channel>`
+			`<guild_quests_channel>228900710643793920</guild_quests_channel>`
+			`<server>214778491776794624</server>`
+		`</killian_redrum>`
+	`</guilds>`
+  `</discord>`
+
+To get server & channel id, look at the url: 
+
+![serverId_channelId](http://s22.postimg.org/ws1qamo9d/2016_09_28_23_50_26_general.png)
+
+
 ### Inspect
 When someone apply to your party, the text "/inspect Name_of_the_player_Applying" is saved to your clipboard
 So you can directly paste & inspect the player. 
