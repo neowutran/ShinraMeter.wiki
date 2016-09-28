@@ -218,31 +218,32 @@ Example result:
 ![discordExemple2](http://s22.postimg.org/foyyf47kh/2016_09_28_23_19_22_guild_quests.png)
 
 How to configure: In the window.xml config file, add: 
-` <discord>`
-     `<login>Discord@email.address</login>`
-     `<password>DiscordPassword</password>`
- 	`<guilds>`
- 	        `<YourGuildServerName_YourGuildName>`
- 			`<guild_infos_channel>DiscordChannelId</guild_infos_channel>`
- 			`<guild_quests_channel>DiscordChannelId</guild_quests_channel>`
- 			`<server>DiscordServerId</server>`
- 		`</YourGuildServerName_YourGuildName>`
- 	`</guilds>`
- `</discord>`
+
+    <discord>
+         <login>Discord@email.address</login>
+         <password>DiscordPassword</password>
+ 	    <guilds>
+ 	            <YourGuildServerName_YourGuildName>
+ 			    <guild_infos_channel>DiscordChannelId</guild_infos_channel>
+ 			    <guild_quests_channel>DiscordChannelId</guild_quests_channel>
+ 			    <server>DiscordServerId</server>
+ 		    </YourGuildServerName_YourGuildName>
+ 	    </guilds>
+    </discord>
 
 example:
 
-`<discord>`
-    `<login>XYZ@XXXXX.com</login>`
-    `<password>1234567890</password>`
-	`<guilds>`
-		`<killian_redrum>`
-			`<guild_infos_channel>228900710643793920</guild_infos_channel>`
-			`<guild_quests_channel>228900710643793920</guild_quests_channel>`
-			`<server>214778491776794624</server>`
-		`</killian_redrum>`
-	`</guilds>`
-  `</discord>`
+    <discord>
+        <login>XYZ@XXXXX.com</login>
+        <password>1234567890</password>
+	    <guilds>
+		    <killian_redrum>
+			    <guild_infos_channel>228900710643793920</guild_infos_channel>
+			    <guild_quests_channel>228900710643793920</guild_quests_channel>
+			    <server>214778491776794624</server>
+		    </killian_redrum>
+	   </guilds>
+    </discord>
 
 
 To get server & channel id, look at the url ( https://discordapp.com/channels/ServerID/ChannelId ): 
