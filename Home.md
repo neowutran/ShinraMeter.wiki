@@ -246,7 +246,7 @@ example:
     </discord>
 
 
-To get server & channel id, look at the url ( https://discordapp.com/channels/ServerID/ChannelId ): 
+To get server & channel id, look at the url ( discordapp .com/channels/ServerID/ChannelId ): 
 
 ![serverId_channelId](http://s22.postimg.org/ws1qamo9d/2016_09_28_23_50_26_general.png)
 
