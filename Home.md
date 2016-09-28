@@ -219,16 +219,16 @@ Example result:
 
 How to configure: In the window.xml config file, add: 
 ` <discord>`
-    `<login>Discord@email.address</login>`
-    `<password>DiscordPassword</password>`
-	`<guilds>`
-	        `<YourGuildServerName_YourGuildName>` 
-			`<guild_infos_channel>DiscordChannelId</guild_infos_channel>`
-			`<guild_quests_channel>DiscordChannelId</guild_quests_channel>`
-			`<server>DiscordServerId</server>`
-		`</YourGuildServerName_YourGuildName>`
-	`</guilds>`
-  `</discord>`
+     `<login>Discord@email.address</login>`
+     `<password>DiscordPassword</password>`
+ 	`<guilds>`
+ 	        `<YourGuildServerName_YourGuildName>`
+ 			`<guild_infos_channel>DiscordChannelId</guild_infos_channel>`
+ 			`<guild_quests_channel>DiscordChannelId</guild_quests_channel>`
+ 			`<server>DiscordServerId</server>`
+ 		`</YourGuildServerName_YourGuildName>`
+ 	`</guilds>`
+ `</discord>`
 
 example:
 
@@ -244,7 +244,8 @@ example:
 	`</guilds>`
   `</discord>`
 
-To get server & channel id, look at the url: 
+
+To get server & channel id, look at the url ( https://discordapp.com/channels/ServerID/ChannelId ): 
 
 ![serverId_channelId](http://s22.postimg.org/ws1qamo9d/2016_09_28_23_50_26_general.png)
 
