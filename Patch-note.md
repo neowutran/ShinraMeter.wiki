@@ -1,5 +1,7 @@
-V1.47 (upcoming):
+V1.47:
+- KR update
 - 파티지원 면접 신청시 "/살펴보기 [이름]"이 클립보드에 복사 되며 게임상 채팅창에 붙이기가 가능합니다
+- fix discord config option for guilds/servers with spaces: strip them from config
 
 ***
 
