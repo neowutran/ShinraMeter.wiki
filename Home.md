@@ -252,6 +252,8 @@ To get server & channel id, look at the url ( discordapp .com/channels/ServerID/
 
 USE A DEDICATED CHANNEL. 
 
+THE FILE MUST BE ENCODED IN UTF-8
+
 Data will be updated when you open the guild windows, tab "guild quest"
 
 ### Inspect
