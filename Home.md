@@ -250,6 +250,9 @@ To get server & channel id, look at the url ( discordapp .com/channels/ServerID/
 
 ![serverId_channelId](http://s22.postimg.org/ws1qamo9d/2016_09_28_23_50_26_general.png)
 
+USE A DEDICATED CHANNEL. 
+
+Data will be updated when you open the guild windows, tab "guild quest"
 
 ### Inspect
 When someone apply to your party, the text "/inspect Name_of_the_player_Applying" is saved to your clipboard
