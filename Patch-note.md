@@ -9,7 +9,7 @@ V1.46:
 - Fix inspect https://github.com/neowutran/ShinraMeter/wiki#inspect
 - Add TW and JP /inspect commands
 - Do not resize main window over right screen edge
-- Add glyph build upload to moongourd.net (site side not ready yet)
+- Add glyph build upload to moongourd.net
 - Fixed notifications on craft
 - Integrate a discord bot to send guild quests data. See => https://github.com/neowutran/ShinraMeter/wiki#discord-connector
 
