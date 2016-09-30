@@ -1,7 +1,7 @@
 V1.48:
 - Bugs fixes with discord connector
 - Perf improvement
-- Discord text configurable 
+- Discord text configurable  https://github.com/neowutran/ShinraMeter/wiki#discord-connector
 
 ***
 
