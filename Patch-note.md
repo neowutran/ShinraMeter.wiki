@@ -1,4 +1,4 @@
-V1.48 (upcoming):
+V1.48:
 - Bugs fixes with discord connector
 - Perf improvement
 - Discord text configurable 
