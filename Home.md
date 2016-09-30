@@ -251,12 +251,38 @@ To get server & channel id, look at the url ( discordapp .com/channels/ServerID/
 ![serverId_channelId](http://s22.postimg.org/ws1qamo9d/2016_09_28_23_50_26_general.png)
 
 USE A DEDICATED CHANNEL. 
-
-THE FILE MUST BE ENCODED IN UTF-8
+THE FILE MUST BE ENCODED IN UTF-8.
 
 Data will be updated when you open the guild windows, tab "guild quest"
 
+To configure the text sended to discord, you need to edit window.xml (run the meter once, close it, and option will be available in config file)
+
+
+#### Parameters for `<guild_infos_text>`: 
+
+{guild_guildname}, {guild_gold}, {guild_creationtime}, {guild_lvl}, {guild_master}, {guild_size}, {guild_xp_to_next_level}, {guild_current_xp}, {guild_next_level_xp}, {guild_number_accounts}, {guild_number_characters}, {guild_number_quest_done}, {guild_total_number_quest}, {guild_number_quest_remaining}, {gold_label}, {xp_label}, {active_quest}
+
+#### Parameters for `<reward_content_text>`
+
+{reward_name}, {reward_amount}
+
+#### Parameters for `<target_content_text>`
+
+{target_current_count}, {target_total_count}, {target_remaining}, {target_name}
+
+#### Parameters for `<quest_infos_text>`
+
+All the parameters from `<guild_infos_text>` +
+
+{quest_guildname}, {quest_type}, {quest_size}, {quest_time_remaining}, {quest_is_bam_quest}, {targets}, {rewards}
+
+#### Parameters for `<no_active_quest_text>`
+
+All the parameters from `<guild_infos_text>` +
+{no_quest_text}
+
 ### Inspect
+
 When someone apply to your party, the text "/inspect Name_of_the_player_Applying" is saved to your clipboard
 So you can directly paste & inspect the player. 
 
