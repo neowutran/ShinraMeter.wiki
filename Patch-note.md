@@ -1,3 +1,11 @@
+V1.49:
+- Add Crystalbind notification
+- Raw sockets improvement
+- Skip missing packets (now working)
+- Changed processing logic
+
+***
+
 V1.48:
 - Bugs fixes with discord connector
 - Perf improvement
@@ -19,8 +27,6 @@ V1.46:
 - Add glyph build upload to moongourd.net
 - Fixed notifications on craft
 - Integrate a discord bot to send guild quests data. See => https://github.com/neowutran/ShinraMeter/wiki#discord-connector
-
-Пользователи RU серверов, если вы хотите, чтобы ваша статистика продолжала показываться на сайте http://moongourd.net/ru - отключите, пожалуйста ваши блокировщики рекламы для этого сайта. А еще лучше не поленитесь иногда тыкать на баннеры (один клик по баннеру дает больше эффекта чем 1000 показов этого баннера).
 
 ***
 
