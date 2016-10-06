@@ -1,4 +1,4 @@
-V1.49:
+V1.49 (upcomming):
 - Add Crystalbind notification
 - Raw sockets improvement
 - Skip missing packets (now working)
