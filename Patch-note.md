@@ -1,5 +1,5 @@
 V1.49:
-- A Crystalbind notification
+- Add Crystalbind notification
 - Raw sockets improvement
 - Skip missing packets (now working)
 - Changed processing logic
