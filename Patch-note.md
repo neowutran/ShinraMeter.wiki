@@ -3,6 +3,7 @@ V1.49 (upcomming):
 - Raw sockets improvement
 - Skip missing packets (now working)
 - Changed processing logic
+- TW update
 
 ***
 
