@@ -1,3 +1,8 @@
+V1.50(not released yet):
+- Add notification when you are not on tera windows and boss fight is starting 
+
+***
+
 V1.49:
 - Add Crystalbind notification
 - Raw sockets improvement
