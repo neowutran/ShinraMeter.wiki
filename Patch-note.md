@@ -1,9 +1,10 @@
-V1.49 (upcomming):
-- Add Crystalbind notification
+V1.49:
+- A Crystalbind notification
 - Raw sockets improvement
 - Skip missing packets (now working)
 - Changed processing logic
 - TW update
+- LP updates for zh-TW, ko and ja
 
 ***
 
