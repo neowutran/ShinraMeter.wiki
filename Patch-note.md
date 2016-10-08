@@ -1,5 +1,9 @@
 V1.50(not released yet):
-- Add notification when you are not on tera windows and boss fight is starting 
+- Fix raw socket
+- Fix VPN
+- Fix some bugs with Crystalbind notification (need feedback on the remaining problem)
+- Add chinese LP
+- Update FR LP
 
 ***
 
