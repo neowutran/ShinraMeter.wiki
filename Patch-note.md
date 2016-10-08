@@ -1,4 +1,4 @@
-V1.50(not released yet):
+V1.50:
 - Fix raw socket
 - Fix VPN
 - Fix some bugs with Crystalbind notification (need feedback on the remaining problem)
