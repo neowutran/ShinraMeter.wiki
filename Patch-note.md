@@ -1,3 +1,9 @@
+V1.51 (upcoming):
+- Increase timeout before CB check
+- Add notification on Joy of partying 100% - you can alt-tab from Tera while waiting for people to spawn.
+
+***
+
 V1.50:
 - Fix raw socket
 - Fix VPN
