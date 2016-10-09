@@ -1,8 +1,9 @@
 V1.51 (upcoming):
-- Increase timeout before CB check
+- Increase timeout before CB check. No CB check for players that have no buffs at all (dead/offline/loading/etc).
 - Add notification on Joy of partying 100% - you can alt-tab from Tera while waiting for people to spawn.
 - Add server-overrides.txt to config, so that you shouldn't change servers.txt each update if you use proxy that isn't supported out-of-box.
-- Increase accepted proxy overhead
+- Increase accepted proxy overhead.
+- Fix sorcerer revamp skills.
 
 ***
 
