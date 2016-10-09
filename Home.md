@@ -296,14 +296,13 @@ If you are using a VPN/Proxy solution:
 **Most VPN/Proxy solutions should work without further configuration after v 1.20**
 
 If your VPN/Proxy is not working - 
-- Add a line in resources/data/servers.txt
+- Add a line in config/server-overrides.txt
 
 Example: if you use a VPN to go to KTera:
 
-`xxx.xxx.xxx.xxx KR  VPN`
+`xxx.xxx.xxx.xxx KR VPN`
 
 (Of course, replace xxx.xxx.xxx.xxx by the IP of your VPN. You can find, which one Tera.exe is connecting in resource manger).
-Notice 2 spaces between region and server name
                                          
 ## Dev
 ![threadArchi](http://puu.sh/mT5OA/ca604794b9.png)
