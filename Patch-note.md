@@ -4,6 +4,7 @@ V1.51 (upcoming):
 - Add server-overrides.txt to config, so that you shouldn't change servers.txt each update if you use proxy that isn't supported out-of-box.
 - Increase accepted proxy overhead.
 - Fix sorcerer revamp skills.
+- Fix issue with discord module
 
 ***
 
