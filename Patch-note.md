@@ -1,6 +1,6 @@
-V1.52 (upcomming):
+V1.52 (upcoming):
 - JP update
-- bugfixes
+- bug fixes
 
 ***
 
