@@ -1,3 +1,9 @@
+V1.52 (upcomming):
+- JP update
+- bugfixes
+
+***
+
 V1.51:
 - Increase timeout before CB check. No CB check for players that have no buffs at all (dead/offline/loading/etc).
 - Add notification on Joy of partying 100% - you can alt-tab from Tera while waiting for people to spawn.
