@@ -1,4 +1,5 @@
 V1.52 (upcoming):
+- moongourd.net -> moongourd.com
 - JP update
 - bug fixes
 
