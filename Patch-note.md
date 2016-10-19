@@ -1,3 +1,8 @@
+V1.53:
+- RU update
+
+***
+
 V1.52:
 - moongourd.net -> moongourd.com
 - JP update
