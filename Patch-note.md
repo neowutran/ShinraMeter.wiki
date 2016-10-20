@@ -1,3 +1,9 @@
+V1.54:
+- EU update
+- Multiple display for active guild quests on discord.
+
+***
+
 V1.53:
 - RU update
 
