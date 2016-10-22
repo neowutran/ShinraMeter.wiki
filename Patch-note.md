@@ -1,6 +1,6 @@
 V1.55:
 - add new dungeons to moongourd export
-- format paste string #207 (don't have TW fonts - using KR international font for TW, if formatting is bad - send me font*.gpk from TW client)
+- format paste string [#207](https://github.com/neowutran/ShinraMeter/issues/207) (don't have TW fonts - using KR international font for TW, if formatting is bad - send me font*.gpk from TW client)
 - format paste string in clipboard for monospaced font tables
 - fix crash on deleting numbers in settings menu
 - add OS version to missed packet debug string
