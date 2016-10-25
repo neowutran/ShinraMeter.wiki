@@ -1,3 +1,13 @@
+V1.56:
+- NA update
+- Allow manual site export (works only if there was upload error for current boss)
+- Add checkbox to toggle paste string formating
+- Add buffer at tcp packet level before parsing, hope helps with missing packets
+- TW font width estimating
+- Remove old dungeons from export to moongourd
+
+***
+
 V1.55:
 - add new dungeons to moongourd export
 - format paste string [#207](https://github.com/neowutran/ShinraMeter/issues/207) (don't have TW fonts - using KR international font for TW, if formatting is bad - send me font*.gpk from TW client)
