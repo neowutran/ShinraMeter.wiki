@@ -1,6 +1,7 @@
-V1.57(upcoming):
+V1.57:
 - Add notification for Enrage, Contagion, Hurricane
 - Add sound fallback system (can switch from playing an audio file, to console.beep)
+- raw socket fix
 
 ***
 
