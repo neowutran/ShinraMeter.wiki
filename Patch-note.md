@@ -1,3 +1,9 @@
+V1.57(upcoming):
+- Add notification for Enrage, Contagion, Hurricane
+- Add sound fallback system (can switch from playing an audio file, to console.beep)
+
+***
+
 V1.56:
 - NA update
 - Allow manual site export (works only if there was upload error for current boss)
