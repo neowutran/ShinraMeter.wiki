@@ -69,7 +69,7 @@ Example 2: The priest of your group use a mana charge. Your DPS meter will be ab
 Example 3: Your are the priest of the group, you use a mana charge. Your DPS Meter will be able to see the amount of mana received by everyone. 
   
 ## My meter crashed, what should I do? 
-If the dps meter crash, you will see a small pop-up, who tell you something like "error found". 
+If the dps meter crashes, you will see a small pop-up, who tell you something like "error found". 
 That will write technical data about the crash in the file "error.log". Send me the content of this file, and I will be able to fix the problem.
 
 ## Basic usage
@@ -100,8 +100,8 @@ That will write technical data about the crash in the file "error.log". Send me 
 Once you see something on the dps meter, you can click on it, move it
 
 ## Encounter filter
-You can filter your encounter.
-There is also an auto switch filter to the bosses from level 60+ dungeon. 
+You can filter your encounter by boss.
+Filter switches to next boss when you hit him automatically.
 
 ## System tray icon 
 
@@ -199,8 +199,8 @@ You can change the save path by edition "excel_save_path" in the 'resources/conf
 https://github.com/neowutran/ShinraMeter/wiki/Signature-based-blocking-%28KR-&-JP%29
 
 ### Streaming
-If you want to do streaming using that tool => "resources/config/window.xml"
-`<allow_transparency>false</allow_transparency>`
+If you want meter to show up on a stream as separate window source - disable transparency by changing option to `<allow_transparency>false</allow_transparency>` in ./resources/config/window.xml
+
 Note: If you use OBS, use OBS Studio and not OBS classic. https://github.com/neowutran/ShinraMeter/issues/141#issuecomment-233786671
 
 ### Notify
@@ -283,10 +283,10 @@ All the parameters from `<guild_infos_text>` +
 
 ### Inspect
 
-When someone apply to your party, the text "/inspect Name_of_the_player_Applying" is saved to your clipboard
-So you can directly paste & inspect the player. 
+When someone apply to your party, the text "/inspect Name_of_the_player_Applying" is saved to your clipboard.
+So you can directly paste & inspect the player. (default paste hotkey is "Home", may be changed in ./resources/config/hotkeys.xml)
 
-You can activate or deactivate this option in the options window 
+You can activate or deactivate this option in the options window.
 
 
 ### VPN/Proxy
