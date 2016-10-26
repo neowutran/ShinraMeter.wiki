@@ -35,14 +35,14 @@ If *pcap is installed - You can edit window.xml to switch
 - `<winpcap>true</winpcap>` for winpcap mode
 
 
-## Functionnality
+## Functionality
 * Copy/Paste dps to system clipboard
 * Paste system clipboard to the game
 * Reset dps
 * Encounter filter
-* Auto swich filter for boss
+* Auto switch filter for boss
 * Skills 
-* Notify systeme
+* Notify system
 * Basic overlay
 * Hotkeys
 * Excel export
@@ -59,17 +59,17 @@ The DPS Meter can only count few HOT/DOT:
 - Yourself: The DPS meter is able to count every DOT/HOT that affect you, and every DOT/HOT that you send to other thing  
 - Party member: The DPS meter is NOT ABLE to count DOT/HOT that doesn't concern yourself. 
 
-###Exemples
+###Examples
 
-Exemple 1: 
+Example 1: 
 Your teammate "TOTO" took a DOT from Darkan. Your DPS meter is NOT ABLE to count the damage TOTO took from the darkan's DOT
 
-Exemple 2: The priest of your group use a mana charge. Your DPS meter will be able to see the mana charge affecting you. It will NOT BE ABLE to see the amount received by your teammate. 
+Example 2: The priest of your group use a mana charge. Your DPS meter will be able to see the mana charge affecting you. It will NOT BE ABLE to see the amount received by your teammate. 
 
-Exemple 3: Your are the priest of the group, you use a mana charge. Your DPS Meter will be able to see the amount of mana received by everyone. 
+Example 3: Your are the priest of the group, you use a mana charge. Your DPS Meter will be able to see the amount of mana received by everyone. 
   
 ## My meter crashed, what should I do? 
-If the dps meter crash, you will see a small popup, who tell you something like "error found". 
+If the dps meter crash, you will see a small pop-up, who tell you something like "error found". 
 That will write technical data about the crash in the file "error.log". Send me the content of this file, and I will be able to fix the problem.
 
 ## Basic usage
@@ -101,7 +101,7 @@ Once you see something on the dps meter, you can click on it, move it
 
 ## Encounter filter
 You can filter your encounter.
-There is also an auto swich filter to the bosses from level 60+ dungeon. 
+There is also an auto switch filter to the bosses from level 60+ dungeon. 
 
 ## System tray icon 
 
@@ -112,13 +112,13 @@ There is also an auto swich filter to the bosses from level 60+ dungeon.
 
 Clock button disabled (default): 
 The dps meter will count only skill against a specific boss entity. 
-Exemple: When you fight Darkan, the dps meter will only count Darkan itself and not the ghosts
+Example: When you fight Darkan, the dps meter will only count Darkan itself and not the ghosts
 
 ![ek1](http://puu.sh/o2jQC/355ccd3450.png)
 
 Clock button activated: 
 The dps meter will count every entity you fought during the boss fight. 
-Exemple: When you fight Darkan, the dps meter will count Darkan + the ghosts
+Example: When you fight Darkan, the dps meter will count Darkan + the ghosts
 
 ![ek2](http://puu.sh/o2k1Z/e7e5eb5e18.png)
 
@@ -138,7 +138,7 @@ https://msdn.microsoft.com/en-us/library/system.windows.forms.keys%28v=vs.110%29
 
 You can also see that is you press "Shift" + "End", you will copy to the system clipboard & paste the dps
 
-Be carefull, this file is not fool proof. 
+Be careful, this file is not fool proof. 
 
 The default hotkey are: 
 
@@ -152,7 +152,7 @@ paste damage received => ctrl + end
 
 paste system clipboard => home
 
-switch click throu => ctrl + page up
+switch click through => ctrl + page up
 
 Example of copy paste:
 DPS:
@@ -214,8 +214,8 @@ Send data about guild quest in a discord channel.
 
 Example result: 
 
-![discordExemple1](http://s22.postimg.org/8x8jc9ikx/2016_09_28_23_18_32_guild_infos.png)
-![discordExemple2](http://s22.postimg.org/foyyf47kh/2016_09_28_23_19_22_guild_quests.png)
+![discord Example 1](http://s22.postimg.org/8x8jc9ikx/2016_09_28_23_18_32_guild_infos.png)
+![discord Example 2](http://s22.postimg.org/foyyf47kh/2016_09_28_23_19_22_guild_quests.png)
 
 How to configure: In the window.xml config file, add: 
 
@@ -255,7 +255,7 @@ THE FILE MUST BE ENCODED IN UTF-8.
 
 Data will be updated when you open the guild windows, tab "guild quest"
 
-To configure the text sended to discord, you need to edit window.xml (run the meter once, close it, and option will be available in config file)
+To configure the text sent to discord, you need to edit window.xml (run the meter once, close it, and option will be available in config file)
 
 
 #### Parameters for `<guild_infos_text>`: 
