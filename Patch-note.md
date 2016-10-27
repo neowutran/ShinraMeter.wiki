@@ -1,3 +1,9 @@
+V1.58:
+- KR Update
+- Fix bug with disabling beeps from UI
+
+***
+
 V1.57:
 - Add notification for Enrage, Contagion, Hurricane
 - Add sound fallback system (can switch from playing an audio file, to console.beep)
