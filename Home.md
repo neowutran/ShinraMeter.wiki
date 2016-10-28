@@ -167,8 +167,8 @@ Raw clipboard:
 
 ![example copy/paste3](http://puu.sh/mUbWC/b24f1a707d.png)
 
-### Configuring language
-You can change the language by editing the file "resources/config/window.xml".
+### Configuring DB language
+You can change DB language by editing the file "resources/config/window.xml".
 ![language](http://puu.sh/m3Vcb/23e467d2f0.png)
 
 The supported value are:
@@ -182,8 +182,16 @@ The supported value are:
 - KR
 - Auto (auto select a language based on the server)
 
+### Configuring UI language
+You can change UI language by editing the file "resources/config/window.xml".
+`<ui_language>Auto</ui_language>`, use [Language Culture Name](https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) or Auto. Auto = use system locale.
+If we have no translation for specified language - fallback to en-US.
+
 ### Configuring Opacity
 You can change the opacity by editing the file "resources/config/window.xml"
+
+### Configuring meter windows size
+You can change the scale by editing the file "resources/config/window.xml"
 
 ### Excel export
 In window.xml => `<excel>true</excel>`
