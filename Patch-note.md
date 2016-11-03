@@ -1,3 +1,11 @@
+V1.59 (upcoming):
+- VPN now working via [npcap v10 r14](https://github.com/nmap/npcap/releases/tag/v0.10-r14) or newer, if you have npcap loopback adapter installed. (work with older versions, but may miss adapter due to bug, fixed in this release)
+- Add redirected abnormals (now counting mystics mote hot again + some things that was missed earlier)
+- Don't kill kill ShinraLauncher.exe on update.
+- Some network related changes, that may help to fight missing packets, but may do the opposite - will see it in action. If something goes wrong - we'll fix it or revert changes in the next release.
+
+***
+
 V1.58:
 - KR Update
 - Fix bug with disabling beeps from UI
