@@ -11,7 +11,7 @@ https://neowutran.ovh/updates/
 
     or
 
-    * Install [Npcap](https://github.com/nmap/npcap/releases) (needed only if raw sockets is not suitable)
+    * Install [Npcap](https://github.com/nmap/npcap/releases) (needed only if raw sockets is not suitable), check "winpcap compatible mode" in installer.
 
 ## Forum:
 https://discord.gg/anUXQTp
@@ -299,9 +299,13 @@ You can activate or deactivate this option in the options window.
 
 ### VPN/Proxy
 If you are using a VPN/Proxy solution:
-- **Use raw socket mode**
+- Use raw socket mode
 
-**Most VPN/Proxy solutions should work without further configuration after v 1.20**
+or (starting from V1.59)
+- Use [npcap v10 r14](https://github.com/nmap/npcap/releases/tag/v0.10-r14) or newer, check option `Support looback traffic ("Npcap loopback adapter will be installed")` in installer.
+
+
+**Most VPN/Proxy solutions should work without further configuration after V1.20**
 
 If your VPN/Proxy is not working - 
 - Add a line in config/server-overrides.txt
