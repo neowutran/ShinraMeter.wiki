@@ -5,7 +5,9 @@ V1.59 (upcoming):
 - Configurable notifications.
 - Include [ShinraLauncher](https://bitbucket.org/Vysse/shinra-launcher) in release, don't touch it on update.
 - Some network related changes, that may help to fight missing packets, but may do the opposite - will see it in action. If something goes wrong - we'll fix it or revert changes in the next release.
-
+- Change excel "Damage" graph to "CMA DPS" graph 
+- Add config option to change number of seconds used to calculate centered moving average DPS (Default=1, will show the same data as old "Damage" graph). Centering accuracy is not ideal, -0.5s error if even number of seconds is configured.
+- Fix bad width in excel tables if high DPI setting selected in windows control panel.
 ***
 
 V1.58:
