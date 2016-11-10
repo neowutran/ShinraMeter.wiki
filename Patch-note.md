@@ -8,6 +8,7 @@ V1.59 (upcoming):
 - Change excel "Damage" graph to "CMA DPS" (Centered Moving Average DPS) graph 
 - Add config option to change number of seconds used to calculate CMA DPS (Default=1, will show the same data as old "Damage" graph). Centering accuracy is not ideal, -0.5s error if even number of seconds is configured.
 - Fix bad width in excel tables if high DPI setting selected in windows control panel.
+- Reset meter on teleport / login 
 
 ***
 
