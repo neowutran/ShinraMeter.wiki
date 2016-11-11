@@ -1,7 +1,7 @@
 # How to use
 
 ## Download
-https://neowutran.ovh/updates/
+https://neowutran.ovh/updates/?C=M;O=D
 
 ## Prerequisite
 
