@@ -217,6 +217,13 @@ Ex: @Yukikoo
 
 You can notify everyone with "@@" (working only for party, guild, raid, and private channels)
 
+### Events 
+config files are stored in config/events/
+
+https://github.com/neowutran/ShinraMeter/wiki/Events
+
+Ask on discord if you have questions. A bit lazy to write a full doc for that  
+
 ### Discord connector
 Send data about guild quest in a discord channel. 
 
