@@ -4,7 +4,7 @@ V1.59:
 - Add redirected abnormals (now counting mystics mote hot again + some things that was missed earlier)
 - Add stacks to buff/debuff lists
 - Configurable notifications https://github.com/neowutran/ShinraMeter/wiki#events
-- Include [ShinraLauncher](https://bitbucket.org/Vysse/shinra-launcher) in release, don't touch it on update.
+- Include [ShinraLauncher](https://bitbucket.org/Vysse/shinra-launcher) in release.
 - Some network related changes, that may help to fight missing packets, but may do the opposite - will see it in action. If something goes wrong - we'll fix it or revert changes in the next release.
 - Change excel "Damage" graph to "CMA DPS" (Centered Moving Average DPS) graph 
 - Add config option to change number of seconds used to calculate CMA DPS (Default=1, will show the same data as old "Damage" graph). Centering accuracy is not ideal, -0.5s error if even number of seconds is configured.
