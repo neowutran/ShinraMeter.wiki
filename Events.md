@@ -3,8 +3,9 @@
 Events files are located in "ShinraMeter\resources\config\events"
 Depending on what class you are logged into, it will load a different events file. events-common.xml will always be loaded and will serve as a way to tell you if things like Hurricane or Enrage are currently on the boss, this file will notify you no matter what class you are logged into. But if you main mystic, you'll want to edit events-mystic.xml to your liking.
 
-
-You can find a list of buffs here: https://raw.githubusercontent.com/neowutran/TeraDpsMeterData/master/hotdot/hotdot-EU-EN.tsv
+##Buff/Debuff lists
+You can find a list of buffs/debuffs here: https://raw.githubusercontent.com/neowutran/TeraDpsMeterData/master/hotdot/hotdot-EU-EN.tsv (or you can use any other region file from https://github.com/neowutran/TeraDpsMeterData/tree/master/hotdot or even from ./resources/data/hotdot directory of your meter)
++ you can use more condensed list from http://moongourd.com/info , that contains most common buffs/debuffs.
 
 
 ##To remove an unwanted beep
@@ -52,7 +53,7 @@ You can change the:
 
 - target between "Self", "Boss", or "Party" depending on what the buff will be affecting.
 
-- find an abnormality [here](https://raw.githubusercontent.com/neowutran/TeraDpsMeterData/master/hotdot/hotdot-EU-EN.tsv), then change the number inbetween <abnormality></abnormality> to the desired one.
+- find an abnormality in the list (see https://github.com/neowutran/ShinraMeter/wiki/Events#buffdebuff-lists ), then change the number inbetween <abnormality></abnormality> to the desired one.
 
 - message that the meter will send you, or you can delete the entire line that starts with "<balloon title_text=" and ends with "/>" to not receive a message. The title_text is what shows up at the top of the notification, I'd recommend leaving this the same. But body_text is what is contained in the message, {abnormality_name} will automatically name whatever is in <abnormality>, but after that you can put something like "{abnormality_name} has been put on the boss! Quick, use Fire Avalanche/Burning Heart!" Onto the display_time, this is in milliseconds, so 3000 will display the message for 3 seconds, if you want it to be up for 10 seconds, change it to 10000.
 
