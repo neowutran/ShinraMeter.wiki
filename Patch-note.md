@@ -1,4 +1,5 @@
-V1.59 (upcoming):
+V1.59:
+- RU Update
 - VPN now working via [npcap v10 r14](https://github.com/nmap/npcap/releases/tag/v0.10-r14) or newer, if you have npcap loopback adapter installed. (work with older versions, but may miss adapter due to bug, fixed in this release)
 - Add redirected abnormals (now counting mystics mote hot again + some things that was missed earlier)
 - Add stacks to buff/debuff lists
