@@ -14,5 +14,6 @@ Music sound sample:
 `<music file="C:\MyMusic\foo.mp3" volume="100" duration="2000">`
 
 `</sound>`
+Look at the xml file for more informations or ask on discord.
 
-Look at the xml file for more informations or ask on discord
+If you've done something wrong - just delete bad event file, it will be recreated with default settings in it.
