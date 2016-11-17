@@ -60,7 +60,7 @@ You can change the:
 
 - message that the meter will send you, or you can delete the entire line that starts with "<balloon title_text=" and ends with "/>" to not receive a message. The title_text is what shows up at the top of the notification, I'd recommend leaving this the same. But body_text is what is contained in the message, {abnormality_name} will automatically name whatever is in <abnormality>, but after that you can put something like "{abnormality_name} has been put on the boss! Quick, use Fire Avalanche/Burning Heart!" Onto the display_time, this is in milliseconds, so 3000 will display the message for 3 seconds, if you want it to be up for 10 seconds, change it to 10000.
 
-- The final thing to change is whether you want it to beep, not beep, or play music. An easy way to turn off the beep is to set the duration and frequency to 0, or to just delete everything between and including <sound type=""> and </sounds>. Beeps is pretty self-explanatory, but you can also set it to play music. Here is an example of what you would have it look like if you wanted it to play music:
+- The final thing to change is whether you want it to beep, not beep, or play music. An easy way to turn off the beep is to set the duration to 0 (frequency must be between 37 and 32767),  or to just delete everything between and including <sound type=""> and </sounds>. Beeps is pretty self-explanatory, but you can also set it to play music. Here is an example of what you would have it look like if you wanted it to play music:
 ```
 <sound type="Music">
 <music file="C:\MyMusic\foo.mp3" volume="100" duration="2000"/>
