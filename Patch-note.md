@@ -1,3 +1,10 @@
+V1.60:
+- TW update
+- Default events now have most "MissingDuringFight" events disabled, you can reset to new defaults by deleting events folder or individual event files.
+- Added `active` attribute to [switch events on/off](https://github.com/neowutran/ShinraMeter/wiki/Events#enabledisable-event)
+
+***
+
 V1.59:
 - RU Update
 - VPN now working via [npcap v10 r14](https://github.com/nmap/npcap/releases/tag/v0.10-r14) or newer, if you have npcap loopback adapter installed. (work with older versions, but may miss adapter due to bug, fixed in this release)
