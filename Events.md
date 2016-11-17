@@ -9,7 +9,7 @@ You can find a list of buffs/debuffs here: https://raw.githubusercontent.com/neo
 
 ##Disable event
 Since V1.60 you can disable any event by adding `active="false"` attribute to it.
-If no `active` on event level is specified - one from `<events>` node will be used, if there is no `active` attribute even there - default is active="true".
+If no `active` on event level is specified - one from `<events>` node will be used, if there is no `active` attribute even there - default is `active="true"`.
 
 ##To remove an unwanted beep
 Look in your class file, copy the abnormality codes and look it up in the above files until you find what it is, and remove any unwanted sounds. To fully remove an event, remove everything between and including <events> and the very next </events>.
