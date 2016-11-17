@@ -60,7 +60,7 @@ You can change the:
 - The final thing to change is whether you want it to beep, not beep, or play music. An easy way to turn off the beep is to set the duration and frequency to 0, or to just delete everything between and including <sound type=""> and </sounds>. Beeps is pretty self-explanatory, but you can also set it to play music. Here is an example of what you would have it look like if you wanted it to play music:
 ```
 <sound type="Music">
-<music file="C:\MyMusic\foo.mp3" volume="100" duration="2000">
+<music file="C:\MyMusic\foo.mp3" volume="100" duration="2000"/>
 </sound>
 ```
 Remember that duration="" is in milliseconds, so 2000 would be 2 seconds. Volume="" is 0-100, so 100 would be if you were listening to it on Windows Media Player at 100% volume.
