@@ -3,6 +3,7 @@ V1.60 (upcoming):
 - Default events now have most "MissingDuringFight" events disabled, you can reset to new defaults by deleting events folder or individual event files.
 - Added `active` attribute to [switch events on/off](https://github.com/neowutran/ShinraMeter/wiki/Events#enabledisable-event)
 - Reworked default events files
+- Added auto resurrect abnormals, you can use them in events.
 
 ***
 
