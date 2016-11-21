@@ -1,6 +1,8 @@
+**Latest defaults have only basic events active, so if you hear too much annoying beeps from 1.59 default configs - just delete old events-*.xml.**
+
 ### How to make and remove custom events for Shinrameter.
 
-Events files are located in "ShinraMeter\resources\config\events"
+Events files are located in "ShinraMeter\resources\config\events".
 Depending on what class you are logged into, it will load a different events file. events-common.xml will always be loaded and will serve as a way to tell you if things like Hurricane or Enrage are currently on the boss, this file will notify you no matter what class you are logged into. But if you main mystic, you'll want to edit events-mystic.xml to your liking.
 
 ##Buff/Debuff lists
@@ -69,4 +71,4 @@ You can change the:
 Remember that duration="" is in milliseconds, so 2000 would be 2 seconds. Volume="" is 0-100, so 100 would be if you were listening to it on Windows Media Player at 100% volume.
 
 ### Restore defaults
-If at any point your event file gets corrupted or you mess up, you can just delete the entire file and it will be recreated the next time you open ShinraMeter with default settings.
+If at any point your event file gets corrupted or you mess up, you can just delete the entire file and it will be recreated the next time you open ShinraMeter with latest default settings.
