@@ -1,3 +1,12 @@
+V1.61(upcoming):
+- EU update
+- Don't trigger event when dead
+- Add new notification option: text-to-speech https://github.com/neowutran/ShinraMeter/wiki/Events
+- Modify a bit the event xml structure - backward compatible https://github.com/neowutran/ShinraMeter/wiki/Events
+
+
+***
+
 V1.60:
 - TW update
 - Default events now have most "MissingDuringFight" events disabled, you can reset to new defaults by deleting events folder or individual event files.
