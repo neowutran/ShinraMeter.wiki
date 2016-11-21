@@ -1,6 +1,9 @@
 V1.61(upcoming):
 - EU update
-- Don't trigger event when dead
+- Fix missing checkmarks on classic windows theme.
+- Add MaxHP and miscellaneous effect abnormals.
+- Don't trigger event when dead or just resurrected.
+- Other fixes...
 - Add new notification option: text-to-speech https://github.com/neowutran/ShinraMeter/wiki/Events
 - Modify a bit the event xml structure - backward compatible https://github.com/neowutran/ShinraMeter/wiki/Events
 
