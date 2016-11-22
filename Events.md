@@ -83,7 +83,7 @@ Here is an example of what you would have it look like if you wanted it to play 
 Remember that duration="" is in milliseconds, so 2000 would be 2 seconds. Volume="" is 0-100, so 100 would be if you were listening to it on Windows Media Player at 100% volume.
 
 ## Text to speech
-Here is an example of what you would have it look like if you wanted it to play music:
+Here is an example of what you would have it look like if you wanted it to speek the text:
 ```
 <text_to_speech text="Contagion" />
 ```
