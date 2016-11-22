@@ -1,4 +1,4 @@
-V1.61(upcoming):
+V1.61:
 - EU update
 - Fix missing checkmarks on classic windows theme.
 - Add MaxHP and miscellaneous effect abnormals.
