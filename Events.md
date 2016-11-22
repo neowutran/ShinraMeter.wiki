@@ -60,15 +60,46 @@ You can change the:
 
 - find an abnormality in the list (see https://github.com/neowutran/ShinraMeter/wiki/Events#buffdebuff-lists ), then change the number inbetween <abnormality></abnormality> to the desired one.
 
-- message that the meter will send you, or you can delete the entire line that starts with "<balloon title_text=" and ends with "/>" to not receive a message. The title_text is what shows up at the top of the notification, I'd recommend leaving this the same. But body_text is what is contained in the message, {abnormality_name} will automatically name whatever is in <abnormality>, but after that you can put something like "{abnormality_name} has been put on the boss! Quick, use Fire Avalanche/Burning Heart!" Onto the display_time, this is in milliseconds, so 3000 will display the message for 3 seconds, if you want it to be up for 10 seconds, change it to 10000.
+- message that the meter will send you, or you can delete the entire line that starts with "<balloon title_text=" and ends with "/>" to not receive a message. The title_text is what shows up at the top of the notification, I'd recommend leaving this the same. But body_text is what is contained in the message, {abnormality_name} will automatically name whatever is in <abnormality>, but after that you can put something like "{abnormality_name} has been put on the boss! Quick, use Fire Avalanche/Burning Heart!" Other macro supported: {player_name} - name of the player, who is missing buff and {time_left} - remaining time left for ending buff. Onto the display_time, this is in milliseconds, so 3000 will display the message for 3 seconds, if you want it to be up for 10 seconds, change it to 10000.
 
-- The final thing to change is whether you want it to beep, not beep, or play music. An easy way to turn off to delete everything between and including `<sound type="">` and `</sound>`. Beeps is pretty self-explanatory, but you can also set it to play music. Here is an example of what you would have it look like if you wanted it to play music:
+- The final thing to change is whether you want it to beep, not beep, or play music or use text-to-speech. An easy way to turn off sound - to delete everything inside `<notify>` and `</notify>` except `<balloon .../>` section. 
+
+### Sounds configuration (since 1.61):
+There are 3 ways of sound notification: beeps, music and text-to-speech:
+
+## Beeps
+Here is an example of what you would have it look like if you wanted it to play beeps:
 ```
-<sound type="Music">
+<beeps>
+	<beep frequency="440" duration="500"/>
+</beeps>
+```
+
+## Music
+Here is an example of what you would have it look like if you wanted it to play music:
+```
 <music file="C:\MyMusic\foo.mp3" volume="100" duration="2000"/>
-</sound>
 ```
 Remember that duration="" is in milliseconds, so 2000 would be 2 seconds. Volume="" is 0-100, so 100 would be if you were listening to it on Windows Media Player at 100% volume.
+
+## Text to speech
+Here is an example of what you would have it look like if you wanted it to play music:
+```
+<text_to_speech text="Contagion" />
+```
+or more complex one, containing info about which voice to use (here are default values, except meter is using current UI culture by default):
+```
+<text_to_speech text="{abnormality_name} on {player_name}" voice_gender="Female" voice_age="Adult" culture="en-US" voice_position=0 volume=30 rate=0 />
+```
+- text - what should be spoken. Note that for localized buff and player names can be pronounced only by voices, that are supporting used character set ("en" voice can't say anything written in Cyrillic, for example). 
+- voice_gender - gender of selected voice ("Female", "Male" or "Neutral")
+- voice_age - age of selected voice ("Child", "Teen", "Adult" or "Senior")
+- culture - localization of selected voice, should be in the same format as ui_culture.
+- voice_position - index (zero based) of selected voice if you have more than one installed.
+- rate - speed of speech (-10 to +10)
+- volume - speech volume
+
+You can omit any parameter except "text".
 
 ### Restore defaults
 If at any point your event file gets corrupted or you mess up, you can just delete the entire file and it will be recreated the next time you open ShinraMeter with latest default settings.
