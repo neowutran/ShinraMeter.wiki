@@ -1,3 +1,8 @@
+V1.62:
+- Disable checking of TCP checksums.
+
+***
+
 V1.61:
 - EU update
 - Fix missing checkmarks on classic windows theme.
