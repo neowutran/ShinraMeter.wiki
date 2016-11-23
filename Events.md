@@ -39,11 +39,9 @@ This is what a completed event looks like:
 		<actions>
 			<notify>
 				<balloon title_text="{abnormality_name}" body_text="{abnormality_name}" display_time="3000" />
-				<sound type="Beeps">
 					<beeps>
 						<beep frequency="220" duration="500"/>
 					</beeps>
-				</sound>
 			</notify>
 		</actions>
 	</abnormality>
@@ -68,7 +66,7 @@ You can change the:
 There are 3 ways of sound notification: beeps, music and text-to-speech:
 
 ## Beeps
-Here is an example of what you would have it look like if you wanted it to play beeps:
+Here is an example of what you would have it look like if you wanted to be notified by beeps:
 ```
 <beeps>
 	<beep frequency="440" duration="500"/>
@@ -76,14 +74,14 @@ Here is an example of what you would have it look like if you wanted it to play 
 ```
 
 ## Music
-Here is an example of what you would have it look like if you wanted it to play music:
+Here is an example of what you would have it look like if you wanted to be notified by mp3 sound:
 ```
 <music file="C:\MyMusic\foo.mp3" volume="100" duration="2000"/>
 ```
 Remember that duration="" is in milliseconds, so 2000 would be 2 seconds. Volume="" is 0-100, so 100 would be if you were listening to it on Windows Media Player at 100% volume.
 
 ## Text to speech
-Here is an example of what you would have it look like if you wanted it to speek the text:
+Here is an example of what you would have it look like if you wanted to be notified by spoken text:
 ```
 <text_to_speech text="Contagion" />
 ```
