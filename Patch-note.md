@@ -5,6 +5,7 @@ V1.63 (upcoming):
 - Add `{debuff_list}` macro to paste string template (Be sure you are using it at last position of the string, cause it can be extremely long). It shows not personal debuffs, applied by user, but debuffs, applied by user's class, so if you have more than one player of some class in the party - you can't distinguish, who was keeping it up. Probably you should use this macro only in `low_dps_content` template to show support effectiveness.
 - Adjusted default paste dps template to show only `{debuff_list}` for players that done less than 6% damage.
 - Add `cooldown` event type, which triggers when specified skill cooldown has reset.
+- Switch to another sound output for mp3 notifications.
 
 ***
 
