@@ -168,9 +168,9 @@ example of encounter templates:
 
 Available commands in `<header>` line: `{encounter}` (boss name), `{timer}` (fight time), `{partyDps}`, `{enrage}` (enrage uptime).
 
-Available commands in `<content>` line: `class`, `{name}`, `{fullname}`, `{damage_received}`, `{damage_percentage}`, `{damage_dealt}`, `{dps}`, `{global_dps}`, `{damage_received}`, `{hits_received}`, `{aggro}` (aggro take counter), `{aggro_duration}`, `{deaths}`, `{death_duration}`, `{biggest_crit}`, `{crit_rate}`, `{crit_rate_heal}`, `{interval}`, `\` (new line symbol), `{slaying}` (hp<50% uptime), `{debuff_list}` (list of debuffs, applied to the boss by player's class, you should use it only in last position, cause it can be very long, and probably only in `<low_dps_content>` line (see next paragraph).
+Available commands in `<content>` line: `class`, `{name}`, `{fullname}`, `{damage_received}`, `{damage_percentage}`, `{damage_dealt}`, `{dps}`, `{global_dps}`, `{damage_received}`, `{hits_received}`, `{aggro}` (aggro take counter), `{aggro_duration}`, `{deaths}`, `{death_duration}`, `{biggest_crit}`, `{crit_rate}`, `{crit_rate_heal}`, `{interval}`, `\` (new line symbol), `{slaying}` (hp<50% uptime),
 
-Since 1.63 you can use different template for low dps player (usually supports) - `<low_dps_content>`, that acceps the same macro as `<content>`. Also there is `<low_dps_threshold>` value, that set threshold to switch between templates (default 6 = 6%).
+Since 1.63 you can use `{debuff_list}` (list of debuffs, applied to the boss by player's class, you should use it only in last position, cause it can be very long, and probably only in `<low_dps_content>` line - different template for low dps player (usually supports), that accepts the same macro as `<content>`. Also there is `<low_dps_threshold>` value, that set threshold to switch between templates (default 6 = 6%).
 
 You can also see that is you press "Shift" + "End", you will copy to the system clipboard & paste the dps
 
