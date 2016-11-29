@@ -132,9 +132,45 @@ The file you need to edit can be found here => resources/config/hotkeys.xml
 List of key name available: 
 https://msdn.microsoft.com/en-us/library/system.windows.forms.keys%28v=vs.110%29.aspx
 
-![hotkeys xml ](http://puu.sh/lxnjL/2e5346c0f2.png)
+example of encounter templates:
+```
+    <copy>
+      <ctrl>True</ctrl>
+      <shift>False</shift>
+      <window>False</window>
+      <key>End</key>
+      <string>
+        <header>Damage Taken @ {encounter} {timer}:\</header>
+        <content>[{class}] {name}: Hits: {hits_received} = {damage_received}; Death {deaths} = {death_duration} Aggro {aggro} = {aggro_duration}\</content>
+        <low_dps_content>[{class}] {name}: Hits: {hits_received} = {damage_received}; Death {deaths} = {death_duration} Aggro {aggro} = {aggro_duration}\</low_dps_content>
+        <low_dps_threshold>6</low_dps_threshold>
+        <footer></footer>
+        <order_by>hits_received</order_by>
+        <order>descending</order>
+      </string>
+    </copy>
+    <copy>
+      <ctrl>False</ctrl>
+      <shift>True</shift>
+      <window>False</window>
+      <key>End</key>
+      <string>
+        <header>Damage Done @ {encounter} {timer} {partyDps} {enrage}:\</header>
+        <content>[{class}] {name}: {damage_percentage} ({damage_dealt}) | Crit: {crit_rate} | {global_dps}\</content>
+        <low_dps_content>[{class}] {name}: {debuff_list}\</low_dps_content>
+        <low_dps_threshold>6</low_dps_threshold>
+        <footer></footer>
+        <order_by>damage_percentage</order_by>
+        <order>descending</order>
+      </string>
+    </copy>
+```
 
-(Available command: "{name}", "{damage_received}", "{percentage}" => percentage of the total damage dealt, "{damage_dealt}", "{dps}", "{global_dps}", "{deaths}", "{death_duration}", "{biggest_crit}", "{fullname}", "{interval}",   "\"=> new line )
+Available commands in `<header>` line: `{encounter}` (boss name), `{timer}` (fight time), `{partyDps}`, `{enrage}` (enrage uptime).
+
+Available commands in `<content>` line: `class`, `{name}`, `{fullname}`, `{damage_received}`, `{damage_percentage}`, `{damage_dealt}`, `{dps}`, `{global_dps}`, `{damage_received}`, `{hits_received}`, `{aggro}` (aggro take counter), `{aggro_duration}`, `{deaths}`, `{death_duration}`, `{biggest_crit}`, `{crit_rate}`, `{crit_rate_heal}`, `{interval}`, `\` (new line symbol), `{debuff_list}` (list of debuffs, applied to the boss by player's class), `{slaying}` (hp<50% uptime).
+
+Since 1.63 you can use different template for low dps player (usually supports) - `<low_dps_content>`, that acceps the same macro as `<content>`. Also there is `<low_dps_threshold>` value, that set threshold to switch between templates (default 6 = 6%).
 
 You can also see that is you press "Shift" + "End", you will copy to the system clipboard & paste the dps
 
