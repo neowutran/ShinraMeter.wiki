@@ -1,7 +1,8 @@
-V1.63 (upcoming):
+V1.63:
 - NA Update
 - JP Update
 - Fix "Missing" notifications in 30-raid. (Now it should not be triggered when someone goes out of sight.)
+- Other bugfixes.
 - Add checkbox to disable party event notifications on fly.
 - Add ability to use different content template for low dps players (see [#254](https://github.com/neowutran/ShinraMeter/issues/254) and https://github.com/neowutran/ShinraMeter/wiki#configuring-hotkeys).
 - Add `{debuff_list}` macro to paste string template (Be sure you are using it at last position of the string, cause it can be extremely long). It shows not personal debuffs, applied by user, but debuffs, applied by user's class, so if you have more than one player that can apply same debuff in your party - you can't distinguish, who was keeping it up. Probably you should use this macro only in `low_dps_content` template to show support effectiveness.
@@ -10,6 +11,7 @@ V1.63 (upcoming):
 - Add `cooldown` event type, which triggers when specified skill cooldown has reset.
 - Switch to another sound output for mp3 notifications.
 - HitDirection detection algo adjustments.
+- Add Adrenaline Rush to default events.
 
 ***
 
