@@ -30,7 +30,7 @@ I'll have to explain the different kinds of events you can create.
 ### `cooldown` event
 Triggered when specified skill cooldown has reset, should look like
 ```
-	<cooldown ingame="true" active="true" skill_id="71000">
+	<cooldown ingame="true" active="true" only_resetted="true" skill_id="71000">
 		<actions>
 			<notify>
 				<balloon title_text="{skill_name} reset" body_text="{skill_name}" display_time="3000" />
