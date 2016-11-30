@@ -1,5 +1,6 @@
 V1.63 (upcoming):
 - NA Update
+- JP Update
 - Fix "Missing" notifications in 30-raid. (Now it should not be triggered when someone goes out of sight.)
 - Add checkbox to disable party event notifications on fly.
 - Add ability to use different content template for low dps players (see [#254](https://github.com/neowutran/ShinraMeter/issues/254) and https://github.com/neowutran/ShinraMeter/wiki#configuring-hotkeys).
