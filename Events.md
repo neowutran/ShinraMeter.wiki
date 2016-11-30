@@ -1,6 +1,6 @@
 **Latest defaults have only basic events active, so if you hear too much annoying beeps from 1.59 default configs - just delete old events-*.xml.**
 
-### How to make and remove custom events for Shinrameter.
+# How to make and remove custom events for Shinrameter.
 
 Events files are located in "ShinraMeter\resources\config\events".
 Depending on what class you are logged into, it will load a different events file. events-common.xml will always be loaded and will serve as a way to tell you if things like Hurricane or Enrage are currently on the boss, this file will notify you no matter what class you are logged into. But if you main mystic, you'll want to edit events-mystic.xml to your liking.
@@ -19,7 +19,7 @@ Look in your class file, copy the abnormality codes and look it up in the above 
 
 ##To add an event 
 I'll have to explain the different kinds of events you can create.
-"Added", "Removed", "MissingDuringFight"
+### `abnormality` events: "Added", "Removed", "MissingDuringFight"
 
 - Added: When a buff or debuff is added to the boss, yourself, or a party buff such as Energy Stars (set by whether you put "Self", "Boss", or "Party" as the target), the meter will beep and send you a message.
 
@@ -27,9 +27,23 @@ I'll have to explain the different kinds of events you can create.
 
 - MissingDuringFight: If you start a fight or have recently resurrected and you don't have a certain buff on you, such as Ninja's Focus, or a Complete Crystalbind.
 
+### `cooldown` event
+Triggered when specified skill resets it's cooldown, should look like
+```
+	<cooldown ingame="true" active="true" skill_id="71000">
+		<actions>
+			<notify>
+				<balloon title_text="{skill_name} reset" body_text="{skill_name}" display_time="3000" />
+				<beeps>
+					<beep frequency="185" duration="500"/>
+				</beeps>
+			</notify>
+		</actions>
+	</cooldown>
+```
 
 ##How to create an event.
-This is what a completed event looks like: 
+This is what a completed abnormality event looks like: 
 
 ```
 	<abnormality ingame="true" remaining_seconds_before_trigger="0" rewarn_timeout_seconds="0" trigger="MissingDuringFight" target="Self">
@@ -62,7 +76,7 @@ You can change the:
 
 - The final thing to change is whether you want it to beep, not beep, or play music or use text-to-speech. An easy way to turn off sound - to delete everything inside `<notify>` and `</notify>` except `<balloon .../>` section. 
 
-### Sounds configuration (since 1.61):
+### Sounds configuration:
 There are 3 ways of sound notification: beeps, music and text-to-speech:
 
 ## Beeps
