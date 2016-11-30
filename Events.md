@@ -41,6 +41,7 @@ Triggered when specified skill cooldown has reset, should look like
 		</actions>
 	</cooldown>
 ```
+`only_resetted` is not used now, but is needed in config, without it you'll get parse error.
 
 ##How to create an event.
 This is what a completed abnormality event looks like: 
