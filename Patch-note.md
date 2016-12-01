@@ -1,3 +1,9 @@
+V1.64 (upcoming):
+- KR Update
+- bugfixes
+
+***
+
 V1.63:
 - NA Update
 - JP Update
