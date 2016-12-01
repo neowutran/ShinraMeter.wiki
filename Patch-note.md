@@ -1,4 +1,4 @@
-V1.64 (upcoming):
+V1.64:
 - KR Update
 - bugfixes
 
