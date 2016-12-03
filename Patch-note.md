@@ -1,3 +1,9 @@
+V1.65(upcoming):
+- Fix discord connector
+
+***
+
+
 V1.64:
 - KR Update
 - bugfixes
