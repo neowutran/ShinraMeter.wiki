@@ -1,8 +1,9 @@
 V1.65(upcoming):
 - Fix discord connector
+- Fix some rare null reference exception errors
+- Add stack filter for all abnormality events, now you can specify which stack count is required for each abnormality to trigger. For example if you add stack in "abnormality missing" event (should look like `<abnormality stack=13>101300</abnormality>`) - event will continue warning you about traverse cut debuff even if you place it on boss, but it doesn't have full stacks. Same thing can be done in "abnormality added" event - you can make it trigger if someone receive more than X stacks of some debuff, but don't trigger on lower stacks.
 
 ***
-
 
 V1.64:
 - KR Update
