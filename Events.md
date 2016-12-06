@@ -29,7 +29,7 @@ I'll have to explain the different kinds of events you can create.
 
 ### `cooldown` event
 Triggered when specified skill cooldown has reset, should look like
-```
+```xml
 	<cooldown ingame="true" active="true" skill_id="71000">
 		<actions>
 			<notify>
@@ -45,7 +45,7 @@ Triggered when specified skill cooldown has reset, should look like
 ##How to create an event.
 This is what a completed abnormality event looks like: 
 
-```
+```xml
 	<abnormality ingame="true" remaining_seconds_before_trigger="0" rewarn_timeout_seconds="0" trigger="MissingDuringFight" target="Self">
 		<abnormalities>
 			<abnormality>10154030</abnormality>
@@ -70,18 +70,40 @@ You can change the:
 
 - target between "Self", "Boss", or "Party" depending on what the buff will be affecting.
 
+- (upcoming, starting with 1.65) "stack" attribute. Default to "0"
+
 - find an abnormality in the list (see https://github.com/neowutran/ShinraMeter/wiki/Events#buffdebuff-lists ), then change the number inbetween <abnormality></abnormality> to the desired one.
 
 - message that the meter will send you, or you can delete the entire line that starts with "<balloon title_text=" and ends with "/>" to not receive a message. The title_text is what shows up at the top of the notification, I'd recommend leaving this the same. But body_text is what is contained in the message, {abnormality_name} will automatically name whatever is in <abnormality>, but after that you can put something like "{abnormality_name} has been put on the boss! Quick, use Fire Avalanche/Burning Heart!" Other macro supported: {player_name} - name of the player, who is missing buff and {time_left} - remaining time left for ending buff. Onto the display_time, this is in milliseconds, so 3000 will display the message for 3 seconds, if you want it to be up for 10 seconds, change it to 10000.
 
 - The final thing to change is whether you want it to beep, not beep, or play music or use text-to-speech. An easy way to turn off sound - to delete everything inside `<notify>` and `</notify>` except `<balloon .../>` section. 
 
+### Global events configurations
+
+- "active" attribute. Value "false" or "true"
+
+- "priority" attribute (upcoming, starting with 1.65). Value: integer, biggest -> most important event. exemple 'priority="5"'. Default value is "5"
+
+- "area_boss_blacklist" block (upcoming, starting with 1.65) -> disable an event for some area or boss
+
+example: 
+
+```xml
+<area_boss_blacklist>
+	<blacklist area_id="713" />
+	<blacklist area_id="813" />
+	<blacklist area_id="432" />
+	<blacklist area_id="431" />
+	<blacklist area_id="433" />		
+</area_boss_blacklist>
+```
+
 ### Sounds configuration:
 There are 3 ways of sound notification: beeps, music and text-to-speech:
 
 ## Beeps
 Here is an example of what you would have it look like if you wanted to be notified by beeps:
-```
+```xml
 <beeps>
 	<beep frequency="440" duration="500"/>
 </beeps>
@@ -89,18 +111,18 @@ Here is an example of what you would have it look like if you wanted to be notif
 
 ## Music
 Here is an example of what you would have it look like if you wanted to be notified by mp3 sound:
-```
+```xml
 <music file="C:\MyMusic\foo.mp3" volume="100" duration="2000"/>
 ```
 Remember that duration="" is in milliseconds, so 2000 would be 2 seconds. Volume="" is 0-100, so 100 would be if you were listening to it on Windows Media Player at 100% volume.
 
 ## Text to speech
 Here is an example of what you would have it look like if you wanted to be notified by spoken text:
-```
+```xml
 <text_to_speech text="Contagion" />
 ```
 or more complex one, containing info about which voice to use (here are default values, except meter is using current UI culture by default):
-```
+```xml
 <text_to_speech text="{abnormality_name} on {player_name}" voice_gender="Female" voice_age="Adult" culture="en-US" voice_position=0 volume=30 rate=0 />
 ```
 - text - what should be spoken. Note that for localized buff and player names can be pronounced only by voices, that are supporting used character set ("en" voice can't say anything written in Cyrillic, for example). 
