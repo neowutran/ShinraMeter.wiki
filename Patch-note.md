@@ -1,6 +1,8 @@
 V1.65(upcoming):
 - Fix discord connector
 - Fix some rare null reference exception errors
+- Fix volume setting for mp3, now should work in 0-100 range
+- Add ability to add silence between beeps (using frequency=0), play beeps in own thread - so you can set up delayed beep.
 - Add stack filter for all abnormality events, now you can specify which stack count is required for each abnormality to trigger. For example if you add stack in "abnormality missing" event (should look like `<abnormality stack=13>101300</abnormality>`) - event will continue warning you about traverse cut debuff even if you place it on boss, but it doesn't have full stacks. Same thing can be done in "abnormality added" event - you can make it trigger if someone receive more than X stacks of some debuff, but don't trigger on lower stacks.
 - Add events area/boss blacklist - you can specify bosses on which you don't want specific event to be triggered. For example: You don't want thrall of protection event in raid 30, people are dying all the time, but you want the other party event - just add following code to thrall's notify event:
 ```
