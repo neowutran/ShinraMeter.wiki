@@ -13,6 +13,8 @@ V1.65(upcoming):
 - You can also specify exact `boss_id` there, if you want to disable event not for the whole dungeon but for specific boss only. (Note, that event will be disabled if you see this boss fighting, even if you are fighting another boss.)
 - Added event priority - in case of multiple events triggered in the same time (we trigger maximum one notification per second) you can specify which event would be shown by adding `priority` attribute, default value is 5.
 - Added new boss target type `"MyBoss"`. If there are multiple bosses around you at the same time - you may want to be notified only about "your" boss's debuffs. "MyBoss" events triggers only for boss that you hit last.
+- Add `{debuff_list}` to header of paste template. In header {debuff_list} include enrage, so you can replace {enrage} with
+{debuff_list}.
 
 ***
 
