@@ -4,15 +4,15 @@ V1.65:
 - Fix some rare null reference exception errors
 - Fix volume setting for mp3, now should work in 0-100 range
 - Add ability to add silence between beeps (using frequency=0), play beeps in own thread - so you can set up delayed beep.
-- Add stack filter for all abnormality events, now you can specify which stack count is required for each abnormality to trigger. For example if you add stack in "abnormality missing" event (should look like `<abnormality stack=13>101300</abnormality>`) - event will continue warning you about traverse cut debuff even if you place it on boss, but it doesn't have full stacks. Same thing can be done in "abnormality added" event - you can make it trigger if someone receive more than X stacks of some debuff, but don't trigger on lower stacks.
+- Add stack filter for all abnormality events, now you can specify which stack count is required for each abnormality to trigger. For example if you add stack in "abnormality missing" event (should look like `<abnormality stack="13">101300</abnormality>`) - event will continue warning you about traverse cut debuff even if you place it on boss, but it doesn't have full stacks. Same thing can be done in "abnormality added" event - you can make it trigger if someone receive more than X stacks of some debuff, but don't trigger on lower stacks.
 - Add events area/boss blacklist - you can specify bosses on which you don't want specific event to be triggered. For example: You don't want thrall of protection event in raid 30, people are dying all the time, but you want the other party event - just add following code to thrall's notify event:
 ```
 <area_boss_blacklist>
-	<blacklist area_id=950 />
+	<blacklist area_id="950" />
 </area_boss_blacklist>
 ```
 - You can also specify exact `boss_id` there, if you want to disable event not for the whole dungeon but for specific boss only. (Note, that event will be disabled if you see this boss fighting, even if you are fighting another boss.)
-- Added event priority - in case of multiple events triggered in the same time (we trigger maximum one notification per second) you can specify which event would be shown by adding `priority` attribute, default value is 5.
+- Added event priority - in case of multiple events triggered in the same time (we trigger maximum one notification per second) you can specify which event would be shown by adding `priority` attribute, default value is "5".
 - Added new boss target type `"MyBoss"`. If there are multiple bosses around you at the same time - you may want to be notified only about "your" boss's debuffs. "MyBoss" events triggers only for boss that you hit last.
 - Add `{debuff_list}` to header of paste template. In header {debuff_list} include enrage, so you can replace {enrage} with
 {debuff_list}.
