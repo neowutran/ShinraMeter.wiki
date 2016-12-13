@@ -21,7 +21,7 @@ Look in your class file, copy the abnormality codes and look it up in the above 
 I'll have to explain the different kinds of events you can create.
 ### `abnormality` events: "Added", "Removed", "MissingDuringFight"
 
-- Added: When a buff or debuff is added to the boss, yourself, or a party buff such as Energy Stars (set by whether you put "Self", "Boss", or "Party" as the target), the meter will beep and send you a message.
+- Added: When a buff or debuff is added to the boss, yourself, or a party buff such as Energy Stars (set by whether you put "Self", "Boss", "MyBoss", or "Party" as the target), the meter will beep and send you a message.
 
 - Removed: When a buff or debuff ends and is no longer applicable, the meter can send you a beep and a message.
 
@@ -68,9 +68,9 @@ You can change the:
 
 - trigger to "Added", "Removed", or "MissingDuringFight" as whichever you want.
 
-- target between "Self", "Boss", or "Party" depending on what the buff will be affecting.
+- target between "Self", "Boss", "MyBoss" (If there are multiple bosses around you at the same time - you may want to be notified only about "your" boss's debuffs. "MyBoss" events triggers only for the boss that you hit last) , or "Party" depending on what the buff will be affecting.
 
-- (upcoming, starting with 1.65) "stack" attribute. Default to "0"
+- "stack" : filter for all abnormality events: now you can specify which stack count is required for each abnormality to trigger. For example if you add stack in "abnormality missing" event (should look like `<abnormality stack=13>101300</abnormality>`) - event will continue warning you about traverse cut debuff even if you place it on boss, but it doesn't have full stacks. Same thing can be done in "abnormality added" event - you can make it trigger if someone receive more than X stacks of some debuff, but don't trigger on lower stacks. Default to "0"
 
 - find an abnormality in the list (see https://github.com/neowutran/ShinraMeter/wiki/Events#buffdebuff-lists ), then change the number inbetween <abnormality></abnormality> to the desired one.
 
@@ -82,9 +82,10 @@ You can change the:
 
 - "active" attribute. Value "false" or "true"
 
-- "priority" attribute (upcoming, starting with 1.65). Value: integer, biggest -> most important event. exemple 'priority="5"'. Default value is "5"
+- "priority" attribute. Value: integer, biggest -> most important event. example 'priority="5"'. Default value is "5"
+In case of multiple events triggered in the same time (we trigger maximum one notification per second) you can specify which event would be shown by adding this attribute.
 
-- "area_boss_blacklist" block (upcoming, starting with 1.65) -> disable an event for some area or boss
+- "area_boss_blacklist" block -> disable an event for some area or boss
 
 example: 
 
@@ -97,6 +98,7 @@ example:
 	<blacklist area_id="433" />		
 </area_boss_blacklist>
 ```
+- You can specify exact `boss_id` there, if you want to disable event not for the whole dungeon but for specific boss only. (Note, that event will be disabled if you see this boss fighting, even if you are fighting another boss.)
 
 ### Sounds configuration:
 There are 3 ways of sound notification: beeps, music and text-to-speech:
@@ -108,6 +110,7 @@ Here is an example of what you would have it look like if you wanted to be notif
 	<beep frequency="440" duration="500"/>
 </beeps>
 ```
+You can add silence between beeps (using frequency=0), meter play beeps in separate threads - so you can set up delayed beep.
 
 ## Music
 Here is an example of what you would have it look like if you wanted to be notified by mp3 sound:
