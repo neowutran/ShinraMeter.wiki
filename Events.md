@@ -126,7 +126,7 @@ Here is an example of what you would have it look like if you wanted to be notif
 ```
 or more complex one, containing info about which voice to use (here are default values, except meter is using current UI culture by default):
 ```xml
-<text_to_speech text="{abnormality_name} on {player_name}" voice_gender="Female" voice_age="Adult" culture="en-US" voice_position=0 volume=30 rate=0 />
+<text_to_speech text="{abnormality_name} on {player_name}" voice_gender="Female" voice_age="Adult" culture="en-US" voice_position="0" volume="30" rate="0" />
 ```
 - text - what should be spoken. Note that for localized buff and player names can be pronounced only by voices, that are supporting used character set ("en" voice can't say anything written in Cyrillic, for example). 
 - voice_gender - gender of selected voice ("Female", "Male" or "Neutral")
