@@ -1,4 +1,5 @@
-V1.65(upcoming):
+V1.65:
+- KR Update
 - Fix discord connector
 - Fix some rare null reference exception errors
 - Fix volume setting for mp3, now should work in 0-100 range
