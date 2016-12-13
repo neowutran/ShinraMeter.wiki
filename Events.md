@@ -110,7 +110,7 @@ Here is an example of what you would have it look like if you wanted to be notif
 	<beep frequency="440" duration="500"/>
 </beeps>
 ```
-You can add silence between beeps (using frequency=0), meter play beeps in separate threads - so you can set up delayed beep.
+You can add silence between beeps (using frequency="0"), meter play beeps in separate threads - so you can set up delayed beep.
 
 ## Music
 Here is an example of what you would have it look like if you wanted to be notified by mp3 sound:
