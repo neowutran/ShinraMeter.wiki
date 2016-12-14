@@ -297,6 +297,7 @@ example:
 	   </guilds>
     </discord>
 
+If your ServerName or GuildName have spaces - just skip them.
 
 To get server & channel id, look at the url ( discordapp .com/channels/ServerID/ChannelId ): 
 
