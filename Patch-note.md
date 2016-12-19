@@ -1,3 +1,16 @@
+V1.66 (upcoming):
+- Bugfixes.
+- Default `priority` and `blacklist` now can be specified for the whole events file.
+- Add option to show common_afk events while tera is active.
+- Add `{debuff_list_p}` placeholder for those, who whant to see only percents in debuff_list without exact times.
+- Removed enrage % from `{debuff_list}`. [#267](https://github.com/neowutran/ShinraMeter/issues/267#issuecomment-266885264)
+- Add `{debuff_list}` and `{debuff_list_p}` placeholders to the `footer` for those, who want to see all debuffs below dps stats.
+- Replace full debuff name with short debuff name in paste string if override file exists in meter db (currently only RU, other regions can send us short strings that would be understandable for most region players - we'll include them in the next release).
+- Export p2-p4 of 30-raid to moongourd.
+- Fixed default 30-raid events (old config probably will work fine too, but it's better to change priority of events to be sure).
+- Add Vanguard credits notification (notify when >=8500 with common notification).
+- Actions menu is now default, add open chat box button. [#264](https://github.com/neowutran/ShinraMeter/issues/264)
+
 V1.65:
 - KR Update
 - Fix discord connector
