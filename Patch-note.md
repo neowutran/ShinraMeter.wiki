@@ -1,4 +1,5 @@
 V1.66 (upcoming):
+- RU update.
 - Bugfixes.
 - Default `priority` and `blacklist` now can be specified for the whole events file.
 - Add option to show common_afk events while tera is active.
