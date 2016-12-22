@@ -1,4 +1,5 @@
 V1.66 (upcoming):
+- KR Glaiver update.
 - RU update.
 - Bugfixes.
 - Default `priority` and `blacklist` now can be specified for the whole events file.
