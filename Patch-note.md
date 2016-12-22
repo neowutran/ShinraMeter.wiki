@@ -1,4 +1,4 @@
-V1.66 (upcoming):
+V1.66:
 - KR Glaiver update.
 - RU update.
 - Bugfixes.
