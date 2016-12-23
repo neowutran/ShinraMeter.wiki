@@ -1,4 +1,4 @@
-V1.67(upcoming): 
+V1.67: 
 - Raid 30: ignore damage dealt to the boss after last shield
 - Add new player entity "Unkown" for damage dealt by unknown entity (ex: raid 30, for ranged skill from people too far away)
 - TW update
