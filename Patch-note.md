@@ -1,3 +1,9 @@
+V1.67(upcoming): 
+- Raid 30: ignore damage dealt to the boss after last shield
+- Add new player entity "Unkown" for damage dealt by unknown entity (ex: raid 30, for ranged skill from people too far away)
+
+***
+
 V1.66:
 - KR Glaiver update.
 - RU update.
@@ -12,6 +18,8 @@ V1.66:
 - Fixed default 30-raid events (old config probably will work fine too, but it's better to change priority of events to be sure).
 - Add Vanguard credits notification (notify when >=8500 with common notification).
 - Actions menu is now default, add open chat box button. [#264](https://github.com/neowutran/ShinraMeter/issues/264)
+
+***
 
 V1.65:
 - KR Update
