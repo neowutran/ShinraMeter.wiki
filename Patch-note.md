@@ -1,3 +1,8 @@
+V1.70:
+- Raid 30 export is working, removing the unneeded debugs logs
+
+***
+
 V1.69:
 - Quick fix raid 30 export
 
