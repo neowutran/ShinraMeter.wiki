@@ -1,8 +1,12 @@
 
-V1.68 (upcoming):
+V1.68:
 - Try exporting raid 30 P2 & P3
-- Fix bug: manual excel export wasn't working if you had the automatic excel export disabled
 - KR update
+- Fix: https://github.com/neowutran/ShinraMeter/issues/279
+- Fix: https://github.com/neowutran/ShinraMeter/issues/277
+- Fix: https://github.com/neowutran/ShinraMeter/issues/280 
+- Fix: https://github.com/neowutran/ShinraMeter/issues/267
+- Fix: manual excel export wasn't working if you had the automatic excel export disabled
 
 ***
 
