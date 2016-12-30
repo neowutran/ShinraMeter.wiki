@@ -1,3 +1,11 @@
+
+V1.68 (upcoming):
+- Try exporting raid 30 P2 & P3
+- Fix bug: manual excel export wasn't working if you had the automatic excel export disabled
+- KR update
+
+***
+
 V1.67: 
 - Raid 30: ignore damage dealt to the boss after last shield
 - Add new player entity "Unkown" for damage dealt by unknown entity (ex: raid 30, for ranged skill from people too far away)
