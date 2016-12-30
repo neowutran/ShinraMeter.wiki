@@ -1,4 +1,4 @@
-V1.69(upcoming):
+V1.69:
 - Quick fix raid 30 export
 
 
