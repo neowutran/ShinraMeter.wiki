@@ -1,3 +1,8 @@
+V1.69(upcoming):
+- Quick fix raid 30 export
+
+
+***
 
 V1.68:
 - Try exporting raid 30 P2 & P3
