@@ -1,3 +1,14 @@
+V1.71 (upcoming):
+- NA Update
+- Count unknown damage on vergos even if "party only" option active.
+- Fix crash on box spawn if reset during p2.
+- Add support for vehicle skills (ballista stage will show exact skills, for example)
+- Add private dps hosting servers support
+- Add mute sound option
+- JP default events and LP update
+
+***
+
 V1.70:
 - Raid 30 export is working, removing the unneeded debugs logs
 
