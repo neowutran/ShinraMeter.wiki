@@ -1,5 +1,5 @@
 V1.71 (upcoming):
-- NA Update
+- NA JP KR Updates
 - Count unknown damage on vergos even if "party only" option active.
 - Fix crash on box spawn if reset during p2.
 - Add support for vehicle skills (ballista stage will show exact skills, for example)
