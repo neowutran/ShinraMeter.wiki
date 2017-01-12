@@ -1,11 +1,12 @@
-V1.71 (upcoming):
+V1.71:
 - NA JP KR Updates
-- Count unknown damage on vergos even if "party only" option active.
+- Count unknown damage on vergos even if "party only" option active
 - Fix crash on box spawn if reset during p2.
 - Add support for vehicle skills (ballista stage will show exact skills, for example)
 - Add private dps hosting servers support
 - Add mute sound option
 - JP default events and LP update
+- Export Broken Prison to moongourd
 
 ***
 
