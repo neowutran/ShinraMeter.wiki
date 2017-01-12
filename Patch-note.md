@@ -7,6 +7,9 @@ V1.71:
 - Add mute sound option
 - JP default events and LP update
 - Export Broken Prison to moongourd
+- Add connection fin tracking [#290](https://github.com/neowutran/ShinraMeter/issues/290). 
+Don't try to detect new connection to server while old one exist.
+New connection will be detected only while showing "No server".
 
 ***
 
