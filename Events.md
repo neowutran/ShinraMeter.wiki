@@ -27,7 +27,7 @@ I'll have to explain the different kinds of events you can create.
 
 - MissingDuringFight: If you start a fight or have recently resurrected and you don't have a certain buff on you, such as Ninja's Focus, or a Complete Crystalbind.
 
-### `cooldown` event
+### `cooldown` reset event
 Triggered when specified skill cooldown has reset, should look like
 ```xml
 	<cooldown ingame="true" active="true" skill_id="71000">
