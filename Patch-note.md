@@ -1,3 +1,9 @@
+V1.72:
+- EU KR TW Updates
+- Bugfixes
+
+***
+
 V1.71:
 - NA JP KR Updates
 - Count unknown damage on vergos even if "party only" option active
