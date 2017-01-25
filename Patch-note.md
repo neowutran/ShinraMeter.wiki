@@ -1,3 +1,17 @@
+V1.73:
+- KR RU Updates
+- Add option to show self on top position in UI despite of damage % done. In
+conjunction with "number of players displayed"=1 will show only meter
+user bar in UI.
+- Add option "Idle reset timeout" - when set higher than 0 meter will be reset if
+next damage skill is done after X seconds past from the moment you
+switched out of combat. (Even if you are still out of combat, cause
+there are skills that do damage without starting combat). If damage done
+before timeout (or you disable feature before doing damage) - pending
+reset will be discarded.
+
+***
+
 V1.72:
 - EU KR TW Updates
 - Bugfixes
