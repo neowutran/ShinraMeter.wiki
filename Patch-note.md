@@ -1,3 +1,10 @@
+V1.74:
+- NA Update
+- Show MPChange abnormals [#294](https://github.com/neowutran/ShinraMeter/issues/294)
+- Don't notify on known RequestTypes ("Contact try").
+
+***
+
 V1.73:
 - KR RU Updates
 - Add option to show self on top position in UI despite of damage % done. In
