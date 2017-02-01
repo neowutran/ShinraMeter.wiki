@@ -1,3 +1,8 @@
+V1.75:
+- JP Update
+
+***
+
 V1.74:
 - NA Update
 - Show MPChange abnormals [#294](https://github.com/neowutran/ShinraMeter/issues/294)
