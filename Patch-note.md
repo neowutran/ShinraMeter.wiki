@@ -1,3 +1,8 @@
+V1.76:
+- Fix JP DB
+
+***
+
 V1.75:
 - JP Update
 
