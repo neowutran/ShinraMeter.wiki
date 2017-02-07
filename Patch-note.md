@@ -1,3 +1,8 @@
+V1.77:
+- EU update
+
+***
+
 V1.76:
 - Fix JP DB
 
