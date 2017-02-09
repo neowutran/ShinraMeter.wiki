@@ -1,3 +1,8 @@
+V1.78:
+- KR update
+
+***
+
 V1.77:
 - EU update
 
