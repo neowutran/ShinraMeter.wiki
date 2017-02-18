@@ -11,7 +11,7 @@ https://neowutran.ovh/updates/?C=M;O=D
 
     or
 
-    * Install [Npcap](https://github.com/nmap/npcap/releases) (needed only if raw sockets is not suitable), check "winpcap compatible mode" in installer.
+    * Install [Npcap](https://nmap.org/npcap/) ([source of the project](https://github.com/nmap/npcap/releases)) (needed only if raw sockets is not suitable), check "winpcap compatible mode" in installer.
 
 ## Forum:
 https://discord.gg/anUXQTp
