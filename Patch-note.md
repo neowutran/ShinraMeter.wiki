@@ -7,6 +7,7 @@ V1.79 (upcoming):
 - Excel save path/filename template is now configurable [#233](https://github.com/neowutran/ShinraMeter/issues/233). Old `date_in_excel_path` window.xml option is obsolete and replaced by `excel_path_template`, default to `"{Area}/{Boss} {Date} {Time} {User}"`. If `date_in_excel_path` was active - `excel_path_template` will be set to `"{Area}/{Date}/{Boss} {Time} {User}"`. If user can't be determined (manual save of encounter where user haven't hit boss at all) - username will be replaced by "_____". Autosaved encounters will use current user name even if user haven't hit boss.
 - Update S_GUILD_QUEST_LIST packet structure = fix discord guild notifications.
 - Send players guild names to site.
+- Add "Ending" abnormality event. Configurable same way as "MissingDuringFight", but triggers only if abnormality exist and going to end. Can be used to get notifications about ending enrage, for example (included into common defaults - you can just delete your events-common.xml to get it, if you are using default events configuration).
 
 ***
 
