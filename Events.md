@@ -19,13 +19,15 @@ Look in your class file, copy the abnormality codes and look it up in the above 
 
 ##To add an event 
 I'll have to explain the different kinds of events you can create.
-### `abnormality` events: "Added", "Removed", "MissingDuringFight"
+### `abnormality` events: "Added", "Removed", "MissingDuringFight", "Ending"
 
 - Added: When a buff or debuff is added to the boss, yourself, or a party buff such as Energy Stars (set by whether you put "Self", "Boss", "MyBoss", or "Party" as the target), the meter will beep and send you a message.
 
 - Removed: When a buff or debuff ends and is no longer applicable, the meter can send you a beep and a message.
 
 - MissingDuringFight: If you start a fight or have recently resurrected and you don't have a certain buff on you, such as Ninja's Focus, or a Complete Crystalbind.
+
+- Ending (available since 1.79): Same as MissingDuringFight, but triggered only if abnormality exist and going to end soon, but won't trigger if abnormality is missing. Can be used for enrage ending notification, for example.
 
 ### `cooldown` reset event
 Triggered when specified skill cooldown has reset, should look like
