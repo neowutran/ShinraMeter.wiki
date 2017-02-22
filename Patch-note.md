@@ -8,6 +8,8 @@ V1.79 (upcoming):
 - Update S_GUILD_QUEST_LIST packet structure = fix discord guild notifications.
 - Send players guild names to site.
 - Add "Ending" abnormality event. Configurable same way as "MissingDuringFight", but triggers only if abnormality exist and going to end. Can be used to get notifications about ending enrage, for example (included into common defaults - you can just delete your events-common.xml to get it, if you are using default events configuration).
+- Switch moongourd upload to https
+- KR update
 
 ***
 
