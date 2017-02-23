@@ -1,7 +1,7 @@
 V1.79.3c1b2e0:
 - New update system, starting with this version meter will download only changed components. Side effects:
 
-    1. Meter DB can be updated without changing meter version - we added DB commit hash as meter subversion.
+    1. Meter DB can be updated without changing meter version - we added DB commit hash as meter subversion to see whether DB is up to date.
     2. Meter now check for self integrity when checking for updates, and redownload files that are corrupted or missing.
 
 - Excel save path/filename template is now configurable [#233](https://github.com/neowutran/ShinraMeter/issues/233). Old `date_in_excel_path` window.xml option is obsolete and replaced by `excel_path_template`, default to `"{Area}/{Boss} {Date} {Time} {User}"`. If `date_in_excel_path` was active - `excel_path_template` will be set to `"{Area}/{Date}/{Boss} {Time} {User}"`. If user can't be determined (manual save of encounter where user haven't hit boss at all) - username will be replaced by "_____". Autosaved encounters will use current user name even if user haven't hit boss.
