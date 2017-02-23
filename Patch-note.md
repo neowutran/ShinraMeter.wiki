@@ -1,4 +1,4 @@
-V1.79 (upcoming):
+V1.79.3c1b2e0:
 - New update system, starting with this version meter will download only changed components. Side effects:
 
     1. Meter DB can be updated without changing meter version - we added DB commit hash as meter subversion.
