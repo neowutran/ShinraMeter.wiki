@@ -1,3 +1,9 @@
+V1.80.2952669:
+
+- fix updater error
+
+***
+
 V1.79.2952669: TW update
 
 V1.79.3c1b2e0:
