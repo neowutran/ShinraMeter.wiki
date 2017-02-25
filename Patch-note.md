@@ -1,3 +1,9 @@
+V1.81.2952669:
+
+- fix meter user guildname was not detected.
+
+***
+
 V1.80.2952669:
 
 - fix updater error
