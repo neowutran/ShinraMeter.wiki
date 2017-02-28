@@ -1,3 +1,9 @@
+V1.82.e64f8ad
+
+- NA Update
+
+***
+
 V1.81.2952669:
 
 - fix meter user guildname was not detected.
