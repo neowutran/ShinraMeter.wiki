@@ -1,3 +1,4 @@
+V1.82.bd37bc8 Fix missing Gunner skillid (KR/TW/NA)
 V1.82.e64f8ad
 
 - NA Update
