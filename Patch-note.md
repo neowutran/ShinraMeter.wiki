@@ -1,3 +1,5 @@
+V1.82.6a5c140 JP EU Update
+
 V1.82.cfd093d KR Update
 
 V1.82.c0a635b RU Update
