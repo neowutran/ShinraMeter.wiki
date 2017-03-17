@@ -1,3 +1,22 @@
+V1.83.377d65d:
+- Dispose tray icon on exit [#303](https://github.com/neowutran/ShinraMeter/issues/303).
+- Support all header placeholders in footer of paste template.
+- Ignore HOT and DOT when counting total crit %.
+- Add {crit_damage_rate} placeholder to paste template = % of damage done by crits.
+
+    Also you can see it in main window instead of crit%. Switch mode =
+doubleclick on %column, same as for healcrit switch (for healcrit
+switching - doubleclick on healer's crit% for crit damage rate - on dd
+crit%).
+
+    Green number = heal crit%, coral = crit%, orange = crit damage%
+- Add %damage done by crits to excel export.
+- Add estimated time left display. Shown instead of elapsed time when estimated info available. Triggered by doubleclick.
+- Allow limiting length of player names in paste string (Use `limit_name_length` option in copy section of hotkeys.xml).
+- Use boss max HP instead of total damage in excel export.
+
+***
+
 V1.82.377d65d KR Update
 
 V1.82.74b8bbc NA test server
