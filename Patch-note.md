@@ -1,3 +1,5 @@
+V1.82.377d65d KR Update
+
 V1.82.74b8bbc NA test server
 
 V1.82.1e225e8 KR Update
