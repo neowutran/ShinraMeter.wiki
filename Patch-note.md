@@ -1,3 +1,9 @@
+V1.84.f5b1a0b
+- Glaiver -> Valkyrie. If you have configured custom events in events-glaiver.xml - move them to events-valkyrie.xml.
+- KR Update
+
+***
+
 V1.83.377d65d:
 - Dispose tray icon on exit [#303](https://github.com/neowutran/ShinraMeter/issues/303).
 - Support all header placeholders in footer of paste template.
