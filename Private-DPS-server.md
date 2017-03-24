@@ -9,13 +9,7 @@ URL:{domain}/shared/servertime
 
 Exemple: https://moongourd.com/shared/servertime
 
-this service must return the current timestamp, like this
-
-```json
-{"serverTime":1490290511}
-```
-
-the dps meter will read & use the value returned by this service
+This service can return anything. The meter will just read the server time in the response header. So the content for the response doesn't matter
 
 ### DPS upload
 
@@ -30,8 +24,13 @@ The dps meter will send all the dps data to this URL.
 - Method: POST
 
 ## DPS meter configuration
+You can add one private server with the UI
 
-in window.xml config file, add your server URL.
+![UI](http://img4.hostingpics.net/pics/18948720170324205213.png)
+
+OR
+ 
+You can edit window.xml config file, & add your server.
  
 Example: 
 
