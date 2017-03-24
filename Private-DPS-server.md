@@ -54,5 +54,7 @@ TODO
 ##Annexe
 The post request sended is raw. 
 
-If you use php as server backend, you can use something like that to get the data: ```$entityBody = file_get_contents('php://input');```
+If you use php as server backend, you can use something like that to get the data: 
+```$entityBody = file_get_contents('php://input');```
+
 https://stackoverflow.com/questions/8945879/how-to-get-body-of-a-post-in-php/8945912#8945912
