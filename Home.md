@@ -6,12 +6,22 @@ https://neowutran.ovh/updates/?C=M;O=D
 ## Prerequisite
 
 1. 4.6 .Net framework (so, need Windows 7sp1 or newer)
-2. Network part: either
-    * [Add firewall exception](https://github.com/neowutran/ShinraMeter/wiki/Window-firewall) (needed only in raw sockets mode)
+2. Download **Latest version of meter** from the link above, unpack it somewhere. Better to something like `d:\games\`, not to desktop, or you may mess up firewall rule later.
+3. Network part: 
 
-    or
+    3.1 Install [Npcap](https://nmap.org/npcap/) ([source of the project](https://github.com/nmap/npcap/releases)), check "winpcap compatible mode" in installer.
 
-    * Install [Npcap](https://nmap.org/npcap/) ([source of the project](https://github.com/nmap/npcap/releases)) (needed only if raw sockets is not suitable), check "winpcap compatible mode" in installer.
+* Start ShinraMeter.exe, login to Tera. Meter should detect server, change tray icon to your logged in character, and count damage.
+
+    **If it doesn't work in this setup (no server name in tray icon tooltip/no guild icon/no damage counted)** :
+
+    3.2.1 Uninstall npcap
+
+    3.2.2 [Add firewall exception](https://github.com/neowutran/ShinraMeter/wiki/Window-firewall)
+
+    3.2.3 Edit window.xml, set `<winpcap>false</winpcap>`
+
+* Meter should be working now, if not - you've done something wrong (edited wrong copy of window.xml, added firewall rule for the wrong copy of meter, used bad path in the rule (there shouldn't be %Desktop%\.. or similar macro in it), or you are using outdated version of meter).
 
 ## Forum:
 https://discord.gg/anUXQTp
