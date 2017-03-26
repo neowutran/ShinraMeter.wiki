@@ -15,7 +15,7 @@ https://neowutran.ovh/updates/?C=M;O=D
 
     **If it doesn't work in this setup (no server name in tray icon tooltip/no guild icon/no damage counted)** :
 
-    3.2.1 Uninstall npcap
+    3.2.1 Uninstall npcap (probably it doesn't support your network connection type - so it useless for you)
 
     3.2.2 [Add firewall exception](https://github.com/neowutran/ShinraMeter/wiki/Window-firewall)
 
