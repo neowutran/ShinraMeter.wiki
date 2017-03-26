@@ -21,7 +21,7 @@ https://neowutran.ovh/updates/?C=M;O=D
 
     3.2.3 Edit window.xml, set `<winpcap>false</winpcap>`
 
-* Meter should be working now, if not - you've done something wrong (edited wrong copy of window.xml, added firewall rule for the wrong copy of meter, used bad path in the rule (there shouldn't be %Desktop%\.. or similar macro in it), or you are using outdated version of meter).
+* Meter should be working now, if not - you've done something wrong (edited wrong copy of window.xml, added firewall rule for the wrong copy of meter, used bad path in the rule (there shouldn't be %Desktop% or similar macro in it), or you are using outdated version of meter).
 
 ## Forum:
 https://discord.gg/anUXQTp
