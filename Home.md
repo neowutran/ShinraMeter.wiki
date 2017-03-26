@@ -11,7 +11,7 @@ https://neowutran.ovh/updates/?C=M;O=D
 
     3.1 Install [Npcap](https://nmap.org/npcap/) ([source of the project](https://github.com/nmap/npcap/releases)), check "winpcap compatible mode" in installer.
 
-* Start ShinraMeter.exe, login to Tera. Meter should detect server, change tray icon to your logged in character, and count damage.
+* Start ShinraMeter.exe, login to Tera. Meter should detect server, change tray icon to guild icon of your logged in character, and count damage.
 
     **If it doesn't work in this setup (no server name in tray icon tooltip/no guild icon/no damage counted)** :
 
