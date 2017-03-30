@@ -1,3 +1,5 @@
+V1.84.22f8bbc: KR Update
+
 V1.84.f5b1a0b
 - Glaiver -> Valkyrie. If you have configured custom events in events-glaiver.xml - move them to events-valkyrie.xml.
 - KR Update
