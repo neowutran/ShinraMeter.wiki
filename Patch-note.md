@@ -1,6 +1,6 @@
-V1.84.22f8bbc: KR Update
+V1.84.22f8bbc KR Update
 
-V1.84.f5b1a0b
+V1.84.f5b1a0b:
 - Glaiver -> Valkyrie. If you have configured custom events in events-glaiver.xml - move them to events-valkyrie.xml.
 - KR Update
 
@@ -55,7 +55,7 @@ V1.80.2952669:
 
 ***
 
-V1.79.2952669: TW update
+V1.79.2952669 TW update
 
 V1.79.3c1b2e0:
 - New update system, starting with this version meter will download only changed components. Side effects:
