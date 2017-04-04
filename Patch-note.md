@@ -1,3 +1,10 @@
+V1.85.5e594ad:
+- EU Valkyrie update
+- Use ui_culture for tts default culture
+- Fix error on meter shutdown
+
+***
+
 V1.84.22f8bbc KR Update
 
 V1.84.f5b1a0b:
