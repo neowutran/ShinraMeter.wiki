@@ -1,3 +1,18 @@
+V1.86.6918ec6:
+- RU Valkyrie update
+- Send individual stacks uptime to site
+    
+Notes for private server owners:
+Added new arrays `debuffDetail` and `buffDetail`, should look like
+
+```
+[[abnormalityId, stackCount, uptime],[abnormalityId, stackCount, uptime],...,[abnormalityId, stackCount, uptime]]
+```
+
+That arrays will coexist with `debuffUptime` and `buffUptime` for backward compatibility some time, but later old structures will be removed to save bandwidth. 
+
+***
+
 V1.85.5e594ad:
 - EU Valkyrie update
 - Use ui_culture for tts default culture
@@ -938,3 +953,4 @@ System:
 Config: 
 - Default network parameter revert back to winpcap
 - Default UI display revert back to "Always visible"
+t need to do it manually, just run the 
