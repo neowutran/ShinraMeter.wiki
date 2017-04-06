@@ -1,3 +1,5 @@
+V1.86.c0d8e80 TW Valkyrie update
+
 V1.86.6918ec6:
 - RU Valkyrie update
 - Send individual stacks uptime to site
@@ -954,3 +956,5 @@ Config:
 - Default network parameter revert back to winpcap
 - Default UI display revert back to "Always visible"
 t need to do it manually, just run the 
+
+### To use your own teradps.io account, modify the content of 
