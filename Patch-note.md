@@ -1,3 +1,9 @@
+V1.87.4912d7b:
+- NA Valkyrie update
+- Bugfixes
+
+***
+
 V1.86.c0d8e80 TW Valkyrie update
 
 V1.86.6918ec6:
