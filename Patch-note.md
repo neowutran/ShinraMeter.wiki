@@ -1,3 +1,9 @@
+V1.88.d438191:
+- JP Valkyrie update
+- Bugfix
+
+***
+
 V1.87.4912d7b:
 - NA Valkyrie update
 - Bugfixes
