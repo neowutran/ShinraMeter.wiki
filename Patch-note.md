@@ -1,3 +1,9 @@
+V1.89.939b018:
+- KR update
+- Copy sender name to clipboard when clicking on it in chatwindow.
+
+***
+
 V1.88.d438191:
 - JP Valkyrie update
 - Bugfix
@@ -969,4 +975,4 @@ Config:
 - Default UI display revert back to "Always visible"
 t need to do it manually, just run the 
 
-### To use your own teradps.io account, modify the content of 
+### To use your own teradps.io account, modify the content of  in 
