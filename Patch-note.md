@@ -1,3 +1,22 @@
+V1.90.939b018:
+- Debug build to get info about new bugs
+- Add playerId to json site export.
+- Change stacks export format.
+
+Note for private DPS site owners new Detail fields should look like:
+```
+[
+[id, [[stack_n, uptime], [stack_n+1, uptime], [...]]],
+[5555, [[0, 100], [1, 55], [2, 45]]],
+[1234, [[0, 95], [3, 25], [5, 20], [10, 50]]]
+]
+```
+stack=0 - total uptime, other stacks exported only if maxstack !=1
+
+All uptimes are rounded and those, which is less than 1s or 1% is not included, so total uptime will probably always be bigger than sum of individual stacks uptimes.
+
+***
+
 V1.89.939b018:
 - KR update
 - Copy sender name to clipboard when clicking on it in chatwindow.
