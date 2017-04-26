@@ -1,4 +1,4 @@
-V1.91.c323858:
+V1.91.4231e1b:
 - JP Update
 - Allow blacklisting more than one boss per area explicitly
 - Force colors for dps graph lines in xlsx. Should be seen in LibreOffice now.
