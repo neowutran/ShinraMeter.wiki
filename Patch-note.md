@@ -1,3 +1,5 @@
+V1.91.bff5385: KR Update
+
 V1.91.4231e1b:
 - JP Update
 - Allow blacklisting more than one boss per area explicitly
