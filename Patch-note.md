@@ -1,3 +1,11 @@
+V1.92.a2addbe: 
+- EU Update
+- Remove discord connector
+- Gunner burst fire hits details
+- Updated hotdot DB format
+
+***
+
 V1.91.bff5385: KR Update
 
 V1.91.4231e1b:
