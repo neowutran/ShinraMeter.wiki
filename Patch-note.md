@@ -1,3 +1,7 @@
+V1.94.a2addbe: Add moongourd auth token support
+
+***
+
 V1.93.a2addbe: Add new dungeons to site export
 
 ***
