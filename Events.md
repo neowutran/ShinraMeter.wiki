@@ -1,5 +1,3 @@
-**Latest defaults have only basic events active, so if you hear too much annoying beeps from 1.59 default configs - just delete old events-*.xml.**
-
 # How to make and remove custom events for Shinrameter.
 
 Events files are located in "ShinraMeter\resources\config\events".
@@ -14,7 +12,7 @@ Since V1.60 you can disable any event by adding `active="false"` attribute to it
 If no `active` on event level is specified - one from `<events>` node will be used, if there is no `active` attribute even there - default is `active="true"`.
 
 ## To remove an unwanted beep
-Look in your class file, copy the abnormality codes and look it up in the above files until you find what it is, and remove any unwanted sounds. To fully remove an event, remove everything between and including <events> and the very next </events>.
+Look in your class file (or common), copy the abnormality codes and look it up in the above files until you find what it is, and remove any unwanted sounds. To fully remove an event, remove everything between and including <events> and the very next </events>.
 
 
 ## To add an event 
