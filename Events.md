@@ -62,9 +62,9 @@ This is what a completed abnormality event looks like:
 ```
 You can change the:
 
-- remaining_seconds_before_trigger="0" to the number of seconds you want the meter to wait before it'll send a beep, so for example if you spend 10 seconds without the buff, it'll notify you. If the buff goes up before the 10 seconds are up, it won't notify you.
+- remaining_seconds_before_trigger="0" - notify when X seconds remaining before abnormality ends, applied to "MissingDuringFight" and "Ending" events
 
-- rewarn_timeout_seconds="30" - applied only for "MissingDuringFight" events, delay next check for X seconds after notification
+- rewarn_timeout_seconds="30" - applied only for "MissingDuringFight" and "Ending" events, delay next check for X seconds after notification
 
 - trigger to "Added", "Removed", or "MissingDuringFight" as whichever you want.
 
