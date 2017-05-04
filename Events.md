@@ -5,19 +5,19 @@
 Events files are located in "ShinraMeter\resources\config\events".
 Depending on what class you are logged into, it will load a different events file. events-common.xml will always be loaded and will serve as a way to tell you if things like Hurricane or Enrage are currently on the boss, this file will notify you no matter what class you are logged into. But if you main mystic, you'll want to edit events-mystic.xml to your liking.
 
-##Buff/Debuff lists
+## Buff/Debuff lists
 You can find a list of buffs/debuffs here: https://raw.githubusercontent.com/neowutran/TeraDpsMeterData/master/hotdot/hotdot-EU-EN.tsv (or you can use any other region file from https://github.com/neowutran/TeraDpsMeterData/tree/master/hotdot or even from ./resources/data/hotdot directory of your meter)
 + you can use more condensed list from http://moongourd.com/info , that contains most common buffs/debuffs.
 
-##Enable/Disable event
+## Enable/Disable event
 Since V1.60 you can disable any event by adding `active="false"` attribute to it.
 If no `active` on event level is specified - one from `<events>` node will be used, if there is no `active` attribute even there - default is `active="true"`.
 
-##To remove an unwanted beep
+## To remove an unwanted beep
 Look in your class file, copy the abnormality codes and look it up in the above files until you find what it is, and remove any unwanted sounds. To fully remove an event, remove everything between and including <events> and the very next </events>.
 
 
-##To add an event 
+## To add an event 
 I'll have to explain the different kinds of events you can create.
 ### `abnormality` events: "Added", "Removed", "MissingDuringFight", "Ending"
 
@@ -44,7 +44,7 @@ Triggered when specified skill cooldown has reset, should look like
 	</cooldown>
 ```
 
-##How to create an event.
+## How to create an event.
 This is what a completed abnormality event looks like: 
 
 ```xml
