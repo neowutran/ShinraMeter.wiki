@@ -1,3 +1,5 @@
+V1.94.b98e0fb: TW Update
+
 V1.94.a2addbe: Add moongourd auth token support
 
 ***
@@ -1020,4 +1022,4 @@ Config:
 - Default UI display revert back to "Always visible"
 t need to do it manually, just run the 
 
-### To use your own teradps.io account, modify the content of  in 
+### To use your own teradps.io account, modify the content of  in key
