@@ -5,7 +5,7 @@ https://neowutran.ovh/updates/?C=M;O=D
 
 ## Prerequisite
 
-1. 4.6 .Net framework (so, need Windows 7sp1 or newer)
+1. [https://www.microsoft.com/en-us/download/details.aspx?id=55168](4.7 .Net framework) (so, need Windows 7sp1 or newer)
 2. Download **Latest version of meter** from the link above, unpack it somewhere. Better to something like `d:\games\`, not to desktop, or you may mess up firewall rule later.
 3. Network part: 
 
