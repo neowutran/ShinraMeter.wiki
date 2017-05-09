@@ -1,3 +1,5 @@
+V1.94.8f62cd7: NA Update, extend shown abnormals list
+
 V1.94.b98e0fb: TW Update
 
 V1.94.a2addbe: Add moongourd auth token support
