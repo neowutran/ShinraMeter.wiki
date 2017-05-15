@@ -1,3 +1,17 @@
+V1.95 (upcoming):
+### This version require updating your .net to [v4.7](https://www.microsoft.com/en-us/download/details.aspx?id=55170), If you get installer error - install [directx update](https://support.microsoft.com/en-us/help/4020302/) first.
+
+- RU Update.
+- Apply new settings on pressing enter in textboxes (for example - after pasting moongourd token).
+- Add cast counting. You can see how many times something that do no damage have been casted during fight. Such things as item usages, pet summons and buffs.
+- Add disable paste option. If enabled - nothing will be passed to the game (absolutely passive mode - no interaction with tera process), paste data will be available only in clipboard.
+- Remove ShinraLauncher, as it no longer supported by it's author and is broken due to update site shut down.
+- New skin (thanks [Foglio](https://github.com/Foglio1024)).
+- BossGageBar, ported from [TCC](https://github.com/Foglio1024/Tera-custom-cooldowns), showing current boss HP, debuffs and enrage timer / next enrage hp marker. Can be opened in cogwheel button menu, and closed in it's own right click menu. **Works only if "Enable chat and notification functions" setting is checked.**
+- Remember position and visibility setting of site upload history, boss debuff uptime and bossgagebar windows.
+
+***
+
 V1.94.8f62cd7: NA Update, extend shown abnormals list
 
 V1.94.b98e0fb: TW Update
