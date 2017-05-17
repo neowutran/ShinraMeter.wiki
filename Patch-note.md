@@ -1,4 +1,4 @@
-V1.95 (upcoming):
+V1.95.3a7fa3e:
 ### This version require updating your .net to [v4.7](https://www.microsoft.com/en-us/download/details.aspx?id=55170), If you get installer error - install [directx update](https://support.microsoft.com/en-us/help/4020302/) first.
 
 - RU Update.
