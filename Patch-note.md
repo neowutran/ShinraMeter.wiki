@@ -1,6 +1,12 @@
-V1.95.3a7fa3e:
-### This version require updating your .net to [v4.7](https://www.microsoft.com/en-us/download/details.aspx?id=55170), If you get installer error - install [directx update](https://support.microsoft.com/en-us/help/4020302/) first.
+### Latest version require updating your .net to [v4.7](https://www.microsoft.com/en-us/download/details.aspx?id=55170), If you get installer error - install [directx update](https://support.microsoft.com/en-us/help/4020302/) first.
 
+V1.96.3a7fa3e: 
+
+- fix error on closing windows when allow_transparency=false
+
+***
+
+V1.95.3a7fa3e:
 - RU Update.
 - Apply new settings on pressing enter in textboxes (for example - after pasting moongourd token).
 - Add cast counting. You can see how many times something that do no damage have been casted during fight. Such things as item usages, pet summons and buffs.
