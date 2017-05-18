@@ -278,6 +278,11 @@ https://github.com/neowutran/ShinraMeter/wiki/Events
 
 Ask on discord if you have questions. A bit lazy to write a full doc for that  
 
+### Boss gage replacement
+If you use the [TCC](https://github.com/Foglio1024/Tera-custom-cooldowns) boss gage embedded in the shinra meter, you probably want to remove the stock tera UI
+Here you go: https://neowutran.ovh/files-storage/ShinraMeter/_S1UI/S1UI_GageBoss.gpk 
+( File given by Kourinn )  
+
 ### Inspect
 
 When someone apply to your party, the text "/inspect Name_of_the_player_Applying" is saved to your clipboard.
