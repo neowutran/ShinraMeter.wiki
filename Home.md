@@ -281,7 +281,7 @@ Ask on discord if you have questions. A bit lazy to write a full doc for that
 ### Boss gage replacement
 If you use the [TCC](https://github.com/Foglio1024/Tera-custom-cooldowns) boss gage embedded in the shinra meter, you probably want to remove the stock tera UI
 Here you go: https://neowutran.ovh/files-storage/ShinraMeter/_S1UI/S1UI_GageBoss.gpk 
-( File given by Kourinn )  
+( File given by -K )  
 
 ### Inspect
 
