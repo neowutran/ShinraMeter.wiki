@@ -1,12 +1,20 @@
-V1.97 (upcoming):
+### Latest version require updating your .net to [v4.7](https://www.microsoft.com/en-us/download/details.aspx?id=55170), If you get installer error - install [directx update](https://support.microsoft.com/en-us/help/4020302/) first. If you have windows 10 older than 1604 (Anniversary Update) - update to the [latest](https://www.microsoft.com/en-us/software-download/windows10)
 
-- Allow click throu in the popup notification UI
+V1.97.3a7fa3e:
+- KR Update
+- Allow click through in the popup notification UI
 - Allow to move the popup notification UI
+- Add runemark display to boss bar
+- Readd HP numbers to boss bar
+- Allow boss bar to be captured by OBS via disabling transparency
+- Use effect icons in HUD instead of skill icons
+- Add option to disable abnormal icons in HUD
+- Separate scale settings for windows
+- Reset and pause meter until next area loading when message queue is overloaded instead of shut down.
+- More accurate handling for not topmost windows.
+- Refresh topmost if switched out of tera.
 
 ***
-
-
-### Latest version require updating your .net to [v4.7](https://www.microsoft.com/en-us/download/details.aspx?id=55170), If you get installer error - install [directx update](https://support.microsoft.com/en-us/help/4020302/) first. If you have windows 10 older than 1604 (Anniversary Update) - update to the [latest](https://www.microsoft.com/en-us/software-download/windows10)
 
 V1.96.3a7fa3e: 
 
