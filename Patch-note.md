@@ -6,6 +6,7 @@ V1.99.cba3f6e:
 - Snap to screen edges for all windows
 - Hide empty windows
 - Disable notifications and Boss HP bar on return to lobby or disconnect
+- Add support for grayscale guild icons
 
 ***
 
