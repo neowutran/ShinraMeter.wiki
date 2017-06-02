@@ -1,11 +1,20 @@
 ### Latest version require updating your .net to [v4.7](https://www.microsoft.com/en-us/download/details.aspx?id=55170), If you get installer error - install [directx update](https://support.microsoft.com/en-us/help/4020302/) first. If you have windows 10 older than 1604 (Anniversary Update) - update to the [latest](https://www.microsoft.com/en-us/software-download/windows10)
 
+V1.99.cba3f6e:
+- Add {boss_hp} and {next_hp}(=boss_hp-10%) placeholders to abnormality add/remove events
+- zh-TW langpack update
+- Snap to screen edges for all windows
+- Hide empty windows
+- Disable notifications and Boss HP bar on return to lobby or disconnect
+
+***
+
 V1.98.cba3f6e:TW Update
 
 V1.98.8a40bb9:
 Bugfixes:
 - fix uninitialized ImageBitmap error (probably when boss receive some buff/debuff that doesn't have icon attached or icon is missing from DB)
-- fix updater TLS error (anyone who can't update should either redownload fresh client or at least replace [Autoupdate.exe](http://rgho.st/6jw7R4P7y))
+- fix updater TLS error (anyone who can't update should either redownload fresh client or at least replace [Autoupdate.exe](https://neowutran.ovh/updates/ShinraMeterV/Autoupdate.exe.zip))
 - fix spamming notifications in paused mode
 - show paused mode even if invisible_if_no_stats setting active
 
