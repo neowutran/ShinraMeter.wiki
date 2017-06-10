@@ -17,8 +17,13 @@ The dps meter will send all the dps data to this URL.
 - Encoding: UTF-8
 - Method: POST
 
-# Area & Boss accepted
+### Area & Boss accepted
 Example: https://moongourd.com/api/shinra/whitelist 
+
+```
+[{AreaId:953, BossIds:[]},{AreaId:950, BossIds:[1000,2000,3000,4000]}]
+```
+If ``` BossIds:[] ``` then allow everyboss of the dungeons
 
 ## DPS meter configuration
 You can add one private server with the UI
