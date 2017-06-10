@@ -36,7 +36,7 @@ You can edit window.xml config file, & add your server.
  
 Example: 
 
-```
+```xml
   <dps_servers>
     <server>
       <username />
