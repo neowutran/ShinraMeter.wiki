@@ -147,7 +147,7 @@ List of key name available:
 https://msdn.microsoft.com/en-us/library/system.windows.forms.keys%28v=vs.110%29.aspx
 
 example of encounter templates:
-```
+```xml
     <copy>
       <ctrl>True</ctrl>
       <shift>False</shift>
