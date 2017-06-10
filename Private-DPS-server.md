@@ -4,17 +4,11 @@
 You server must provide 2 services
 
 ### Server Time 
-
-URL:{domain}/shared/servertime
-
 Exemple: https://moongourd.com/shared/servertime
 
 This service can return anything. The meter will just read the server time in the response header. So the content for the response doesn't matter
 
 ### DPS upload
-
-URL: {domain}/{what you want here}
-
 Example: https://moongourd.com/dpsmeter_data.php
 
 The dps meter will send all the dps data to this URL. 
@@ -22,6 +16,9 @@ The dps meter will send all the dps data to this URL.
 - Media type: "application/json"
 - Encoding: UTF-8
 - Method: POST
+
+# Area & Boss accepted
+Example: https://moongourd.com/api/shinra/whitelist 
 
 ## DPS meter configuration
 You can add one private server with the UI
@@ -35,14 +32,24 @@ You can edit window.xml config file, & add your server.
 Example: 
 
 ```
-  <teradps.io>
-    <user></user>
-    <token></token>
-    <enabled>true</enabled>
-    <private_servers enabled="true">
-      <server>https://www.xxxxx.eu/shared/add_data</server>
-    </private_servers>
-  </teradps.io>
+  <dps_servers>
+    <server>
+      <username />
+      <token />
+      <enabled>false</enabled>
+      <upload_url>https://moongourd.com/dpsmeter_data.php</upload_url>
+      <allowed_area_url>https://moongourd.com/api/shinra/whitelist</allowed_area_url>
+      <server_time_url>https://moongourd.com/api/shinra/servertime</server_time_url>
+    </server>
+    <server>
+      <username />
+      <token />
+      <enabled>false</enabled>
+      <upload_url>http://teralogs.com/api/logs</upload_url>
+      <allowed_area_url>http://teralogs.com/api/logs/a/allow</allowed_area_url>
+      <server_time_url>https://teralogs.com/</server_time_url>
+    </server>
+  </dps_servers>
 ``` 
 
 
