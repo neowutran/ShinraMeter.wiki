@@ -20,8 +20,8 @@ The dps meter will send all the dps data to this URL.
 ### Area & Boss accepted
 Example: https://moongourd.com/api/shinra/whitelist 
 
-```
-[{AreaId:953, BossIds:[]},{AreaId:950, BossIds:[1000,2000,3000,4000]}]
+```js
+[{"AreaId":953, "BossIds":[]},{"AreaId":950, "BossIds":[1000,2000,3000,4000]}]
 ```
 If ``` BossIds:[] ``` then allow everyboss of the dungeons
 
