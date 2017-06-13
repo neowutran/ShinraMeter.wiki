@@ -1,11 +1,15 @@
 ### Latest version require updating your .net to [v4.7](https://www.microsoft.com/en-us/download/details.aspx?id=55170), If you get installer error - install [directx update](https://support.microsoft.com/en-us/help/4020302/) first. If you have windows 10 older than 1604 (Anniversary Update) - update to the [latest](https://www.microsoft.com/en-us/software-download/windows10)
 
 V2.01 (Upcoming):
-- JP and FR langpacks update
+- JP and FR langpacks update.
 - Fix black borders on low scales.
-- New popup notification style (support showing multiple notifications at one time)
-- New settings UI
+- New popup notification style (support showing multiple notifications at one time).
+- New settings UI.
+- Material design for all meter windows.
 - Add full screen overlay. (not configurable atm, show only basic dps stats on top left corner, just for testing and feedback).
+- New dps stats servers configuration: All servers now are equitable and can be enabled/disabled separately.
+- New option for dps stats server - Allowed area url. Each server can now have it's own list of supported dungeons. If not configured or server returned something bad - use default area list (current [moongourd list](https://moongourd.com/api/shinra/whitelist) for now, private dps server owners can look at this list for example of server-side configuration)
+- Glyphbuilds can be uploaded to any server if appropriate url is configured.
 
 ***
 
