@@ -1,6 +1,11 @@
 ### Latest version require updating your .net to [v4.7](https://www.microsoft.com/en-us/download/details.aspx?id=55170), If you get installer error - install [directx update](https://support.microsoft.com/en-us/help/4020302/) first. If you have windows 10 older than 1604 (Anniversary Update) - update to the [latest](https://www.microsoft.com/en-us/software-download/windows10)
 
 V2.01.48fa924:
+- a lot of small bugfixes
+
+***
+
+V2.01.48fa924:
 - JP and FR langpacks update.
 - Fix black borders on low scales.
 - New popup notification style (support showing multiple notifications at one time).
