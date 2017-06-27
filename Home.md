@@ -24,7 +24,7 @@ If you get installer error - install [directx update](https://support.microsoft.
 
 * Meter should be working now, if not - you've done something wrong (edited wrong copy of window.xml, added firewall rule for the wrong copy of meter, used bad path in the rule (there shouldn't be %Desktop% or similar macro in it), or you are using outdated version of meter).
 
-* If you have a problem with Overle, you need to install the MVC ++ packages 2005-2017
+* If you have a problem with Overlay, you need to install the MVC ++ packages 2005-2017
 
 ## Forum:
 https://discord.gg/anUXQTp
