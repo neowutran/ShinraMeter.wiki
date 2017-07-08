@@ -91,7 +91,7 @@ That will write technical data about the crash in the file "error.log". Send me 
 * Launch the game
 * Go dps something
 
-![First damage](http://puu.sh/o2jQC/355ccd3450.png)
+![First damage](https://neowutran.ovh/updates/Screenshots/7.png)
 
 (the data are: total damage percentage, dps, crit rate, number of hit received, damage received)
 * Its working !!
