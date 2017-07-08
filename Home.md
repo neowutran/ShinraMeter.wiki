@@ -145,9 +145,17 @@ Example: When you fight Darkan, the dps meter will count Darkan + the ghosts
 ![ek2](https://neowutran.ovh/updates/Screenshots/22.png)
 
 ## The "hp bar"
-![hp bar button](https://neowutran.ovh/updates/Screenshots/24.png)
-![hp bar](https://neowutran.ovh/updates/Screenshots/6.png)
 
+![hpbarbutton](https://neowutran.ovh/updates/Screenshots/24.png)
+
+![hpbar](https://neowutran.ovh/updates/Screenshots/6.png)
+
+## Switch between crit damage & crit heal for healer
+double click here
+
+![damage](https://neowutran.ovh/updates/Screenshots/20.png)
+
+![heal](https://neowutran.ovh/updates/Screenshots/21.png)
 
 ## Config file
 If your config folder is empty, just run the dps meter & close it, that will create the config file 
