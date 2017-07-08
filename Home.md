@@ -101,16 +101,21 @@ Double click on DD crit% to switch between crit%(coral) and crit damage rate%(or
 
 * Right click on a player and you will see is skills details
  ![Skills](http://puu.sh/o2jSS/349b2c758d.png)
- ![SkillsDetails](http://puu.sh/o2k0C/36b7679aac.png)
- ![Heal](http://puu.sh/o2jUn/9283a8e5ba.png)
- ![Mana](http://puu.sh/o2jVr/ac793a9252.png)
- ![Buff](http://puu.sh/o2jYq/52ec15ba01.png)
+ ![SkillsDetails](https://neowutran.ovh/updates/Screenshots/10.png)
+ ![Heal1](https://neowutran.ovh/updates/Screenshots/11.png)
+ ![Heal2](https://neowutran.ovh/updates/Screenshots/17.png)
+ ![Mana](https://neowutran.ovh/updates/Screenshots/12.png)
+ ![Mana2](https://neowutran.ovh/updates/Screenshots/18.png)
+ ![Buff](https://neowutran.ovh/updates/Screenshots/13.png)
+ ![SkillCast](https://neowutran.ovh/updates/Screenshots/14.png) 
+![SkillSended](https://neowutran.ovh/updates/Screenshots/15.png) 
+![SkillReceived](https://neowutran.ovh/updates/Screenshots/16.png)
 
 * Right click on a category (dps, crit rate ... to re-order the skills list)
 
-* Click on the graph icon => endurance debuff uptime
+* Click on the graph icon => boss buff
 
-![endurance](http://puu.sh/o2jRX/8d234f9c3a.png)
+![BossBuff](https://neowutran.ovh/updates/Screenshots/8.png)
 
 ## Display
 Once you see something on the dps meter, you can click on it, move it
