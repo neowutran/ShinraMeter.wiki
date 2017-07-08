@@ -1,8 +1,12 @@
+
+
+
 # How to use
 
 ## Download
 https://neowutran.ovh/updates/?C=M;O=D
 
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 ## Prerequisite
 
 1. [4.7 .Net framework](https://www.microsoft.com/en-us/download/details.aspx?id=55170) (so, need Windows 7sp1 or newer)
