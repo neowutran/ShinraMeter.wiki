@@ -268,6 +268,16 @@ The supported value are:
 - KR
 - Auto (auto select a language based on the server)
 
+## Ingame chat copy
+
+![button](https://neowutran.ovh/updates/Screenshots/24.png)
+
+-> chat
+
+![chat](https://neowutran.ovh/updates/Screenshots/9.png)
+
+
+
 ### Configuring UI language
 You can change UI language by editing the file "resources/config/window.xml".
 `<ui_language>Auto</ui_language>`, use [Language Culture Name](https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) or Auto. Auto = use system locale.
