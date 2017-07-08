@@ -146,12 +146,6 @@ Example: When you fight Darkan, the dps meter will count Darkan + the ghosts
 
 ![ek2](https://neowutran.ovh/updates/Screenshots/22.png)
 
-## The "hp bar"
-
-![hpbarbutton](https://neowutran.ovh/updates/Screenshots/24.png)
-
-![hpbar](https://neowutran.ovh/updates/Screenshots/6.png)
-
 ## Switch between crit damage & crit heal for healer
 double click on the crit value
 
@@ -302,6 +296,11 @@ https://github.com/neowutran/ShinraMeter/wiki/Events
 Ask on discord if you have questions. A bit lazy to write a full doc for that  
 
 ### Boss gage replacement
+
+![hpbarbutton](https://neowutran.ovh/updates/Screenshots/24.png)
+
+![hpbar](https://neowutran.ovh/updates/Screenshots/6.png)
+
 If you use the [TCC](https://github.com/Foglio1024/Tera-custom-cooldowns) boss gage embedded in the shinra meter, you probably want to remove the stock tera UI
 Here you go: https://neowutran.ovh/files-storage/ShinraMeter/_S1UI/S1UI_GageBoss.gpk 
 ( File given by -K )  
