@@ -64,6 +64,8 @@ If *pcap is installed - You can edit window.xml to switch
 * DOT/HOT count
 * buff and debuff detection
 * http://moongourd.net/ integration
+* private dps server support
+* vpn support
 
 ## Informations about DOT/HOT
 The DPS Meter can only count few HOT/DOT:
