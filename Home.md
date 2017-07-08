@@ -126,7 +126,7 @@ Filter switches to next boss when you hit him automatically.
 ## System tray icon 
 
 ![system tray1](https://neowutran.ovh/updates/Screenshots/1.png)
-![system tray2](https://neowutran.ovh/updates/Screenshots/1.png)
+![system tray2](https://neowutran.ovh/updates/Screenshots/23.png)
 ![system tray3](https://neowutran.ovh/updates/Screenshots/3.png)
 ![system tray4](https://neowutran.ovh/updates/Screenshots/4.png)
 
@@ -145,6 +145,7 @@ Example: When you fight Darkan, the dps meter will count Darkan + the ghosts
 ![ek2](https://neowutran.ovh/updates/Screenshots/22.png)
 
 ## The "hp bar"
+![hp bar button](https://neowutran.ovh/updates/Screenshots/24.png)
 ![hp bar](https://neowutran.ovh/updates/Screenshots/6.png)
 
 
