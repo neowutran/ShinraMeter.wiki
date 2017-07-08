@@ -129,6 +129,21 @@ Filter switches to next boss when you hit him automatically.
 
 ![system tray1](https://neowutran.ovh/updates/Screenshots/1.png)
 ![system tray2](https://neowutran.ovh/updates/Screenshots/23.png)
+
+To get the required data to send your runs to moongourd, look here: 
+[moongourd help](https://moongourd.com/faq#How_do_I_upload_my_logs_to_Moongourd)
+
+After killing a boss, you can check the status of your upload here 
+
+![system tray3](https://neowutran.ovh/updates/Screenshots/24.png)
+
+site export -> 
+
+![system tray3](https://neowutran.ovh/updates/Screenshots/19.png)
+
+put your mouse over a line to have details 
+
+
 ![system tray3](https://neowutran.ovh/updates/Screenshots/3.png)
 ![system tray4](https://neowutran.ovh/updates/Screenshots/4.png)
 
