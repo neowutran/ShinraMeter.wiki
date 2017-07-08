@@ -153,7 +153,7 @@ Example: When you fight Darkan, the dps meter will count Darkan + the ghosts
 ![hpbar](https://neowutran.ovh/updates/Screenshots/6.png)
 
 ## Switch between crit damage & crit heal for healer
-double click here
+double click on the crit value
 
 ![damage](https://neowutran.ovh/updates/Screenshots/20.png)
 
