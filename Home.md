@@ -100,7 +100,6 @@ Double click on DD crit% to switch between crit%(coral) and crit damage rate%(or
 * Double click on timer to see estimated time left to kill the boss.
 
 * Right click on a player and you will see is skills details
- ![Skills](http://puu.sh/o2jSS/349b2c758d.png)
  ![SkillsDetails](https://neowutran.ovh/updates/Screenshots/10.png)
  ![Heal1](https://neowutran.ovh/updates/Screenshots/11.png)
  ![Heal2](https://neowutran.ovh/updates/Screenshots/17.png)
@@ -126,22 +125,28 @@ Filter switches to next boss when you hit him automatically.
 
 ## System tray icon 
 
-![system tray](http://s22.postimg.org/dadk7bljl/tray.png)
+![system tray1](https://neowutran.ovh/updates/Screenshots/1.png)
+![system tray2](https://neowutran.ovh/updates/Screenshots/1.png)
+![system tray3](https://neowutran.ovh/updates/Screenshots/3.png)
+![system tray4](https://neowutran.ovh/updates/Screenshots/4.png)
 
+## The "target" button
 
-## The "clock" button
-
-Clock button disabled (default): 
+Target button disabled (default): 
 The dps meter will count only skill against a specific boss entity. 
 Example: When you fight Darkan, the dps meter will only count Darkan itself and not the ghosts
 
-![ek1](http://puu.sh/o2jQC/355ccd3450.png)
+![ek1](https://neowutran.ovh/updates/Screenshots/5.png)
 
-Clock button activated: 
+Target button activated: 
 The dps meter will count every entity you fought during the boss fight. 
 Example: When you fight Darkan, the dps meter will count Darkan + the ghosts
 
-![ek2](http://puu.sh/o2k1Z/e7e5eb5e18.png)
+![ek2](https://neowutran.ovh/updates/Screenshots/22.png)
+
+## The "hp bar"
+![hp bar](https://neowutran.ovh/updates/Screenshots/6.png)
+
 
 ## Config file
 If your config folder is empty, just run the dps meter & close it, that will create the config file 
