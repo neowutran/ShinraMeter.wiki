@@ -97,7 +97,7 @@ That will write technical data about the crash in the file "error.log". Send me 
 * Launch the game
 * Go dps something
 
-![First damage](https://neowutran.ovh/updates/Screenshots/7.png)
+![First damage](https://neowutran.ovh/Others/Screenshots/7.png)
 
 (the data are: total damage percentage, dps, crit rate, number of hit received, damage received)
 * Its working !!
@@ -106,21 +106,21 @@ Double click on DD crit% to switch between crit%(coral) and crit damage rate%(or
 * Double click on timer to see estimated time left to kill the boss.
 
 * Right click on a player and you will see is skills details
- ![SkillsDetails](https://neowutran.ovh/updates/Screenshots/10.png)
- ![Heal1](https://neowutran.ovh/updates/Screenshots/11.png)
- ![Heal2](https://neowutran.ovh/updates/Screenshots/17.png)
- ![Mana](https://neowutran.ovh/updates/Screenshots/12.png)
- ![Mana2](https://neowutran.ovh/updates/Screenshots/18.png)
- ![Buff](https://neowutran.ovh/updates/Screenshots/13.png)
- ![SkillCast](https://neowutran.ovh/updates/Screenshots/14.png) 
-![SkillSended](https://neowutran.ovh/updates/Screenshots/15.png) 
-![SkillReceived](https://neowutran.ovh/updates/Screenshots/16.png)
+ ![SkillsDetails](https://neowutran.ovh/Others/Screenshots/10.png)
+ ![Heal1](https://neowutran.ovh/Others/Screenshots/11.png)
+ ![Heal2](https://neowutran.ovh/Others/Screenshots/17.png)
+ ![Mana](https://neowutran.ovh/Others/Screenshots/12.png)
+ ![Mana2](https://neowutran.ovh/Others/Screenshots/18.png)
+ ![Buff](https://neowutran.ovh/Others/Screenshots/13.png)
+ ![SkillCast](https://neowutran.ovh/Others/Screenshots/14.png) 
+![SkillSended](https://neowutran.ovh/Others/Screenshots/15.png) 
+![SkillReceived](https://neowutran.ovh/Others/Screenshots/16.png)
 
 * Right click on a category (dps, crit rate ... to re-order the skills list)
 
 * Click on the graph icon => boss buff
 
-![BossBuff](https://neowutran.ovh/updates/Screenshots/8.png)
+![BossBuff](https://neowutran.ovh/Others/Screenshots/8.png)
 
 ## Display
 Once you see something on the dps meter, you can click on it, move it
@@ -131,25 +131,25 @@ Filter switches to next boss when you hit him automatically.
 
 ## System tray icon 
 
-![system tray1](https://neowutran.ovh/updates/Screenshots/1.png)
-![system tray2](https://neowutran.ovh/updates/Screenshots/23.png)
+![system tray1](https://neowutran.ovh/Others/Screenshots/1.png)
+![system tray2](https://neowutran.ovh/Others/Screenshots/23.png)
 
 To get the required data to send your runs to moongourd, look here: 
 [moongourd help](https://moongourd.com/faq#How_do_I_upload_my_logs_to_Moongourd)
 
 After killing a boss, you can check the status of your upload here 
 
-![system tray3](https://neowutran.ovh/updates/Screenshots/24.png)
+![system tray3](https://neowutran.ovh/Others/Screenshots/24.png)
 
 site export -> 
 
-![system tray3](https://neowutran.ovh/updates/Screenshots/19.png)
+![system tray3](https://neowutran.ovh/Others/Screenshots/19.png)
 
 put your mouse over a line to have details 
 
 
-![system tray3](https://neowutran.ovh/updates/Screenshots/3.png)
-![system tray4](https://neowutran.ovh/updates/Screenshots/4.png)
+![system tray3](https://neowutran.ovh/Others/Screenshots/3.png)
+![system tray4](https://neowutran.ovh/Others/Screenshots/4.png)
 
 ## The "target" button
 
@@ -157,20 +157,20 @@ Target button disabled (default):
 The dps meter will count only skill against a specific boss entity. 
 Example: When you fight Darkan, the dps meter will only count Darkan itself and not the ghosts
 
-![ek1](https://neowutran.ovh/updates/Screenshots/5.png)
+![ek1](https://neowutran.ovh/Others/Screenshots/5.png)
 
 Target button activated: 
 The dps meter will count every entity you fought during the boss fight. 
 Example: When you fight Darkan, the dps meter will count Darkan + the ghosts
 
-![ek2](https://neowutran.ovh/updates/Screenshots/22.png)
+![ek2](https://neowutran.ovh/Others/Screenshots/22.png)
 
 ## Switch between crit damage & crit heal for healer
 double click on the crit value
 
-![damage](https://neowutran.ovh/updates/Screenshots/20.png)
+![damage](https://neowutran.ovh/Others/Screenshots/20.png)
 
-![heal](https://neowutran.ovh/updates/Screenshots/21.png)
+![heal](https://neowutran.ovh/Others/Screenshots/21.png)
 
 ## Config file
 If your config folder is empty, just run the dps meter & close it, that will create the config file 
@@ -274,11 +274,11 @@ The supported value are:
 
 ## Ingame chat copy
 
-![button](https://neowutran.ovh/updates/Screenshots/24.png)
+![button](https://neowutran.ovh/Others/Screenshots/24.png)
 
 -> chat
 
-![chat](https://neowutran.ovh/updates/Screenshots/9.png)
+![chat](https://neowutran.ovh/Others/Screenshots/9.png)
 
 
 
@@ -326,9 +326,9 @@ Ask on discord if you have questions. A bit lazy to write a full doc for that
 
 ### Boss gage replacement
 
-![hpbarbutton](https://neowutran.ovh/updates/Screenshots/24.png)
+![hpbarbutton](https://neowutran.ovh/Others/Screenshots/24.png)
 
-![hpbar](https://neowutran.ovh/updates/Screenshots/6.png)
+![hpbar](https://neowutran.ovh/Others/Screenshots/6.png)
 
 If you use the [TCC](https://github.com/Foglio1024/Tera-custom-cooldowns) boss gage embedded in the shinra meter, you probably want to remove the stock tera UI
 Here you go: https://neowutran.ovh/files-storage/Others/Yukikoo_S1UI/S1UI_GageBoss.gpk 
