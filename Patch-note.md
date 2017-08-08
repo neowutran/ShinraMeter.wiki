@@ -4,6 +4,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.03.b157503: EU NA 58.03 Update
+
 V2.03.492537e: RU 58.03 Update
 
 V2.03.a479eb9: 61.02 KR #4 Update
@@ -1134,3 +1136,4 @@ Config:
 t need to do it manually, just run the 
 
 ### To use your own teradps.io account, modify the content of  in key
+- Add detection of 
