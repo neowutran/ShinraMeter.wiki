@@ -4,6 +4,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.03.362e018: KR 62.01 Update
+
 V2.03.b04f1df: TW 58.03 Update
 
 V2.03.b157503: EU NA 58.03 Update
@@ -1137,5 +1139,5 @@ Config:
 - Default UI display revert back to "Always visible"
 t need to do it manually, just run the 
 
-### To use your own teradps.io account, modify the content of  in key
+### To use your own teradps.io account, modify the content o./resources/sound/f  in key
 - Add detection of 
