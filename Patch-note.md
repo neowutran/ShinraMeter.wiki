@@ -4,6 +4,11 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.04.362e018:
+- fixed some KR packets, should show correct crit rate and slaying status for meter user (party slaying is probably broken too, but can't check it and fix without someone who will join my party.
+
+***
+
 V2.03.362e018: KR 62.01 Update
 
 V2.03.b04f1df: TW 58.03 Update
