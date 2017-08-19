@@ -4,6 +4,15 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.05.e450a13:
+- JP update
+- KR S_BOSS_GAGE_INFO update
+- Include UTF-8 BOM when saving default event files
+- Remove boss from HUD when boss hp=0
+- Don't add bosses to HUD when chat services disabled
+
+***
+
 V2.04.362e018:
 - fixed some KR packets, should show correct crit rate and slaying status for meter user (party slaying detection is probably broken too, but can't check it and fix without someone who will join my party).
 
@@ -1105,7 +1114,19 @@ UI:
 
 ***
 
-V0.68 (stable):
+V0.68  issue).
+- Add more workarounds for missed packets.
+- Fix some bugs caused by player relog 
+- Notify system: https://github.com/neowutran/ShinraMeter/wiki#notify
+- Added multiple chat message copy to clipboard when selected by shift+click
+
+***
+
+V1.31:
+- some ui modifications
+- Add FR language
+- Add some configurations options in the UI 
+- Notify system: Display a popup + play a sound when you receive PM or trading request or IM success or when you are mentionned in a chat with (stable):
 
 System: 
 - Fix #44 #43 #25
