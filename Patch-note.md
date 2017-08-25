@@ -4,6 +4,11 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.06.f606cf5:
+- EU update, allow running with incomplete opcode map
+
+***
+
 V2.05.e450a13:
 - JP update
 - KR S_BOSS_GAGE_INFO update
