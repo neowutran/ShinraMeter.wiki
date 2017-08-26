@@ -4,6 +4,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.06.45fa208:
+- RU NA update, not all features will be working, especially on RU.
+- fix S_GET_USER_LIST, should show guild icon correctly now.
+
+***
+
 V2.06.f606cf5:
 - EU update, allow running with incomplete opcode map
 
