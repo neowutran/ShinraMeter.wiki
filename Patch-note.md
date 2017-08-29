@@ -4,6 +4,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.07.cd567ee: more opcode fixes, should count dps on TW (all other functions will fail)
+
 V2.07.7bb785f: more opcode fixes, some things should start working, but still not all.
 
 V2.07.8b2f242: add some missing RU NA & EU opcodes, still not all mapped and working.
