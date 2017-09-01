@@ -4,6 +4,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.10.17d0d47: 
+-fix KR S_GET_USER_NAME again
+-opcode fixes: RU should be full working, NA stop false notifications, KR should have more features working.
+
+***
+
 V2.09.2cd3b21: KR update (basic dps count), other regions opcodes fixes
 
 V2.09.6eace1f:
