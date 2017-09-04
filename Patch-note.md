@@ -4,7 +4,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
-V2.10.9163c30: More opcode fixes
+V2.10.9185370: More opcode fixes
 
 V2.10.17d0d47: 
 - fix KR S_GET_USER_NAME again
