@@ -4,6 +4,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.10.38da937: RU Patch 59.03, JP fixes
+
 V2.10.3dd1e51: EU Patch 59.03, TW fixes
 
 V2.10.9185370: More opcode fixes
