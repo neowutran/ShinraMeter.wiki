@@ -4,6 +4,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.11.ed987e9: EU Update, fix opcode issues for RU and NA.
+
 V2.11.93770e5:
 - fix KR, show verbose error on unknown client version
 
