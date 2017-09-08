@@ -4,6 +4,11 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.11.93770e5:
+- fix KR, show verbose error on unknown client version
+
+***
+
 V2.10.93770e5: KR Update, add last missing RU opcode
 
 V2.10.38da937: RU Patch 59.03, JP fixes
