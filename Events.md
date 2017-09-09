@@ -41,6 +41,7 @@ Triggered when specified skill cooldown has reset, should look like
 		</actions>
 	</cooldown>
 ```
+Since 2.12 you can use `skill_id="0"` to trigger event on any skill reset and use `{skill_id}` placeholder to see exact skill id that triggered it.
 
 ## How to create an event.
 This is what a completed abnormality event looks like: 
