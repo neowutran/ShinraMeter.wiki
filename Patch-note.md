@@ -4,6 +4,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.12.6cdd8df: RU Update
+
 V2.12.4650a49: NA Update
 
 V2.12.d8253a5: EU Update, fix TW
