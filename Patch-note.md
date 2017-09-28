@@ -4,7 +4,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
-V2.13.27c0cc3:
+V2.14.27c0cc3:
 - KR Update
 - Reworked main window layout
 - fix minor bugs
