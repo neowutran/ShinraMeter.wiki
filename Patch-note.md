@@ -7,6 +7,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 V2.15.9da854b: 
 - Auto save settings on change instead of on exit. 
 - Add an option to export packets logs to help the dev finding the opcode (https://github.com/neowutran/ShinraMeter/wiki/Packets-logs-sending)
+![config](https://neowutran.ovh/files-storage/Others/Screenshots/exportPacketLogs.PNG)
 
 V2.14.9da854b: KR Update (only basic features working, uncheck "party only" option)
 
