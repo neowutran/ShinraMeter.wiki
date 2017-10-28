@@ -4,6 +4,10 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.15 (upcoming): 
+- Auto save settings on change instead of on exit. 
+- Add an option to export packets logs to help the dev finding the opcode (https://github.com/neowutran/ShinraMeter/wiki/Packets-logs-sending)
+
 V2.14.9da854b: KR Update (only basic features working, uncheck "party only" option)
 
 V2.14.a52e35b: JP Update
