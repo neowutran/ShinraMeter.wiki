@@ -4,29 +4,54 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+***
+
+V2.17 (upcoming): 
+- Fix some issue with packets logs
+- Start fight timer on aggro OR on first hit, to avoid tank 'stacking' the buff before a fight
+
+If you want to help with the opcode detection: https://github.com/neowutran/ShinraMeter/wiki/Packets-logs-sending
+![config](https://neowutran.ovh/files-storage/Others/Screenshots/exportPacketLogs.PNG)
+
+***
+
 V2.16.9da854b: 
 - Fix some issue with config file
 
 If you want to help with the opcode detection: https://github.com/neowutran/ShinraMeter/wiki/Packets-logs-sending
 ![config](https://neowutran.ovh/files-storage/Others/Screenshots/exportPacketLogs.PNG)
 
+***
+
 V2.15.9da854b: 
 - Auto save settings on change instead of on exit. 
 - Add an option to export packets logs to help the dev finding the opcode (https://github.com/neowutran/ShinraMeter/wiki/Packets-logs-sending)
 ![config](https://neowutran.ovh/files-storage/Others/Screenshots/exportPacketLogs.PNG)
 
+***
+
 V2.14.9da854b: KR Update (only basic features working, uncheck "party only" option)
+
+***
 
 V2.14.a52e35b: JP Update
 
+***
+
 V2.14.461f33b: TW Update
 
+***
+
 V2.14.f2d8494: EU NA RU Updates
+
+***
 
 V2.14.27c0cc3:
 - KR Update
 - Reworked main window layout
 - fix minor bugs
+
+***
 
 V2.13.827022d:
 - JP TW KR Update
