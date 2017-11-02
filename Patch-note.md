@@ -8,7 +8,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 V2.17.9da854b: 
 - Fix some issue with packets logs
-- Start fight timer on aggro OR on first hit, to avoid tank 'stacking' the buff before a fight
+- Start fight timer on aggro OR on first hit
 
 If you want to help with the opcode detection: https://github.com/neowutran/ShinraMeter/wiki/Packets-logs-sending
 ![config](https://neowutran.ovh/files-storage/Others/Screenshots/exportPacketLogs.PNG)
