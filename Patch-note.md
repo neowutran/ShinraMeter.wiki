@@ -5,6 +5,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+V2.17.821b2ad: NA VIP buff + some KR opcodes
 
 V2.17.9da854b: 
 - Fix some issue with packets logs
