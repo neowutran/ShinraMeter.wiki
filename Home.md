@@ -333,8 +333,7 @@ Ask on discord if you have questions. A bit lazy to write a full doc for that
 Can be opened in cogwheel button menu, and closed in it's own right click menu. **Works only if "Enable chat and notification functions" setting is checked.**
 
 If you use the [TCC](https://github.com/Foglio1024/Tera-custom-cooldowns) boss gage embedded in the shinra meter, you probably want to remove the stock tera UI
-Here you go: https://neowutran.ovh/files-storage/Others/Yukikoo_S1UI/S1UI_GageBoss.gpk 
-( File given by -K )  
+Here you go: https://neowutran.ovh/files-storage/Others/YUKIKOO-2017-10-10_S1UI.7z 
 
 ### Inspect
 
