@@ -7,7 +7,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 ***
 
-V.2.18 (upcoming): 
+V.2.18.ad63741: 
 - Fix https error
 - Add an option to modify the timer between on aggro & on first hit (it's only the UI, not the data sended to dps servers)
 ![ui aggro](https://neowutran.ovh/files-storage/Others/Screenshots/aggro_timers.PNG)
