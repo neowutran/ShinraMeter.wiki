@@ -4,6 +4,11 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+***
+
+V.2.18.1989a81:
+- Fix missing areaname for overriden monsters.
+- EU 62.03 update
 
 ***
 
