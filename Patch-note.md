@@ -6,13 +6,19 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 ***
 
-V.2.18.1989a81:
+V2.20.4e835b9:
+- JP 62.03 update
+- Add endurance buffs to boss debuff stats 
+
+***
+
+V2.19.1989a81:
 - Fix missing areaname for overriden monsters.
 - EU 62.03 update
 
 ***
 
-V.2.18.ad63741: 
+V2.18.ad63741: 
 - Fix https error
 - Add an option to modify the timer between on aggro & on first hit (it's only the UI, not the data sended to dps servers)
 ![ui aggro](https://neowutran.ovh/files-storage/Others/Screenshots/aggro_timers.PNG)
