@@ -6,6 +6,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 ***
 
+V2.23.4e835b9:
+- Fix starting second instance of meter after update was allowed.
+- TW 62.03 Update
+
+***
+
 V2.22.4e835b9:
 - Finally fix boss hp bar issues =)
 
