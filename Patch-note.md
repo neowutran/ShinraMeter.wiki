@@ -6,6 +6,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 ***
 
+V2.23.7f4dfb8: KR Update 66.01 #14
+
 V2.23.33ae2ea: RU 62.03 Update
 
 V2.23.7091d0f:
