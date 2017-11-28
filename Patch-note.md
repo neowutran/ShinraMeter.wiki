@@ -5,6 +5,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+
+V2.24.f0271ee:
+- Don't count aggro as damage (no more crit > 100% etc)
+- Add KR-PTS support
+
+***
 V2.23.e218f4f: Fix KR
 
 V2.23.7f4dfb8: KR Update 66.01 #14
