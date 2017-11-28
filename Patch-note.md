@@ -6,6 +6,11 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 ***
 
+V2.25.f0271ee:
+- fix timer issues
+
+***
+
 V2.24.f0271ee:
 - Don't count aggro as damage (no more crit > 100% etc)
 - Add KR-PTS support
