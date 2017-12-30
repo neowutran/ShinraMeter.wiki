@@ -172,6 +172,8 @@ double click on the crit value
 
 ![heal](https://neowutran.ovh/files-storage/Others/Screenshots/21.png)
 
+Green number = heal crit%, coral = crit%, orange = crit damage% (% of damage done by crits)
+
 ## Config file
 If your config folder is empty, just run the dps meter & close it, that will create the config file 
 
