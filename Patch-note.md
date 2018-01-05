@@ -5,7 +5,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
-V2.28.7656b63: 
+V2.28.96bc689: 
 - Add THA 63.03 pre-open beta
 
 ***
