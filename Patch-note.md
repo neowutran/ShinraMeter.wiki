@@ -5,6 +5,9 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+
+V2.29.77b2056: EU 64.03 Update
+
 V2.29.7194b31: 
 - KR 69.01 Update
 - Add localized THA /inspect
