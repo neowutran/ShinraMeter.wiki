@@ -67,7 +67,7 @@ If *pcap is installed - You can edit window.xml to switch
 * Auto update
 * DOT/HOT count
 * buff and debuff detection
-* http://moongourd.net/ integration
+* http://moongourd.com/ integration
 * private dps server support
 * vpn support
 
