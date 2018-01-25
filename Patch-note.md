@@ -5,7 +5,13 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+V2.30.a05c78f: 
+- JP 64.03 Update
+- Allow using tera-proxy opcode files
+- Try to download opcodes directly from github if they are missing (would allow meter to continue working with outdated db if new opcodes are already published in any commonly used tera data repository). Meter/db update would still be required for more correct data parsing, but can be delayed a bit without huge impact on users.
+- Add `deaths` and `death_duration` sorting methods to paste templates.
 
+***
 V2.29.77b2056: EU 64.03 Update
 
 V2.29.7194b31: 
