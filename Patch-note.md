@@ -5,6 +5,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+V2.30.8a1822c: NA, RU 64.03 Update
+
 V2.30.a05c78f: 
 - JP 64.03 Update
 - Allow using tera-proxy opcode files
