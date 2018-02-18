@@ -4,6 +4,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+
+***
+V2.31.76ef7df: 
+- Allow full path in music notifications
+- Fix KR pets not counting
+
 ***
 V2.30.76ef7df: TW 64.03 Update
 
