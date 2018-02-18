@@ -6,9 +6,10 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 
 ***
-V2.31.76ef7df: 
+V2.31.0ac1c2d: 
 - Allow full path in music notifications
 - Fix KR pets not counting
+- THAI opcodes, no one sent me fresh DC - no new skills/buffs/monsters.
 
 ***
 V2.30.76ef7df: TW 64.03 Update
