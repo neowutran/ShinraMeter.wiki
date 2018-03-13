@@ -5,7 +5,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
-V2.33.847d2bf: NA 63.03 update
+V2.33.847d2bf: NA 63.03 update + THAI DB update
 
 V2.33.df3f990: TW 66.03 update + THAI opcodes (still without db, no one sent me fresh unpacked DC)
 
