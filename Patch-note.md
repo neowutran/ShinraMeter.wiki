@@ -457,7 +457,10 @@ Notes for private server owners:
 Added new arrays `debuffDetail` and `buffDetail`, should look like
 
 ```
-[[abnormalityId, stackCount, uptime],[abnormalityId, stackCount, uptime],...,[abnormalityId, stackCount, uptime]]
+[[abnormalityId, stackCount, uptime],
+ [abnormalityId, stackCount, uptime],
+ ...,
+ [abnormalityId, stackCount, uptime]]
 ```
 
 That arrays will coexist with `debuffUptime` and `buffUptime` for backward compatibility some time, but later old structures will be removed to save bandwidth. 
