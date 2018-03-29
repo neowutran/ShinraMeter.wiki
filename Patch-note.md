@@ -3,7 +3,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
-V2.34.c1ef19d: KR 71.01 Update
+V2.34.058ddce: KR 71.01 Update
 
 V2.34.3f2d349:
 - Add patch notes to update available notification, don't show it after update.
