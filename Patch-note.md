@@ -3,6 +3,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+V2.34.5da099d: EU 67.03 Update
+
 V2.34.e4cbb69: TH 67.03 Update
 
 V2.34.058ddce: KR 71.01 Update
