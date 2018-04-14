@@ -6,7 +6,7 @@ https://neowutran.ovh/updates/?C=M;O=D
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 ## Prerequisite
 
-1. [4.7 .Net framework](https://www.microsoft.com/en-us/download/details.aspx?id=55170) (so, need Windows 7sp1 or newer)
+1. [4.7.1 .Net framework](https://www.microsoft.com/en-us/download/details.aspx?id=56115) (so, need Windows 7sp1 or newer)
 If you get installer error - install [directx update](https://support.microsoft.com/en-us/help/4020302/) first. If you have windows 10 older than 1604 (Anniversary Update) - update to the [latest](https://www.microsoft.com/en-us/software-download/windows10)
 2. Download **Latest version of meter** from the link above, unpack it somewhere. Better to something like `d:\games\`, not to desktop, or you may mess up firewall rule later.
 3. Network part: 
