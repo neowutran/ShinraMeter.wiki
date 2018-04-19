@@ -2,6 +2,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.39.723449d:
+- KR 72.01 Update
+- Support new sysmsg naming scheme from pinkie's proxy
+- probably fix Kelsaik X Raid HP bar?
+
+***
 V2.38.d2b9664: RU 67.03 Update
 
 ***
