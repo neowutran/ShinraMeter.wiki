@@ -2,6 +2,14 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.40.f5f01a5:
+- JP TW 68.02 Update
+- TH 68.03 Update
+- fix thrall
+- add DFA-like skills to counter tab
+
+***
+
 V2.39.723449d:
 - KR 72.01 Update
 - Support new sysmsg naming scheme from pinkie's proxy
