@@ -7,6 +7,7 @@ V2.40.f5f01a5:
 - TH 68.03 Update
 - fix thrall
 - add DFA-like skills to counter tab
+- new hitdirection algo
 
 ***
 
