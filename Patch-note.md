@@ -2,11 +2,20 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.42.0c0915a:
+- RU JP 69.05 Update
+- Extended moongourd upload history info (Thanks @Foglio1024)
+- Remove boss HP bars on spawn_me
+- Fix details window width recalc issues
+- Separate boost hits from some skills into their own rows
+
+***
 V2.41.b40295a:
 - EU NA RU 68.02 Updates
 - fix thralls not counting for all 68.02 regions
 - don't crash on corrupted packets text fields parsing
 
+***
 V2.40.f5f01a5:
 - JP TW 68.02 Update
 - TH 68.03 Update
@@ -15,7 +24,6 @@ V2.40.f5f01a5:
 - new hitdirection algo
 
 ***
-
 V2.39.723449d:
 - KR 72.01 Update
 - Support new sysmsg naming scheme from pinkie's proxy
