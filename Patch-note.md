@@ -3,7 +3,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 V2.42.0c0915a:
-- RU JP 69.05 Update
+- RU 69.05 Update
+- JP 69.03 Update
 - Extended moongourd upload history info (Thanks @Foglio1024)
 - Remove boss HP bars on spawn_me
 - Fix details window width recalc issues
