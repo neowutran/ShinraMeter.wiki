@@ -2,6 +2,11 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+2.45.6afc18a:
+- Remove old skillcasts in moongourd export
+- finally fix KR
+
+***
 V2.44.6afc18a:
 - fix skillid versioning
 - fix KR Projectiles
