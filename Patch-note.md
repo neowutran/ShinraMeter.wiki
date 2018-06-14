@@ -2,6 +2,11 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+V2.43.6afc18a:
+- KR 74.01 Update
+- Add skill casts to moongourd export
+
+***
 V2.42.a2c1cd7: TW THA EU NA 69.05 Update
 
 V2.42.0c0915a:
