@@ -4,6 +4,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 V2.44.6afc18a:
 - fix skillid versioning
+- fix KR Projectiles
 
 ***
 V2.43.6afc18a:
