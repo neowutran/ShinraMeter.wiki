@@ -2,7 +2,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
-2.45.3a91340: JP RU 71.03 Update
+2.45.04bab2f: JP RU 71.03 Update
 
 2.45.7a1916a: KR-TEST 75.00 Update (not full, would be issues with party tracking, some notifications, guild logo)
 
