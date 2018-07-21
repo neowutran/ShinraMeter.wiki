@@ -2,6 +2,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+2.46.c921b60:
+- Finally update server is working again
+- All regions up to date (71.03 + KR 75.02)
+- Added discord reach presence. Now you can show in discord that you are erping in highwatch or what ever you doing.
+
+***
 2.45.c57a2ec: (when update server would be fixed) JP RU EU THAI NA 71.03 Update, KR 75.02 Update
 
 2.45.7a1916a: KR-TEST 75.00 Update (not full, would be issues with party tracking, some notifications, guild logo)
