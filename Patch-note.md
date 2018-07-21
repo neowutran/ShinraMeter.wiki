@@ -5,7 +5,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 2.46.c921b60:
 - Finally update server is working again
 - All regions up to date (71.03 + KR 75.02)
-- Added discord reach presence. Now you can show in discord that you are erping in highwatch or what ever you doing.
+- Added discord reach presence. Now you can show in discord that you are erping in highwatch or what ever you doing. (Thanks [Roukanken](https://github.com/kuko0411))
 
 ***
 2.45.c57a2ec: (when update server would be fixed) JP RU EU THAI NA 71.03 Update, KR 75.02 Update
