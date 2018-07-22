@@ -2,6 +2,10 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+2.48.c921b60:
+- Update DiscordRPC.dll, hope no more crashes.
+
+***
 2.47.c921b60:
 - Fix disable discord RPC disabled all chat and notifications
 - Hide player name from discord RPC by default
