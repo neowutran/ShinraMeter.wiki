@@ -1,7 +1,10 @@
 If you want to offer me & Gl0 few beers for all the work around shinrameter -> 
-
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+2.49.c921b60:
+- More fixes for DiscordRPC.dll, hope no more crashes.
+
+***
 2.48.c921b60:
 - Update DiscordRPC.dll, hope no more crashes.
 
