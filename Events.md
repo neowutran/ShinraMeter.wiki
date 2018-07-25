@@ -79,6 +79,10 @@ You can change the:
 
 - The final thing to change is whether you want it to beep, not beep, or play music or use text-to-speech. An easy way to turn off sound - to delete everything inside `<notify>` and `</notify>` except `<balloon .../>` section. 
 
+- Ignore Classes
+Since 2.50 you can use `ignore_classes` attribute to disable abnormality event for specific classes.
+For example `ignore_classes="Priest,Mystic"`
+
 ### Global events configurations
 
 - "active" attribute. Value "false" or "true"
