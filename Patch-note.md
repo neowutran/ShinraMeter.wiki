@@ -8,6 +8,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 - Apply `rewarn_timeout_seconds` at the start of the fight if this timeout is less
 than 20s.
 
+***
 2.49.c921b60:
 - More fixes for DiscordRPC.dll, hope no more crashes.
 
