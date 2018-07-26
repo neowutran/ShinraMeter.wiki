@@ -2,7 +2,7 @@
 
 Added an option to send packet log to my private server. 
 
-![config](https://neowutran.ovh/files-storage/Others/Screenshots/exportPacketLogs.PNG)
+![config](https://neowutran.ovh/others/Screenshots/exportPacketLogs.PNG)
 
 **This option will really help us to find the opcode (needed to make the dpsmeter work)**
 
