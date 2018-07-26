@@ -1,6 +1,13 @@
 If you want to offer me & Gl0 few beers for all the work around shinrameter -> 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+2.50.2b3ea2d:
+- KR 76.01 Update
+- More fixes for DiscordRPC
+- Added `ignore_classes` attribute to disable abnormality event for specific classes. For example `ignore_classes="Priest,Mystic"`
+- Apply `rewarn_timeout_seconds` at the start of the fight if this timeout is less
+than 20s.
+
 2.49.c921b60:
 - More fixes for DiscordRPC.dll, hope no more crashes.
 
