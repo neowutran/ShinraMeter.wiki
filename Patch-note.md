@@ -1,6 +1,15 @@
 If you want to offer me & Gl0 few beers for all the work around shinrameter -> 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
+***
+2.52.cab8d59:
+- EU RU NA 74.03 Update
+- Add {stack} placeholder to missing/ending events
+- Update default events
+- Limit message size to be pronounced by tts
+- bugfixes (see commit history for details)
+
+***
 2.51.4768df1: TW JP THA 72.03 Update, KR 76.03 Update
 
 2.51.a419cf7: RU 72.03 Update
