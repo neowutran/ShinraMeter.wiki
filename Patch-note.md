@@ -2,6 +2,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.52.838363a: NA EU server merge
+
 2.52.1bf2884: JP TW THA 74.03 Updates, KR 77.01 Update
 
 2.52.cab8d59:
