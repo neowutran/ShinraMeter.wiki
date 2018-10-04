@@ -4,6 +4,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 ***
 2.53.fc70ac8:
 - KR 78.01 Update
+- JP classic server no more classic => supported
 - update opcode download urls 
 - add configuration for TTS size / size exceeded action for afk event 
 - fix crash on loading details while switching bosses
