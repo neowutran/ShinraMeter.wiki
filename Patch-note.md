@@ -2,6 +2,14 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.53.fc70ac8:
+- KR 78.01 Update
+- update opcode download urls 
+- add configuration for TTS size / size exceeded action for afk event 
+- fix crash on loading details while switching bosses
+- various default RU events changes
+
+***
 2.52.3efeb72: KR 77.02 Update
 
 2.52.838363a: NA EU server merge
