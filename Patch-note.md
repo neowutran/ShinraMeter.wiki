@@ -2,6 +2,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.54.079532b: JP RU 75.03 Update
+
 2.54.a1e0091: fix crash
 
 2.54.17c29a1: EU 75.03 Update
