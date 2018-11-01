@@ -2,6 +2,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.55.3b0a28e: fix SEA crash, separate RF hits during windsong
+
 2.55.80bebcc: KR 78.02 Update
 
 2.55.478a025:
