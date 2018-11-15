@@ -2,6 +2,11 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.56.47935d0:
+- TW 76.04 Update
+- Add `out_of_combat` attribute to abnormality events to be able to trigger them before boss fight or openworld
+
+***
 2.55.72645fc: RU 76.04 Update
 
 2.55.7ac8127: EU NA 76.04 Update
