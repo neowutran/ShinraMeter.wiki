@@ -2,6 +2,9 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+
+2.56.e981891: EU NA JP RU 77.03 Update 
+
 2.56.1d79ea9: KR 79.05 Update (had no time to check changed packet structures, hope it works without huge issues)
 
 2.56.47935d0:
