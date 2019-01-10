@@ -2,6 +2,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.56.b39d2ba  :TW 79.06 Update, fix Prime Flame & Fish Buffet.
 
 2.56.e981891: EU NA JP RU 77.03 Update 
 
