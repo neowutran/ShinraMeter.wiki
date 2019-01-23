@@ -2,6 +2,14 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.57.236ac4e:
+- All regions are 79+ now
+- "SkillCasts" are now tracked in a different way - now it shows the number of start skill animations (start/release lockon counted twice, same as start/release charge)
+- Show skill reset notification as soon as possible.
+- fix /inspect for SEA
+- fix crash on missing section name for discord RPC
+
+***
 2.56.b34d86e: KR 80.02 Update (finally with opcodes)
 
 2.56.9dff7e6: TW 79.06 Update, fix Prime Flame & Fish Buffet.
