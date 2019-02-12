@@ -2,6 +2,9 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.59.4f86f54: Fix crash in the party on classic servers.
+
+***
 2.58.4f86f54:
 - Classic servers support (both EU and KR)
 - Fix crash on deleted common_afk notification
