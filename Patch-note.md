@@ -5,7 +5,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 2.58.4f86f54:
 - Classic servers support (both EU and KR)
 - Fix crash on deleted common_afk notification
-- Added pause button, need to change map or relog after unpausing to continue counting.
+- Added pause button, need to change map or relog after resuming to continue counting.
 
 ***
 2.57.236ac4e:
