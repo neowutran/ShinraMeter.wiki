@@ -2,6 +2,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.60.d71c8d7: 
+- Fix crash on classic servers if you have more than one character
+- RU 79.07 Update
+- opcodes for other 79.07 regions
+
+***
 2.59.4f86f54: Fix crash in the party on classic servers.
 
 ***
