@@ -2,7 +2,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
-2.61.edf0b39b:
+2.61.12b2c37:
 - Add realtime graph (disabled by default, can be resource heavy, don't enable it on slow PC).
 - Fix crash on corrupted message headers (often happened on normal servers after adding classic support)
 - Update NA server IP addresses
