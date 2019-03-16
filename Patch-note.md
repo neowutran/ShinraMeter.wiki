@@ -2,6 +2,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.62.8a391fb:
+- Configurable colors for dps/tank/healer/player
+- fix graph tooltip behind the graph itself
+- KR 83.01 update (some opcodes missing, other can be incorrect)
+
+***
 2.61.12b2c37:
 - Add realtime graph (disabled by default, can be resource heavy, don't enable it on slow PC).
 - Fix crash on corrupted message headers (often happened on normal servers after adding classic support)
