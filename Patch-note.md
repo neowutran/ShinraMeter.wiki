@@ -2,6 +2,10 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.63.8a391fb:
+- Add string for randomizer back (xigncode again)
+
+***
 2.62.8a391fb:
 - Configurable colors for dps/tank/healer/player
 - fix graph tooltip behind the graph itself
