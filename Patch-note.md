@@ -2,8 +2,9 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
-2.63.8a391fb:
+2.64.9152cc6:
 - Add string for randomizer back (xigncode again)
+- KR 83.02 Update (incomplete opcodes)
 
 ***
 2.62.8a391fb:
