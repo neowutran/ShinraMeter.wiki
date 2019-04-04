@@ -2,6 +2,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.65.d98f853:
+- add new nostrums to default event config, disabled dragon crit buff CD timers (if you have unmodified config - just remove events-common.xml to get new defaults).
+- JP EU RU 80.04 Update
+- KR 84.04 Update
+
+***
 2.64.da0b848: Fix NA server ip, correct KR opcodes (still incomplete)
 
 2.64.9152cc6:
