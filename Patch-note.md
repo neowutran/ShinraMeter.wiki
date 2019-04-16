@@ -2,6 +2,10 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.66.78e9a00
+- fix crash on RU/EU after unplanned maintenance 
+
+***
 2.65.8d64c7e: THA SE 80.04 DB
 
 2.65.13470b0: Fix TW crash
