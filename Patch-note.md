@@ -2,6 +2,10 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.67.ed3fb99: 
+- Fix crashes on KR
+
+***
 2.66.8a1f22e: TW JP RU EU 81 Update, KR 84.01 data without opcodes.
 
 2.66.78e9a00:
