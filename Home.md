@@ -12,7 +12,7 @@ If you get installer error - install [directx update](https://support.microsoft.
 3. Network part: 
 
     3.1 Install [Npcap](https://nmap.org/npcap/) ([source of the project](https://github.com/nmap/npcap)), check "winpcap compatible mode" in installer.
-     - **Note: newest versions don't work. Try using v0.991 ([direct download](https://nmap.org/npcap/dist/npcap-0.991.exe))**
+     - **Note: newest npcap versions don't work. Try using v0.991 ([direct download](https://nmap.org/npcap/dist/npcap-0.991.exe))**
 
 * Start ShinraMeter.exe, login to Tera. Meter should detect server, change tray icon to guild icon of your logged in character, and count damage.
 
