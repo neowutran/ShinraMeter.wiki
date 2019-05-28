@@ -2,7 +2,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
-2.67.545cf6c: SEA EU 85.02 Update
+2.67.545cf6c: SEA EU 82.05 Update
 
 2.67.ed3fb99: 
 - Fix crashes on KR
