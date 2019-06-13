@@ -2,6 +2,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.67.bb8f6f0: RU NA JP THA 82.05, KR 85.02 Updates
+
 2.67.8370e40: TW 82.05 Update
 
 2.67.545cf6c: SEA EU 82.05 Update
