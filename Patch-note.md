@@ -2,7 +2,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
-2.68.4c9563a: Latest version of npcap is supported, DO NOT check the "winpcap compatibility" checkbox. 
+2.68.4c9563a: 
+- Latest version of npcap is supported, DO NOT check the "winpcap compatibility" checkbox. 
 I recommend you to install and use the latest version of npcap. 
 
 ***
