@@ -2,6 +2,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+Autoupdate is not working at this moment, if you have issues with merged EU server or new TW server - you can download latest version and unpack it manually.
+
 2.68.d510a89: RU TW NA 85.06 Update, KR 86.04 Update
 
 2.68.fe37531: JP 85.06 Update
