@@ -75,7 +75,7 @@ The DPS Meter can only count few HOT/DOT:
 - Yourself: The DPS meter is able to count every DOT/HOT that affect you, and every DOT/HOT that you send to other thing  
 - Party member: The DPS meter is NOT ABLE to count DOT/HOT that doesn't concern yourself. 
 
-###Examples
+### Examples
 
 Example 1: 
 Your teammate "TOTO" took a DOT from Darkan. Your DPS meter is NOT ABLE to count the damage TOTO took from the darkan's DOT
