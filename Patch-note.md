@@ -2,6 +2,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.69.a383708: 
+- fix excessive notification on abnormality refresh
+- patch 86+ vanguard limit changed
+- KR 87.03 Update
+
+***
 2.68.b7b8760: THA/SEA server merge, KR 87.02 Update (without opcodes)
 
 2.68.f8b4032: EU 85.06 Update
