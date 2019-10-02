@@ -5,6 +5,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 2.69.a383708: 
 - fix excessive notification on abnormality refresh
 - patch 86+ vanguard limit changed
+- npcap option now can be switched in settings UI (requires restart)
 - KR 87.03 Update
 
 ***
