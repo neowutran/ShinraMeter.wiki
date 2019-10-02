@@ -21,7 +21,7 @@ If you get installer error - install [directx update](https://support.microsoft.
 
     3.2.2 [Add firewall exception](https://github.com/neowutran/ShinraMeter/wiki/Window-firewall)
 
-    3.2.3 Edit window.xml, set `<winpcap>false</winpcap>`
+    3.2.3 Edit window.xml, set `<winpcap>false</winpcap>`. **Since 2.69 you can just switch it in settings menu (requires restart)**
 
 * Meter should be working now, if not - you've done something wrong (edited wrong copy of window.xml, added firewall rule for the wrong copy of meter, used bad path in the rule (there shouldn't be %Desktop% or similar macro in it), or you are using outdated version of meter).
 
@@ -47,6 +47,8 @@ If *pcap is installed - You can edit window.xml to switch
    or 
 
 - `<winpcap>true</winpcap>` for winpcap mode
+
+**Since 2.69 you can just switch it in settings menu (requires restart)**
 
 
 ## Functionality
