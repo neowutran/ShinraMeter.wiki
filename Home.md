@@ -49,6 +49,7 @@ If *pcap is installed - You can edit window.xml to switch
 - `<winpcap>true</winpcap>` for winpcap mode
 
 **Since 2.69 you can just switch it in settings menu (requires restart)**
+
 ![npcap](https://cdn.discordapp.com/attachments/214778491776794624/628939352688295946/unknown.png)
 
 
