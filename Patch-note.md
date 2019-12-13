@@ -2,6 +2,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.69.51d490e: TW server ip change
+
 2.69.65dd31f: RU 87.06 server merge, EU 88.04 update, KR 90.01 without opcodes
 
 2.69.0e2c179: EU RU TW JP NA 87.05 Update, KR 89.02 without opcodes, new icons 
