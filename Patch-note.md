@@ -2,6 +2,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.69.5acae60: SE moved to Gameforge
+
 2.69.abdef50: RU TW NA 88.04 Update
 
 2.69.51d490e: TW server ip change
