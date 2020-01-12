@@ -301,11 +301,6 @@ In window.xml => `<excel>true</excel>`
 Once you have done this, when you kill a boss, a excel file will be stored by default in `My Documents/ShinraMeter/`
 You can change the save path by edition "excel_save_path" in the 'resources/config/window.xml' config file
 
-
-### Other config options can be found in window.xml
-
-![config](http://puu.sh/o2k4A/24737d4085.png)
-
 ### Dps meter blocking
 https://github.com/neowutran/ShinraMeter/wiki/Signature-based-blocking-%28KR-&-JP%29
 
