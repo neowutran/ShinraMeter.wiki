@@ -27,9 +27,9 @@ If you get installer error - install [directx update](https://support.microsoft.
 
     3.3 If meter still can't find your game connection - disable/uninstall any "network booster" applications and try again from 3.1. Example of such applications:
 
-SmartByte Network services - preinstalled on dell notebooks
+    SmartByte Network services - preinstalled on dell notebooks
 
-killer network service - coming with Killer gaming NICs
+    killer network service - coming with Killer gaming NICs
 
 
 * If you have a problem with Overlay, you need to install [directx update](https://www.microsoft.com/en-us/Download/details.aspx?id=8109)
