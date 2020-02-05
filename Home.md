@@ -26,8 +26,11 @@ If you get installer error - install [directx update](https://support.microsoft.
 * Meter should be working now, if not - you've done something wrong (edited wrong copy of window.xml, added firewall rule for the wrong copy of meter, used bad path in the rule (there shouldn't be %Desktop% or similar macro in it), or you are using outdated version of meter).
 
     3.3 If meter still can't find your game connection - disable/uninstall any "network booster" applications and try again from 3.1. Example of such applications:
+
 SmartByte Network services - preinstalled on dell notebooks
+
 killer network service - coming with Killer gaming NICs
+
 
 * If you have a problem with Overlay, you need to install [directx update](https://www.microsoft.com/en-us/Download/details.aspx?id=8109)
 
