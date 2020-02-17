@@ -2,6 +2,10 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
+2.70.6b7c84d: 
+- Fix crash on startup with "hotkey already in use" message when no key is actually in use.
+
+***
 2.69.6b7c84d: KR 92.01 Update
 
 2.69.87b0b87: RU TW 90.02 Update, KR 91.03 DB
