@@ -2,7 +2,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
-Starting from version 2.71 meter require [latest .NET Core for windows x64](https://dotnet.microsoft.com/download/dotnet-core/current/runtime), 
+Starting from version 2.71 meter require [latest .NET Core for windows x64](https://dotnet.microsoft.com/download/dotnet-core/current/runtime)
 
 ***
 2.71.cb6c3f2: 
