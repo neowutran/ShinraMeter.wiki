@@ -9,6 +9,7 @@ Starting from version 2.71 meter require [latest .NET Core for windows x64](http
 - migrate to .NET core 3.1
 - support for fetching opcodes in new format from tera-toolbox repository
 - EU TW 92.03 Update
+- fullscreen overlay is temporary disabled/
 
 ***
 2.70.ac0f5a0: EU 91.04 Update
