@@ -5,6 +5,10 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [latest .NET Core for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/current/runtime), don't accept meter update until you install it.
 
 ***
+2.72.cb6c3f2:
+- fix crash on opening skill/buff details
+
+***
 2.71.cb6c3f2: 
 - migrate to .NET core 3.1
 - support for fetching opcodes in new format from tera-toolbox repository
