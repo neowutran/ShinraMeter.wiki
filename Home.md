@@ -32,9 +32,6 @@ If you get installer error - install [directx update](https://support.microsoft.
 
     killer network service - coming with Killer gaming NICs
 
-
-* If you have a problem with Overlay, you need to install [directx update](https://www.microsoft.com/en-us/Download/details.aspx?id=8109)
-
 ## Forum:
 https://discord.gg/anUXQTp
 
