@@ -5,6 +5,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [latest .NET Core for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/current/runtime), don't accept meter update until you install it.
 
 ***
+2.73.b2d4b37: RU 92.03 Update
+
 2.73.c50581a: NA 92.03 Update
 
 2.73.f34fddd: NA Kaiator ip change
