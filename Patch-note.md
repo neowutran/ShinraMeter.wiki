@@ -5,6 +5,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [latest .NET Core for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/current/runtime), don't accept meter update until you install it.
 
 ***
+2.73.d3fce30: TW 92.04 KR 95.01 Updates
+
 2.73.0754d20: EU 92.04 Update, add NA Velika LB IPs
 
 2.73.b2d4b37: RU 92.03 Update
