@@ -5,10 +5,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [latest .NET Core for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/current/runtime), don't accept meter update until you install it.
 
 ***
+2.74.d1a331f: NA 93.03 Update, fix missing icons
+
 2.74.f79f1ab:
 - fix crash at startup on certain conditions
 - fix crash on afk event without onscreen message
-- EU 93 Update
+- EU 93.03 Update
 
 ***
 2.73.3512908: NA Velika LB update
