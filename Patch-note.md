@@ -5,6 +5,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [latest .NET Core for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/current/runtime), don't accept meter update until you install it.
 
 ***
+2.74.7f3c5ee: JP 93.03 Update
+
 2.74.25044b8:NA Velika new LB again
 
 2.74.d1a331f: NA 93.03 Update, fix missing icons
