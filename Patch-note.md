@@ -6,8 +6,8 @@ Starting from version 2.71 meter require [latest .NET Core for **windows desktop
 
 ***
 2.75.bf228e8:
--Enable notifications for bosses without ingame gage bar
--Fix auto DB language select for RU locale client connected to non-RU server.
+- Enable notifications for bosses without ingame gage bar
+- Fix auto DB language select for RU locale client connected to non-RU server.
 
 ***
 2.74.bf228e8: RU 93.04 Update, migrate to EU
