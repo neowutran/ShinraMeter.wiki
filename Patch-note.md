@@ -5,6 +5,10 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [latest .NET Core for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/current/runtime), don't accept meter update until you install it.
 
 ***
+2.76.bf228e8:
+- Proper fix for language autoselection
+
+***
 2.75.bf228e8:
 - Enable notifications for bosses without ingame gage bar
 - Fix auto DB language select for RU locale client connected to non-RU server.
