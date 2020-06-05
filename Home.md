@@ -12,7 +12,7 @@ If you get installer error - install [directx update](https://support.microsoft.
 2. Download **Latest version of meter** from the link above, unpack it somewhere. Better to something like `d:\games\`, not to desktop, or you may mess up firewall rule later.
 3. Network part: 
 
-    3.1 Install [Npcap](https://nmap.org/npcap/) ([source of the project](https://github.com/nmap/npcap))
+    3.1 Install [Npcap](https://nmap.org/npcap/) ([source of the project](https://github.com/nmap/npcap)) or [win10pcap](http://www.win10pcap.org) ([source of the project](https://github.com/SoftEtherVPN/Win10Pcap))
 
 * Start ShinraMeter.exe, login to Tera. Meter should detect server, change tray icon to guild icon of your logged in character, and count damage.
 
