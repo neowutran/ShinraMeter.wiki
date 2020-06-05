@@ -18,7 +18,7 @@ If you get installer error - install [directx update](https://support.microsoft.
 
     **If it doesn't work in this setup (no server name in tray icon tooltip/no guild icon/no damage counted)** :
 
-    3.2.1 Uninstall npcap/win10pcap, probably it doesn't support your network connection type - so it useless for you. You can try installing alternative pcap at that step, may be it would work better (if you tried npcap - try win10pcap and vice versa).
+    3.2.1 Uninstall npcap/win10pcap, probably it doesn't support your network connection type - so it useless for you. You can try installing alternative pcap (back to step 3.1), may be it would work better (if you tried npcap - try win10pcap and vice versa).
 
     3.2.2 [Add firewall exception](https://github.com/neowutran/ShinraMeter/wiki/Window-firewall)
 
