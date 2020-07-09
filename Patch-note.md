@@ -5,6 +5,14 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [latest .NET Core for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/current/runtime), don't accept meter update until you install it.
 
 ***
+2.78.e48aae9:
+- KR 97.01 without opcodes
+- EU 95.04 Update
+- Added JSON export (both auto and on demand), file saved using same folder/file name template as Excel export.
+- Fix excessive resource usage by packet export.
+- Add totalCritSkillDamage to DPS uploads
+
+***
 2.77.c430473: NA JP 95.03 Update
 
 2.77.f0b6306
