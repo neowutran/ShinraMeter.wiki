@@ -5,6 +5,11 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [latest .NET Core for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/current/runtime), don't accept meter update until you install it.
 
 ***
+2.80.285c652:
+- fix crash on reenrage
+- add new nostrum id's to default notifications
+
+***
 2.79.285c652:
 - TW, EU 97.03 Update
 - KR 98.01 Update
