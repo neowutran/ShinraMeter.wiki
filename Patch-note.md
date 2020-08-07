@@ -8,6 +8,7 @@ Starting from version 2.71 meter require [latest .NET Core for **windows desktop
 2.80.285c652:
 - fix crash on reenrage
 - add new nostrum id's to default notifications
+- fix endless enrage notifications
 
 ***
 2.79.285c652:
