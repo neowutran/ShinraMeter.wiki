@@ -5,6 +5,13 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [latest .NET Core for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/current/runtime), don't accept meter update until you install it.
 
 ***
+2.81.da48a3d:
+- NA 97.03 Update
+- fix snapping wain window to the bottom after load
+- fix annoying msgbox when trying to set duplicate hotkey
+- fix not uploading dps if settings window was not opened at least once since startup
+
+***
 2.80.285c652:
 - fix crash on reenrage
 - add new nostrum id's to default notifications
