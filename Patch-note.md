@@ -7,7 +7,7 @@ Starting from version 2.71 meter require [latest .NET Core for **windows desktop
 ***
 2.81.da48a3d:
 - NA 97.03 Update
-- fix snapping wain window to the bottom after load
+- fix snapping main window to the bottom after load
 - fix annoying msgbox when trying to set duplicate hotkey
 - fix not uploading dps if settings window was not opened at least once since startup
 
