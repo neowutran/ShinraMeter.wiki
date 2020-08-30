@@ -5,6 +5,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [latest .NET Core for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/current/runtime), don't accept meter update until you install it.
 
 ***
+2.81.bd88fdf: EU RU TW 98.02 Update
+
 2.81.da48a3d:
 - NA 97.03 Update
 - fix snapping main window to the bottom after load
