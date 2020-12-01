@@ -5,6 +5,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [latest .NET Core for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/current/runtime), don't accept meter update until you install it.
 
 ***
+2.83.30d0100
+- patch 101 s_spawn_npc
+- GF 100.02 Update
+- KR 101.01 without opcodes
+
+***
 2.82.762b35b: JP 100.02 Update, 100.02 opcodes
 
 2.82.63fe6ef: NA => Gameforge, TW KR 100.02 without opcodes
