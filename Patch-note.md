@@ -2,7 +2,7 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/yukikoo)
 
 ***
-Starting from version 2.71 meter require [.NET Core 3.1 for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/current/runtime), don't accept meter update until you install it.
+Starting from version 2.71 meter require [.NET Core 3.1 for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/3.1), don't accept meter update until you install it.
 
 ***
 2.83.30d0100
