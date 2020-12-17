@@ -270,7 +270,6 @@ You can change DB language by editing the file "resources/config/window.xml".
 ![language](http://puu.sh/m3Vcb/23e467d2f0.png)
 
 The supported value are:
-- NA
 - EU-EN
 - EU-FR
 - EU-GER
@@ -278,7 +277,7 @@ The supported value are:
 - TW
 - JP
 - KR
-- Auto (auto select a language based on the server)
+- Auto (auto select a language based on the client)
 
 ## Ingame chat copy
 
