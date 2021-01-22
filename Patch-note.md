@@ -5,6 +5,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [.NET Core 3.1 for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/3.1), don't accept meter update until you install it.
 
 ***
+2.84.12da7ea: EU JP 102.02 Update
+
 2.84.430f81f: 
 - TW JP 101.02 Update 
 - Removed outdated languages DB (NA SE THA), if you have override in window.xml - change it back to `Auto` or any  currently active region
