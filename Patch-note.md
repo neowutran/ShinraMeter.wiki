@@ -5,6 +5,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [.NET Core 3.1 for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/3.1), don't accept meter update until you install it.
 
 ***
+2.84.80f7c88: KR 105.01 without opcodes, JP 104.02 Update
+
 2.84.2771abe: EU JP 103.02 Update
 
 2.84.12da7ea: EU JP 102.02 Update
