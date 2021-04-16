@@ -5,6 +5,8 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [.NET Core 3.1 for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/3.1), don't accept meter update until you install it.
 
 ***
+2.85.a99cd83: KR 105.02 Update
+
 2.85.53fc74c: 
 - fix skill casts export to site
 - EU 104.02 Update
