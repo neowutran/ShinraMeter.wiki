@@ -5,6 +5,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [.NET Core 3.1 for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/3.1), don't accept meter update until you install it.
 
 ***
+2.90:9e01e55:
+- Patch 110 changes
+- KR 110.01 with partial opcodes by seraph
+- TW JP 109 without opcodes (would be autofetched from toolbox repo when available).
+
+***
 2.89.5fcbe46: TW 108 Update, KR 109 without opcodes
 
 2.89.355979c:
