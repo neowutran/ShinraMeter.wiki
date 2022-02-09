@@ -5,6 +5,12 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 Starting from version 2.71 meter require [.NET Core 3.1 for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/3.1), don't accept meter update until you install it.
 
 ***
+2.94.0ae1fd6:
+- fix crash on p 114 archers
+- EU 114
+- JP 114 and KR 115 without opcodes
+
+***
 2.93.99a522b: JP 112.02 without opcodes, KR 113.01, EU 112.02 
 
 2.93.f9b1f72: KR 112.01 without opcodes, EU 110.03, JP 111.01
