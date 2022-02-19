@@ -4,6 +4,10 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 ***
 Starting from version 2.71 meter require [.NET Core 3.1 for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/3.1), don't accept meter update until you install it.
 
+2.95.f961fad:
+- fix duplicate dot hp ticks
+- fix missing skills
+
 ***
 2.94.0ae1fd6:
 - fix crash on p 114 archers
