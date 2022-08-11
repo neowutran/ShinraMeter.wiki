@@ -4,6 +4,9 @@ If you want to offer me & Gl0 few beers for all the work around shinrameter ->
 ***
 Starting from version 2.71 meter require [.NET Core 3.1 for **windows desktop x64**](https://dotnet.microsoft.com/download/dotnet-core/3.1), don't accept meter update until you install it.
 
+2.96.19de775:
+- add menma/valkyteq/azura servers ip's
+
 2.96.ac9f7d0:
 - More DOT counting fixes
 - EU 115.02
